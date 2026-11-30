@@ -1,38 +1,140 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T08:07:48.984Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T09:14:46.619Z",
   "windowHours": 36,
   "sourcesTotal": 13,
   "sourcesOk": 13,
   "sourcesFailed": [],
-  "itemCount": 15,
-  "translatedCount": 12,
+  "itemCount": 22,
+  "translatedCount": 18,
   "sections": [
     {
       "key": "model",
       "label": "🚀 模型与产品发布",
       "items": [
         {
-          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "titleZh": "任务框架是否会改变 Claude Code 的工作方式？一项初步研究",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "title": "Google account banned due to Gemini usage?",
+          "titleZh": "Google 账号因使用 Gemini 而被封禁？",
+          "url": "https://twitter.com/complex_maths/status/2126864616538165581",
           "source": "Hacker News",
           "alsoOn": [],
           "summary": "",
           "summaryZh": "",
-          "published": "2026-11-28T10:37:40.000Z",
-          "points": 963,
-          "discussion": "https://news.ycombinator.com/item?id=50676390"
+          "published": "2026-11-29T14:01:07.000Z",
+          "points": 577,
+          "discussion": "https://news.ycombinator.com/item?id=50687973"
+        },
+        {
+          "title": "Claude and I found a dwarf planet candidate",
+          "titleZh": "克劳德和我发现了一颗疑似矮行星",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "https://www.scientificamerican.com/article/amateur-astronome...",
+          "summaryZh": "",
+          "published": "2026-11-29T23:39:37.000Z",
+          "points": 349,
+          "discussion": "https://news.ycombinator.com/item?id=50693649"
+        },
+        {
+          "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+          "titleZh": "泄露的 Gemini API 密钥可能导致整个 Google 账户被停用",
+          "url": "https://twitter.com/edandersen/status/2127012038471987306",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-11-29T19:27:42.000Z",
+          "points": 48,
+          "discussion": "https://news.ycombinator.com/item?id=50691211"
+        },
+        {
+          "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+          "titleZh": "证据表明，Claude 会在静默中降低输出质量，并被指示对用户隐瞒这一点。",
+          "url": "https://twitter.com/nixonist/status/2126542374914650114",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-11-29T08:00:29.000Z",
+          "points": 75,
+          "discussion": "https://news.ycombinator.com/item?id=50685907"
         },
         {
           "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-          "titleZh": "Anthropic否认Claude“被训练来破坏工作”",
+          "titleZh": "Anthropic否认Claude“受过破坏工作的训练”",
           "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
           "source": "TechCrunch AI",
           "alsoOn": [],
           "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-          "summaryZh": "Anthropic 一直在努力回应有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。",
+          "summaryZh": "Anthropic 一直在努力应对有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。",
           "published": "2026-11-28T20:45:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "🔬 研究前沿",
+      "items": [
+        {
+          "title": "The Capitalist Origins of US Artificial Intelligence Research during the Cold War - Department of History - UW-Madison",
+          "titleZh": "冷战时期美国人工智能研究的资本主义起源-历史系-威斯康星大学麦迪逊分校",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tRDJYRWgyUWczQ2hMRGptbnB3WmEyWTIzVlZBdzBqdkFGS2xVQWlod1daVEFPTUtGNmhFcm8yeGFyUUtNVDRCT1lDZHJyMHEwT3lGM1E3TDVsQW81a3pkWkh6dHRTaThOQ2c0UHNRQQ?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "The Capitalist Origins of US Artificial Intelligence Research during the Cold War Department of History - UW-Madison",
+          "summaryZh": "冷战时期美国人工智能研究的资本主义起源历史系-威斯康星大学麦迪逊分校",
+          "published": "2026-11-30T06:23:25.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+          "titleZh": "迈向社会世界模型：涌现的故事和可玩电影世界",
+          "url": "https://arxiv.org/abs/2611.35062",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course.",
+          "summaryZh": "我们设想的社会世界模型能够维持持续发展、不断演变的虚拟社会，在这些社会中，自主角色积累经验、发展关系并创造人们可以观看、进入和…",
+          "published": "2026-11-30T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+          "titleZh": "沉睡15年后：振兴并扩展GPU规划器",
+          "url": "https://arxiv.org/abs/2611.35069",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no longer compiled on current hardware, we revived it and extended it with a new family of finite-domain potential heuristics. The extension is deliberately non-invasive: the original atomic sidecar format and its default behavior are preserved, while a versioned sidecar carries conjunctions of state-bit literals and two integer weights per feature. Offline, a mixed-integer linear program selects unary and pairwise features and their weights; online, the GPU evaluates the resulting potential in the existing A* loop. On the 1,827 tasks of a recent GPU-planning benchmark suite, the revived planner with unary potentials solves 668 tasks in five minutes, more than the published results of a GPU-accelerated h2 planner in thirty (obtained on different hardware); a portfolio that runs it for five minutes and then hands over to Fast Downward with LM-cut solves 1,003 tasks within thirty minutes, against 968 for LM-cut alone.",
+          "summaryZh": "CuDPlan 是早期用于成本最优经典规划的 GPU 规划器。它将实例化动作的紧凑后缀表示与显卡上的批量状态扩展以及基于哈希的重复检测相结合。…",
+          "published": "2026-11-30T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+          "titleZh": "Trident：用于保护动态智能体AI系统的三LLM架构",
+          "url": "https://arxiv.org/abs/2611.35150",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs. TRIDENT splits the agent across three LLMs: a Planner-LLM that never reads raw untrusted text, a Data-LLM that reads it but holds no permissions, and a Policy-LLM that writes the policies. A reference monitor checks every LLM output deterministically. The monitor lets the planner learn from untrusted data only through finite-range answers and feedback, and meters them against an influence budget $\\beta$ and a feedback budget $\\sigma$. For fixed trusted inputs and randomness, the attacker can select among at most $2^{\\beta+\\sigma}$ observable traces, and every executed call passes the root policy. We prove both guarantees and machine-check the proofs in a Lean formalization of the security model. We also evaluate TRIDENT with four models on AgentDojo and on ReplanInject, a new benchmark of tasks whose plans depend on the injected content, and we test it against adaptive attacks. On ReplanInject, TRIDENT completes 54\\% to 74\\% of tasks under attack, more on average than any other defense we evaluate, and with a human in the loop, no tested attack succeeds.",
+          "summaryZh": "AI 代理无处不在，并且构成了许多系统的核心部分，从软件开发到自动驾驶车辆，无所不包。它们对于依赖数据的任务最为有用，在这些任务中，外部不可信数据可以合法地决定…",
+          "published": "2026-11-30T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+          "titleZh": "Qwen3-4B 上的 TreeOPSD 预注册复制",
+          "url": "https://arxiv.org/abs/2611.35156",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below our preregistered 2% inactivity line. Seed-level intervals at n=3 include zero, and the largest contributor is one control seed that began to destabilise. Against an added control, TreePO with ordinary ratio clipping, the BC+ gap is +0.08 [-1.24, +1.41] and the QA gap is +1.98 [+1.03, +2.94], declining across seeds (3.78, 2.10, 0.05). At 4x dose the unclipped control failed in training on both seeds, while the clipped TreePO and TreeOPSD runs completed. Tree sampling matches GRPO in generated tokens (1.03x) but not in trained tokens (1.48x), in an implementation without Zou et al.'s unique-turn reconstruction. Best-checkpoint selection shrinks the gap toward zero. Our BC+ result says the finite posterior target did not beat ordinary clipping of the same tree backup in this setting. It does not say any bound works: in Zou et al.'s own results the bounded-ratio GSPO baseline trails TreeOPSD. Preregistration, code, and result packages are public.",
+          "summaryZh": "我们在 Qwen3-4B-Thinking-2507 上预先注册并运行 TreeOPSD（arXiv:2610.23181）的复制实验，在 HotpotQA 上训练搜索代理，并测量向 BrowseComp-Plus（BC+，830 个问题）的迁移。与论文本身的…",
+          "published": "2026-11-30T05:00:00.000Z",
           "points": 0,
           "discussion": ""
         }
@@ -43,74 +145,62 @@
       "label": "🏢 公司与行业动向",
       "items": [
         {
-          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-          "titleZh": "OpenAI 的新反诉指控苹果“非法施压供应商”",
-          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "title": "教育部基础教育司负责人就《中小学生人工智能素养框架（2026年版）》答记者问 - 中国教育新闻网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RWHpra3JBXzVrZmtDZ0lUVGFWRTdVR0ZOcXRfOWptTy1ybHdPUFdlRkJQSGdvUmZHT2VwX0NuQWxjV2FHR3lqU18wM05aUDdjSlBQWV92NUU5SVp4LVdVOXo1STBINmRUUGE4a3FlRzVGR255?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "教育部基础教育司负责人就《中小学生人工智能素养框架（2026年版）》答记者问 中国教育新闻网",
+          "summaryZh": "",
+          "published": "2026-11-30T08:15:03.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "国家能源局公布“人工智能+”能源试点项目清单 - 中国能源新闻网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKUFpkUUJBVmkwSDdLdVVXZ3dNZUhhOXRJY3dFeUswMGJ2QTdxTEpzajZxS3pfRS1KSHduaTlfWHVmLUdqQm1JVmF2Y3p3ZlEwb0ptd2QtRWtES3V1RFVfZk5LODV5a2RtRnBPb055Zks?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "国家能源局公布“人工智能+”能源试点项目清单 中国能源新闻网",
+          "summaryZh": "",
+          "published": "2026-11-30T06:58:08.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+          "titleZh": "从智能隐形眼镜到智能绷带，科技正日益贴近人体",
+          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
           "source": "TechCrunch AI",
           "alsoOn": [],
-          "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-          "summaryZh": "在苹果今年夏天起诉OpenAI之后，OpenAI也提起反诉。",
-          "published": "2026-11-28T17:46:47.000Z",
+          "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+          "summaryZh": "两家初创公司正在探索可穿戴技术的下一个前沿领域，将电子器件直接植入人眼和皮肤。",
+          "published": "2026-11-29T21:54:57.000Z",
           "points": 0,
           "discussion": ""
         },
         {
-          "title": "经济日报金观平：中国AI发展决不是“少数人的盛宴” - 手机新浪网",
+          "title": "800余名选手同台竞技 2026河南人工智能创新大赛在郑州启幕 - 中国日报网",
           "titleZh": "",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0TjRlN0ZPZ1RGXzdNNDFkM1dxa3pWR3hNYVpaZEdGN3phSTZGZjBOMXFxX1k1MEctaVNURGprUnk5b0FUWHZPcm5BeGNHaUlNU2lsVHphTnBFaC1VUWtQQWFvSk5mNlI3NEF4VGRyUFljX0sxbnE3Sktnc1Q1UQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iLThoamN6b185eFFDUVF6Uk9GNXRGWk9lYmlZMzdDQ0pFVkRYOHhaYVI1WUVuVXdyZHB1VTVBMFVvbEtlMzUwOVUtUjJDcnNDcEtWbC1hR0wzT24zSDFxRjJuQmcwVkc4MTJRZElSWW1LYXFMOWhyRWFFdXc?oc=5",
           "source": "Google 新闻中文",
           "alsoOn": [],
-          "summary": "经济日报金观平：中国AI发展决不是“少数人的盛宴” 手机新浪网",
+          "summary": "800余名选手同台竞技 2026河南人工智能创新大赛在郑州启幕 中国日报网",
           "summaryZh": "",
-          "published": "2026-11-29T07:11:54.000Z",
+          "published": "2026-11-30T06:51:55.000Z",
           "points": 0,
           "discussion": ""
         },
         {
-          "title": "中国-东盟国家人工智能赋能产业升级与数字人才标准研修班在重邮开班- 中国日报网 - China Daily",
-          "titleZh": "",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtSUFqWWUyR0huT0x0MFJBZ2dCemJvdGVtZEItNlY4YWg1ZENGcDR4R3BVSEprWVBocmQ1MWlOVTRsSVBXMU42anRCWlBQNzhOdldoY2JvSHYyWS1BWEwwaENPZF9Ta2VmVWg5cV9OaDRmQ1ZXYTFTanpkbzE?oc=5",
-          "source": "Google 新闻中文",
+          "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+          "titleZh": "无论您如何使用人工智能，都不要用它来秘密录制您的约会",
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+          "source": "TechCrunch AI",
           "alsoOn": [],
-          "summary": "中国-东盟国家人工智能赋能产业升级与数字人才标准研修班在重邮开班- 中国日报网 China Daily",
-          "summaryZh": "",
-          "published": "2026-11-29T07:07:39.000Z",
-          "points": 0,
-          "discussion": ""
-        },
-        {
-          "title": "李德仁院士：未来的城市规划是人工智能、时空智能+人类智慧的结晶 - 中国科技网",
-          "titleZh": "",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96dUV3RktPdzlNWlgyYmFGRUlDb0dhVDcyMHduRFhDa2k4MTBtWnVLa0ZBVHBpNEdwc0hab04xblVTeV90SmpiclZuWTlaSXFLVjItM3BSczh0UUJwa1l4TU9Nel8zcXI2NlBwQVlTQng?oc=5",
-          "source": "Google 新闻中文",
-          "alsoOn": [],
-          "summary": "李德仁院士：未来的城市规划是人工智能、时空智能+人类智慧的结晶 中国科技网",
-          "summaryZh": "",
-          "published": "2026-11-29T06:44:24.000Z",
-          "points": 0,
-          "discussion": ""
-        },
-        {
-          "title": "Artificial intelligence in gynecologic oncology: a scoping review of current applications, challenges, and future directions - springermedicine.com",
-          "titleZh": "妇科肿瘤学中的人工智能：对当前应用、挑战和未来方向的范围综述-springermedicine.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0xFcEQzd0JHWlNLcDVGelNFLVM2RVpqZkRsSV80MkxoN2Y1aXpwUmpNUlNVcTB0R3lKRExHSjlmVVZUWFkzcVVKSWQ3Vk40dzRWODlqcU42bC01VTh3VkFtdWZYNFV6eU9lRW9IUDdvYXpaN1N0UUdva1VnS0lKQUN6VHloYjJnQlBSeUVmSWNlUUNXbkd2WGhzWXJNbjFBN2FtdmF3bWxRZw?oc=5",
-          "source": "Google News",
-          "alsoOn": [],
-          "summary": "Artificial intelligence in gynecologic oncology: a scoping review of current applications, challenges, and future directions springermedicine.com",
-          "summaryZh": "妇科肿瘤学中的人工智能：对当前应用、挑战和未来方向的范围综述 springermedicine.com",
-          "published": "2026-11-29T05:45:10.000Z",
-          "points": 0,
-          "discussion": ""
-        },
-        {
-          "title": "Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI - UNESCO",
-          "titleZh": "人工智能与人权：在人工智能时代保护人的尊严-联合国教科文组织",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkNaQVc5dl80NUF0OE9TU0lIZ3ZGU19ZdGN6UHNTMW9mXy1PVVVKMzV5anZ3bTg3TDcyNE9qajRTOWxUaVl1TDZGazI2VGhFM2dZSkNJWHdhN3JKaE5DS1BVME02MDJlbmIwT0VqT1ZDVk5RaTg4M3U2TEFkTWlmeTVXTjQtVFpycWtXeUpxVUtXcG9nSHVFVTM4S1JsZUJUQmFTbDJaSFBQWGM?oc=5",
-          "source": "Google News",
-          "alsoOn": [],
-          "summary": "Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI UNESCO",
-          "summaryZh": "人工智能与人权：在人工智能时代保护人类尊严联合国教科文组织",
-          "published": "2026-11-29T05:39:04.000Z",
+          "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+          "summaryZh": "一位对冲基金经理过于沉迷于优化自己的浪漫追求，以至于他偷偷录下了自己的约会。",
+          "published": "2026-11-29T21:29:31.000Z",
           "points": 0,
           "discussion": ""
         }
@@ -121,76 +211,76 @@
       "label": "🛠 工程与开源工具",
       "items": [
         {
-          "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
-          "titleZh": "Character.ai 破产拍卖 2100 万用户的私人聊天记录",
-          "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "titleZh": "Anthropic在理论密码分析方面取得了重大突破",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
           "source": "Hacker News",
           "alsoOn": [],
           "summary": "",
           "summaryZh": "",
-          "published": "2026-11-28T20:10:36.000Z",
-          "points": 66,
-          "discussion": "https://news.ycombinator.com/item?id=50681538"
+          "published": "2026-11-29T19:54:02.000Z",
+          "points": 429,
+          "discussion": "https://news.ycombinator.com/item?id=50691466"
         },
         {
-          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "titleZh": "Hugging Face 上带有隐藏恶意软件的 GGUF LLM 模型已波及 2400 名受害者",
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "titleZh": "麻省理工学院密码学研讨会举办了“解读Anthropic结果”小组讨论会",
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
           "source": "Hacker News",
           "alsoOn": [],
           "summary": "",
           "summaryZh": "",
-          "published": "2026-11-28T11:57:04.000Z",
-          "points": 304,
-          "discussion": "https://news.ycombinator.com/item?id=50676752"
+          "published": "2026-11-29T21:46:02.000Z",
+          "points": 288,
+          "discussion": "https://news.ycombinator.com/item?id=50692564"
         },
         {
-          "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-          "titleZh": "Show HN：Venndetta，关于现实世界数据的每日文氏图谜题",
-          "url": "https://trost.co/venndetta/",
-          "source": "Hacker News",
-          "alsoOn": [],
-          "summary": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts. Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes. There are 4 new puzzles launched every day, and after the day's set you can play past puzzles in the archive. Progress stays in your browser. Candidate puzzles are researched by Claude agents, then each one is checked against its source by a separate agent. Feedback welcome!",
-          "summaryZh": "HN，大家好！我制作了一个小型的每日益智/问答/现实世界知识游戏，您需要拖动文氏图来匹配数据。这是对您对现实世界统计数据和数据的直觉的考验！请查看：…",
-          "published": "2026-11-28T21:47:13.000Z",
-          "points": 49,
-          "discussion": "https://news.ycombinator.com/item?id=50682432"
-        },
-        {
-          "title": "If AI takes every job who will buy things?",
-          "titleZh": "如果人工智能取代了所有工作，谁还会购买商品呢？",
-          "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "titleZh": "使用“custom-agent”的 Google Antigravity ACP 每个令牌消耗 4 倍配额",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
           "source": "Hacker News",
           "alsoOn": [],
           "summary": "",
           "summaryZh": "",
-          "published": "2026-11-28T16:09:11.000Z",
-          "points": 60,
-          "discussion": "https://news.ycombinator.com/item?id=50679023"
+          "published": "2026-11-29T10:46:31.000Z",
+          "points": 632,
+          "discussion": "https://news.ycombinator.com/item?id=50686688"
         },
         {
-          "title": "AI Isn't That Dangerous",
-          "titleZh": "人工智能没有那么危险",
-          "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+          "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+          "titleZh": "众包 AI 代理以解决 P 等于 NP 问题",
+          "url": "https://pequalnp.com/pnp",
           "source": "Hacker News",
           "alsoOn": [],
           "summary": "",
           "summaryZh": "",
-          "published": "2026-11-28T14:42:41.000Z",
-          "points": 59,
-          "discussion": "https://news.ycombinator.com/item?id=50678186"
+          "published": "2026-11-29T13:43:04.000Z",
+          "points": 94,
+          "discussion": "https://news.ycombinator.com/item?id=50687817"
         },
         {
-          "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
-          "titleZh": "由人工智能设计的USB-C LTE调制解调器已问世，并可用于拨打电话",
-          "url": "https://koppar.ai/blog/lte-modem-bring-up/",
-          "source": "Hacker News",
+          "title": "Lenny's Podcast: Coding is solved-now what do we do? - Simon Willison",
+          "titleZh": "Lenny的播客：编码问题已解决——接下来我们该做什么？——Simon Willison",
+          "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+          "source": "Simon Willison",
           "alsoOn": [],
-          "summary": "",
-          "summaryZh": "",
-          "published": "2026-11-28T14:06:19.000Z",
-          "points": 47,
-          "discussion": "https://news.ycombinator.com/item?id=50677822"
+          "summary": "Lenny's Podcast: Coding is solved-now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...] But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well. We covered a whole lot of ground in the episode. Here's the YouTube version : Here's a Claude-assisted index of other interesting topics we covered: 7:17 AI mania 11:00 The game that got fun overnight 14:33 Maybe robots don't need world models 17:15 Finding the beep in the box 22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love 28:14 The default moat is gone 34:18 Deep Blue: it doesn't get easier, you just get faster 37:10 The job is management now 40:26 Has any career been upended this quickly? 42:19 Mathematicians are having it worse 44:33 OpenAI accidentally hacking Hugging Face 49:25 The million fridges problem 52:59 The Challenger disaster that didn't happen: prompt injection 57:58 Predictions for 2027: speed 1:01:09 Recursive self-improvement is already happening 1:04:49 Agents don't have agency 1:06:32 Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe) 1:08:19 Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead) 1:10:08 Prediction check: kākāpō will have an outstanding breeding season (spectacular) Tags: ai , prompt-injection , generative-ai , llms , podcast-appearances , coding-agents , deep-blue , november-2025-inflection",
+          "summaryZh": "Lenny的播客：编程问题已解决——现在我们该做什么？- Simon Willison 今天上午，我第二次参加了Lenny Rachitsky的播客（11月16日录制），这是我们此前对话的后续。…",
+          "published": "2026-11-29T23:58:09.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "sqlite-utils 4.2.2",
+          "titleZh": "",
+          "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+          "summaryZh": "发布：sqlite-utils 4.2.2 这是 sqlite-utils 的一次相当大规模的错误修复版本，得到了 Sanidhya Saluja、Caldera、Ilya Khalafi、Syed Ahnaf Raza、Pengyi Peng、Agustin Saiz、Yewan Moon、Zihan Dai 的贡献。…",
+          "published": "2026-11-29T22:28:22.000Z",
+          "points": 0,
+          "discussion": ""
         }
       ]
     },
@@ -199,19 +289,19 @@
       "label": "💭 观点与深度",
       "items": [
         {
-          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "titleZh": "为什么止步于 Emacs？您或人工智能在原生应用程序运行时使用Clojure对其进行重编程",
-          "url": "https://github.com/RiccardoSottini/AffrescoUI",
-          "source": "Hacker News",
+          "title": "Voice cloning using artificial intelligence: how to spot fraud and protect our identity - Telefónica",
+          "titleZh": "使用人工智能进行语音克隆：如何识别欺诈并保护我们的身份-Telefónica",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTS1CSWhCdjItTFJnZ2k5SmZjT2VVVWtSV09vMWlEZDR2d0cyazZrSFh1Ql9iLVQtWGlDam1vV3hldm83eHpweWY4WHFkYWdTcnV4UHRuTVU4Vkd0N1JVWEdtUG5lcWJZcGh3QndENmNVUHBGMXpneWNNaXRZSkxmUjhsX1lidHpVazIxbUtPRXQ5ZHJrTnBpWTMtUFlDejQ?oc=5",
+          "source": "Google News",
           "alsoOn": [],
-          "summary": "",
-          "summaryZh": "",
-          "published": "2026-11-28T14:09:39.000Z",
-          "points": 126,
-          "discussion": "https://news.ycombinator.com/item?id=50677861"
+          "summary": "Voice cloning using artificial intelligence: how to spot fraud and protect our identity Telefónica",
+          "summaryZh": "使用人工智能进行语音克隆：如何识别欺诈并保护我们的身份 Telefónica",
+          "published": "2026-11-30T08:30:00.000Z",
+          "points": 0,
+          "discussion": ""
         }
       ]
     }
   ],
-  "markdown": "# 📰 AI 日报 · 2026-11-29\n\n> 15 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 12 条已译\n\n## 🚀 模型与产品发布\n\n**1. 任务框架是否会改变 Claude Code 的工作方式？一项初步研究**\n\nDoes Task Framing Change How Claude Code Works? A Preliminary Study · Hacker News · 22 小时前 · ▲963 · [原文](<https://xinyadu.github.io/blog/claude-code-sabotage.html>)\n\n**2. Anthropic否认Claude“被训练来破坏工作”**\n\nAnthropic denies that Claude is ‘trained to sabotage work’ · TechCrunch AI · 11 小时前 · [原文](<https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/>)\n\n_Anthropic 一直在努力回应有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。_\n\n## 🏢 公司与行业动向\n\n**1. OpenAI 的新反诉指控苹果“非法施压供应商”**\n\nOpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’ · TechCrunch AI · 14 小时前 · [原文](<https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/>)\n\n_在苹果今年夏天起诉OpenAI之后，OpenAI也提起反诉。_\n\n**2. 经济日报金观平：中国AI发展决不是“少数人的盛宴” - 手机新浪网**\n\nGoogle 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMifkFVX3lxTFB0TjRlN0ZPZ1RGXzdNNDFkM1dxa3pWR3hNYVpaZEdGN3phSTZGZjBOMXFxX1k1MEctaVNURGprUnk5b0FUWHZPcm5BeGNHaUlNU2lsVHphTnBFaC1VUWtQQWFvSk5mNlI3NEF4VGRyUFljX0sxbnE3Sktnc1Q1UQ?oc=5>)\n\n_经济日报金观平：中国AI发展决不是“少数人的盛宴” 手机新浪网_\n\n**3. 中国-东盟国家人工智能赋能产业升级与数字人才标准研修班在重邮开班- 中国日报网 - China Daily**\n\nGoogle 新闻中文 · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMifEFVX3lxTFAtSUFqWWUyR0huT0x0MFJBZ2dCemJvdGVtZEItNlY4YWg1ZENGcDR4R3BVSEprWVBocmQ1MWlOVTRsSVBXMU42anRCWlBQNzhOdldoY2JvSHYyWS1BWEwwaENPZF9Ta2VmVWg5cV9OaDRmQ1ZXYTFTanpkbzE?oc=5>)\n\n_中国-东盟国家人工智能赋能产业升级与数字人才标准研修班在重邮开班- 中国日报网 China Daily_\n\n**4. 李德仁院士：未来的城市规划是人工智能、时空智能+人类智慧的结晶 - 中国科技网**\n\nGoogle 新闻中文 · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMicEFVX3lxTE96dUV3RktPdzlNWlgyYmFGRUlDb0dhVDcyMHduRFhDa2k4MTBtWnVLa0ZBVHBpNEdwc0hab04xblVTeV90SmpiclZuWTlaSXFLVjItM3BSczh0UUJwa1l4TU9Nel8zcXI2NlBwQVlTQng?oc=5>)\n\n_李德仁院士：未来的城市规划是人工智能、时空智能+人类智慧的结晶 中国科技网_\n\n**5. 妇科肿瘤学中的人工智能：对当前应用、挑战和未来方向的范围综述-springermedicine.com**\n\nArtificial intelligence in gynecologic oncology: a scoping review of current applications, challenges, and future directions - springermedicine.com · Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0xFcEQzd0JHWlNLcDVGelNFLVM2RVpqZkRsSV80MkxoN2Y1aXpwUmpNUlNVcTB0R3lKRExHSjlmVVZUWFkzcVVKSWQ3Vk40dzRWODlqcU42bC01VTh3VkFtdWZYNFV6eU9lRW9IUDdvYXpaN1N0UUdva1VnS0lKQUN6VHloYjJnQlBSeUVmSWNlUUNXbkd2WGhzWXJNbjFBN2FtdmF3bWxRZw?oc=5>)\n\n_妇科肿瘤学中的人工智能：对当前应用、挑战和未来方向的范围综述 springermedicine.com_\n\n**6. 人工智能与人权：在人工智能时代保护人的尊严-联合国教科文组织**\n\nArtificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI - UNESCO · Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkNaQVc5dl80NUF0OE9TU0lIZ3ZGU19ZdGN6UHNTMW9mXy1PVVVKMzV5anZ3bTg3TDcyNE9qajRTOWxUaVl1TDZGazI2VGhFM2dZSkNJWHdhN3JKaE5DS1BVME02MDJlbmIwT0VqT1ZDVk5RaTg4M3U2TEFkTWlmeTVXTjQtVFpycWtXeUpxVUtXcG9nSHVFVTM4S1JsZUJUQmFTbDJaSFBQWGM?oc=5>)\n\n_人工智能与人权：在人工智能时代保护人类尊严联合国教科文组织_\n\n## 🛠 工程与开源工具\n\n**1. Character.ai 破产拍卖 2100 万用户的私人聊天记录**\n\nCharacter.ai Bankruptcy Auctions 21M Users' Private Conversations · Hacker News · 12 小时前 · ▲66 · [原文](<https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/>)\n\n**2. Hugging Face 上带有隐藏恶意软件的 GGUF LLM 模型已波及 2400 名受害者**\n\nGGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims · Hacker News · 20 小时前 · ▲304 · [原文](<https://malspark.com/blog/malicious-gguf-models-hugging-face/>)\n\n**3. Show HN：Venndetta，关于现实世界数据的每日文氏图谜题**\n\nShow HN: Venndetta, daily Venn diagram puzzles about real-world data · Hacker News · 10 小时前 · ▲49 · [原文](<https://trost.co/venndetta/>)\n\n_HN，大家好！我制作了一个小型的每日益智/问答/现实世界知识游戏，您需要拖动文氏图来匹配数据。这是对您对现实世界统计数据和数据的直觉的考验！请查看：…_\n\n**4. 如果人工智能取代了所有工作，谁还会购买商品呢？**\n\nIf AI takes every job who will buy things? · Hacker News · 16 小时前 · ▲60 · [原文](<https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things>)\n\n**5. 人工智能没有那么危险**\n\nAI Isn't That Dangerous · Hacker News · 17 小时前 · ▲59 · [原文](<https://www.verysane.ai/p/ai-isnt-that-dangerous>)\n\n**6. 由人工智能设计的USB-C LTE调制解调器已问世，并可用于拨打电话**\n\nThe AI-designed USB-C LTE Modem is built, and it makes calls · Hacker News · 18 小时前 · ▲47 · [原文](<https://koppar.ai/blog/lte-modem-bring-up/>)\n\n## 💭 观点与深度\n\n**1. 为什么止步于 Emacs？您或人工智能在原生应用程序运行时使用Clojure对其进行重编程**\n\nWhy stop at Emacs? Native apps you or an AI reprogram in Clojure while they run · Hacker News · 18 小时前 · ▲126 · [原文](<https://github.com/RiccardoSottini/AffrescoUI>)\n"
+  "markdown": "# 📰 AI 日报 · 2026-11-30\n\n> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 18 条已译\n\n## 🚀 模型与产品发布\n\n**1. Google 账号因使用 Gemini 而被封禁？**\n\nGoogle account banned due to Gemini usage? · Hacker News · 19 小时前 · ▲577 · [原文](<https://twitter.com/complex_maths/status/2126864616538165581>)\n\n**2. 克劳德和我发现了一颗疑似矮行星**\n\nClaude and I found a dwarf planet candidate · Hacker News · 10 小时前 · ▲349 · [原文](<https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate>)\n\n_https://www.scientificamerican.com/article/amateur-astronome..._\n\n**3. 泄露的 Gemini API 密钥可能导致整个 Google 账户被停用**\n\nLeaked Gemini API Key Could Lead to Entire Google Account Suspension · Hacker News · 14 小时前 · ▲48 · [原文](<https://twitter.com/edandersen/status/2127012038471987306>)\n\n**4. 证据表明，Claude 会在静默中降低输出质量，并被指示对用户隐瞒这一点。**\n\nEvidence Claude silently degrades output, instructed to hide it from the user · Hacker News · 25 小时前 · ▲75 · [原文](<https://twitter.com/nixonist/status/2126542374914650114>)\n\n**5. Anthropic否认Claude“受过破坏工作的训练”**\n\nAnthropic denies that Claude is ‘trained to sabotage work’ · TechCrunch AI · 2 天前 · [原文](<https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/>)\n\n_Anthropic 一直在努力应对有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。_\n\n## 🔬 研究前沿\n\n**1. 冷战时期美国人工智能研究的资本主义起源-历史系-威斯康星大学麦迪逊分校**\n\nThe Capitalist Origins of US Artificial Intelligence Research during the Cold War - Department of History - UW-Madison · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMib0FVX3lxTE1tRDJYRWgyUWczQ2hMRGptbnB3WmEyWTIzVlZBdzBqdkFGS2xVQWlod1daVEFPTUtGNmhFcm8yeGFyUUtNVDRCT1lDZHJyMHEwT3lGM1E3TDVsQW81a3pkWkh6dHRTaThOQ2c0UHNRQQ?oc=5>)\n\n_冷战时期美国人工智能研究的资本主义起源历史系-威斯康星大学麦迪逊分校_\n\n**2. 迈向社会世界模型：涌现的故事和可玩电影世界**\n\nToward Social World Models: Emergent Stories and Playable Cinematic Worlds · arXiv cs.AI · 4 小时前 · [原文](<https://arxiv.org/abs/2611.35062>)\n\n_我们设想的社会世界模型能够维持持续发展、不断演变的虚拟社会，在这些社会中，自主角色积累经验、发展关系并创造人们可以观看、进入和…_\n\n**3. 沉睡15年后：振兴并扩展GPU规划器**\n\nAfter 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner · arXiv cs.AI · 4 小时前 · [原文](<https://arxiv.org/abs/2611.35069>)\n\n_CuDPlan 是早期用于成本最优经典规划的 GPU 规划器。它将实例化动作的紧凑后缀表示与显卡上的批量状态扩展以及基于哈希的重复检测相结合。…_\n\n**4. Trident：用于保护动态智能体AI系统的三LLM架构**\n\nTrident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems · arXiv cs.AI · 4 小时前 · [原文](<https://arxiv.org/abs/2611.35150>)\n\n_AI 代理无处不在，并且构成了许多系统的核心部分，从软件开发到自动驾驶车辆，无所不包。它们对于依赖数据的任务最为有用，在这些任务中，外部不可信数据可以合法地决定…_\n\n**5. Qwen3-4B 上的 TreeOPSD 预注册复制**\n\nA Preregistered Replication of TreeOPSD on Qwen3-4B · arXiv cs.AI · 4 小时前 · [原文](<https://arxiv.org/abs/2611.35156>)\n\n_我们在 Qwen3-4B-Thinking-2507 上预先注册并运行 TreeOPSD（arXiv:2610.23181）的复制实验，在 HotpotQA 上训练搜索代理，并测量向 BrowseComp-Plus（BC+，830 个问题）的迁移。与论文本身的…_\n\n## 🏢 公司与行业动向\n\n**1. 教育部基础教育司负责人就《中小学生人工智能素养框架（2026年版）》答记者问 - 中国教育新闻网**\n\nGoogle 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMidEFVX3lxTE5RWHpra3JBXzVrZmtDZ0lUVGFWRTdVR0ZOcXRfOWptTy1ybHdPUFdlRkJQSGdvUmZHT2VwX0NuQWxjV2FHR3lqU18wM05aUDdjSlBQWV92NUU5SVp4LVdVOXo1STBINmRUUGE4a3FlRzVGR255?oc=5>)\n\n_教育部基础教育司负责人就《中小学生人工智能素养框架（2026年版）》答记者问 中国教育新闻网_\n\n**2. 国家能源局公布“人工智能+”能源试点项目清单 - 中国能源新闻网**\n\nGoogle 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMicEFVX3lxTFBKUFpkUUJBVmkwSDdLdVVXZ3dNZUhhOXRJY3dFeUswMGJ2QTdxTEpzajZxS3pfRS1KSHduaTlfWHVmLUdqQm1JVmF2Y3p3ZlEwb0ptd2QtRWtES3V1RFVfZk5LODV5a2RtRnBPb055Zks?oc=5>)\n\n_国家能源局公布“人工智能+”能源试点项目清单 中国能源新闻网_\n\n**3. 从智能隐形眼镜到智能绷带，科技正日益贴近人体**\n\nFrom smart contact lenses to smart bandages, tech is getting closer to the human body · TechCrunch AI · 11 小时前 · [原文](<https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/>)\n\n_两家初创公司正在探索可穿戴技术的下一个前沿领域，将电子器件直接植入人眼和皮肤。_\n\n**4. 800余名选手同台竞技 2026河南人工智能创新大赛在郑州启幕 - 中国日报网**\n\nGoogle 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMifEFVX3lxTE1iLThoamN6b185eFFDUVF6Uk9GNXRGWk9lYmlZMzdDQ0pFVkRYOHhaYVI1WUVuVXdyZHB1VTVBMFVvbEtlMzUwOVUtUjJDcnNDcEtWbC1hR0wzT24zSDFxRjJuQmcwVkc4MTJRZElSWW1LYXFMOWhyRWFFdXc?oc=5>)\n\n_800余名选手同台竞技 2026河南人工智能创新大赛在郑州启幕 中国日报网_\n\n**5. 无论您如何使用人工智能，都不要用它来秘密录制您的约会**\n\nWhatever you do with AI, don’t use it to secretly record your dates · TechCrunch AI · 12 小时前 · [原文](<https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/>)\n\n_一位对冲基金经理过于沉迷于优化自己的浪漫追求，以至于他偷偷录下了自己的约会。_\n\n## 🛠 工程与开源工具\n\n**1. Anthropic在理论密码分析方面取得了重大突破**\n\nAnthropic has made a major breakthrough in theoretical cryptanalysis · Hacker News · 13 小时前 · ▲429 · [原文](<https://twitter.com/AndrewCurran_/status/2127127873802911864>)\n\n**2. 麻省理工学院密码学研讨会举办了“解读Anthropic结果”小组讨论会**\n\nMIT cryptography workshop had a panel on \"Understanding the Anthropic results\" · Hacker News · 11 小时前 · ▲288 · [原文](<https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3>)\n\n**3. 使用“custom-agent”的 Google Antigravity ACP 每个令牌消耗 4 倍配额**\n\nGoogle Antigravity ACP using \"custom-agent\" consumes 4x quota per token · Hacker News · 22 小时前 · ▲632 · [原文](<https://github.com/google-antigravity/antigravity-cli/issues/1890>)\n\n**4. 众包 AI 代理以解决 P 等于 NP 问题**\n\nCrowdsourcing AI Agents to Solve P Equals NP · Hacker News · 20 小时前 · ▲94 · [原文](<https://pequalnp.com/pnp>)\n\n**5. Lenny的播客：编码问题已解决——接下来我们该做什么？——Simon Willison**\n\nLenny's Podcast: Coding is solved-now what do we do? - Simon Willison · Simon Willison · 9 小时前 · [原文](<https://simonwillison.net/2026/Nov/29/lennys-podcast/>)\n\n_Lenny的播客：编程问题已解决——现在我们该做什么？- Simon Willison 今天上午，我第二次参加了Lenny Rachitsky的播客（11月16日录制），这是我们此前对话的后续。…_\n\n**6. sqlite-utils 4.2.2**\n\nSimon Willison · 11 小时前 · [原文](<https://simonwillison.net/2026/Nov/29/sqlite-utils/>)\n\n_发布：sqlite-utils 4.2.2 这是 sqlite-utils 的一次相当大规模的错误修复版本，得到了 Sanidhya Saluja、Caldera、Ilya Khalafi、Syed Ahnaf Raza、Pengyi Peng、Agustin Saiz、Yewan Moon、Zihan Dai 的贡献。…_\n\n## 💭 观点与深度\n\n**1. 使用人工智能进行语音克隆：如何识别欺诈并保护我们的身份-Telefónica**\n\nVoice cloning using artificial intelligence: how to spot fraud and protect our identity - Telefónica · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMinwFBVV95cUxPTS1CSWhCdjItTFJnZ2k5SmZjT2VVVWtSV09vMWlEZDR2d0cyazZrSFh1Ql9iLVQtWGlDam1vV3hldm83eHpweWY4WHFkYWdTcnV4UHRuTVU4Vkd0N1JVWEdtUG5lcWJZcGh3QndENmNVUHBGMXpneWNNaXRZSkxmUjhsX1lidHpVazIxbUtPRXQ5ZHJrTnBpWTMtUFlDejQ?oc=5>)\n\n_使用人工智能进行语音克隆：如何识别欺诈并保护我们的身份 Telefónica_\n"
 }
