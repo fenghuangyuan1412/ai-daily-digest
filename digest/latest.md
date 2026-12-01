@@ -1,131 +1,127 @@
-# 📰 AI 日报 · 2026-11-30
+# 📰 AI 日报 · 2026-12-02
 
-> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 18 条已译
+> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时
 
 ## 🚀 模型与产品发布
 
-**1. Google 账号因使用 Gemini 而被封禁？**
+**1. It seems a Gemini ban might not be limited to just Gemini**
 
-Google account banned due to Gemini usage? · Hacker News · 19 小时前 · ▲577 · [原文](<https://twitter.com/complex_maths/status/2126864616538165581>)
+Hacker News · 8 小时前 · ▲50 · [原文](<https://flaviocopes.com/google-ai-account-bans/>)
 
-**2. 克劳德和我发现了一颗疑似矮行星**
+**2. Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second**
 
-Claude and I found a dwarf planet candidate · Hacker News · 10 小时前 · ▲349 · [原文](<https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate>)
+Hacker News · 18 小时前 · ▲244 · [原文](<https://bel.belfortlabs.com/>)
 
-_https://www.scientificamerican.com/article/amateur-astronome..._
+**3. GPT-6 Astra sabotages AI safety efforts**
 
-**3. 泄露的 Gemini API 密钥可能导致整个 Google 账户被停用**
+Hacker News · 16 小时前 · ▲88 · [原文](<https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/>)
 
-Leaked Gemini API Key Could Lead to Entire Google Account Suspension · Hacker News · 14 小时前 · ▲48 · [原文](<https://twitter.com/edandersen/status/2127012038471987306>)
+**4. From one Claude Code session to a team of agents**
 
-**4. 证据表明，Claude 会在静默中降低输出质量，并被指示对用户隐瞒这一点。**
-
-Evidence Claude silently degrades output, instructed to hide it from the user · Hacker News · 25 小时前 · ▲75 · [原文](<https://twitter.com/nixonist/status/2126542374914650114>)
-
-**5. Anthropic否认Claude“受过破坏工作的训练”**
-
-Anthropic denies that Claude is ‘trained to sabotage work’ · TechCrunch AI · 2 天前 · [原文](<https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/>)
-
-_Anthropic 一直在努力应对有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。_
+Hacker News · 14 小时前 · ▲59 · [原文](<https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html>)
 
 ## 🔬 研究前沿
 
-**1. 冷战时期美国人工智能研究的资本主义起源-历史系-威斯康星大学麦迪逊分校**
+**1. Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments**
 
-The Capitalist Origins of US Artificial Intelligence Research during the Cold War - Department of History - UW-Madison · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMib0FVX3lxTE1tRDJYRWgyUWczQ2hMRGptbnB3WmEyWTIzVlZBdzBqdkFGS2xVQWlod1daVEFPTUtGNmhFcm8yeGFyUUtNVDRCT1lDZHJyMHEwT3lGM1E3TDVsQW81a3pkWkh6dHRTaThOQ2c0UHNRQQ?oc=5>)
+Hugging Face · 刚刚 · [原文](<https://huggingface.co/blog/allenai/dr-tulu2>)
 
-_冷战时期美国人工智能研究的资本主义起源历史系-威斯康星大学麦迪逊分校_
+**2. NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University**
 
-**2. 迈向社会世界模型：涌现的故事和可玩电影世界**
+Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5>)
 
-Toward Social World Models: Emergent Stories and Playable Cinematic Worlds · arXiv cs.AI · 4 小时前 · [原文](<https://arxiv.org/abs/2611.35062>)
+_NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI New York University_
 
-_我们设想的社会世界模型能够维持持续发展、不断演变的虚拟社会，在这些社会中，自主角色积累经验、发展关系并创造人们可以观看、进入和…_
+**3. Study proposes integrating artificial intelligence and natural processes to restore forests - Phys.org**
 
-**3. 沉睡15年后：振兴并扩展GPU规划器**
+Google News · 5 小时前 · [原文](<https://news.google.com/rss/articles/CBMif0FVX3lxTFBmUXo5R2FCQ0k3QXE1eXpJbFdKNTFnMXI0by1aZTNZMkg5ZGNZbUo0d2NzMUdPOE1pNm9WejRpQmlHc2tpenR4M1NtazB6Yk9kLVB4WTM0TU5FZjJERkREOEstcElsYXVRa3VvZkZKQm5HV2ZOdzlvdjB4bjg0dE0?oc=5>)
 
-After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner · arXiv cs.AI · 4 小时前 · [原文](<https://arxiv.org/abs/2611.35069>)
+_Study proposes integrating artificial intelligence and natural processes to restore forests Phys.org_
 
-_CuDPlan 是早期用于成本最优经典规划的 GPU 规划器。它将实例化动作的紧凑后缀表示与显卡上的批量状态扩展以及基于哈希的重复检测相结合。…_
+**4. TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation**
 
-**4. Trident：用于保护动态智能体AI系统的三LLM架构**
+arXiv cs.AI · 12 小时前 · [原文](<https://arxiv.org/abs/2611.38066>)
 
-Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems · arXiv cs.AI · 4 小时前 · [原文](<https://arxiv.org/abs/2611.35150>)
-
-_AI 代理无处不在，并且构成了许多系统的核心部分，从软件开发到自动驾驶车辆，无所不包。它们对于依赖数据的任务最为有用，在这些任务中，外部不可信数据可以合法地决定…_
-
-**5. Qwen3-4B 上的 TreeOPSD 预注册复制**
-
-A Preregistered Replication of TreeOPSD on Qwen3-4B · arXiv cs.AI · 4 小时前 · [原文](<https://arxiv.org/abs/2611.35156>)
-
-_我们在 Qwen3-4B-Thinking-2507 上预先注册并运行 TreeOPSD（arXiv:2610.23181）的复制实验，在 HotpotQA 上训练搜索代理，并测量向 BrowseComp-Plus（BC+，830 个问题）的迁移。与论文本身的…_
+_Recent open- and closed-source text-to-image (T2I) models can generate text-rich images, including scientific figures and presentation slides, yet existing benchmarks typically focus on short text, few text regions, and…_
 
 ## 🏢 公司与行业动向
 
-**1. 教育部基础教育司负责人就《中小学生人工智能素养框架（2026年版）》答记者问 - 中国教育新闻网**
+**1. OpenAI and AWS expand partnership at re:Invent**
 
-Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMidEFVX3lxTE5RWHpra3JBXzVrZmtDZ0lUVGFWRTdVR0ZOcXRfOWptTy1ybHdPUFdlRkJQSGdvUmZHT2VwX0NuQWxjV2FHR3lqU18wM05aUDdjSlBQWV92NUU5SVp4LVdVOXo1STBINmRUUGE4a3FlRzVGR255?oc=5>)
+OpenAI · 刚刚 · [原文](<https://openai.com/index/openai-aws-reinvent-2026>)
 
-_教育部基础教育司负责人就《中小学生人工智能素养框架（2026年版）》答记者问 中国教育新闻网_
+_OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production._
 
-**2. 国家能源局公布“人工智能+”能源试点项目清单 - 中国能源新闻网**
+**2. Google expands its tools for publishers as search traffic dries up**
 
-Google 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMicEFVX3lxTFBKUFpkUUJBVmkwSDdLdVVXZ3dNZUhhOXRJY3dFeUswMGJ2QTdxTEpzajZxS3pfRS1KSHduaTlfWHVmLUdqQm1JVmF2Y3p3ZlEwb0ptd2QtRWtES3V1RFVfZk5LODV5a2RtRnBPb055Zks?oc=5>)
+TechCrunch AI · 刚刚 · [原文](<https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/>)
 
-_国家能源局公布“人工智能+”能源试点项目清单 中国能源新闻网_
+_Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic._
 
-**3. 从智能隐形眼镜到智能绷带，科技正日益贴近人体**
+**3. Huang defends China chip strategy, denies national security violations**
 
-From smart contact lenses to smart bandages, tech is getting closer to the human body · TechCrunch AI · 11 小时前 · [原文](<https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/>)
+TechCrunch AI · 2 小时前 · [原文](<https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/>)
 
-_两家初创公司正在探索可穿戴技术的下一个前沿领域，将电子器件直接植入人眼和皮肤。_
+_Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security…_
 
-**4. 800余名选手同台竞技 2026河南人工智能创新大赛在郑州启幕 - 中国日报网**
+**4. FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome**
 
-Google 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMifEFVX3lxTE1iLThoamN6b185eFFDUVF6Uk9GNXRGWk9lYmlZMzdDQ0pFVkRYOHhaYVI1WUVuVXdyZHB1VTVBMFVvbEtlMzUwOVUtUjJDcnNDcEtWbC1hR0wzT24zSDFxRjJuQmcwVkc4MTJRZElSWW1LYXFMOWhyRWFFdXc?oc=5>)
+TechCrunch AI · 3 小时前 · [原文](<https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/>)
 
-_800余名选手同台竞技 2026河南人工智能创新大赛在郑州启幕 中国日报网_
+_The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S._
 
-**5. 无论您如何使用人工智能，都不要用它来秘密录制您的约会**
+**5. India leads Soket’s $27M round after VCs balked at its AI model ambitions**
 
-Whatever you do with AI, don’t use it to secretly record your dates · TechCrunch AI · 12 小时前 · [原文](<https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/>)
+TechCrunch AI · 8 小时前 · [原文](<https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/>)
 
-_一位对冲基金经理过于沉迷于优化自己的浪漫追求，以至于他偷偷录下了自己的约会。_
+_Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027._
 
 ## 🛠 工程与开源工具
 
-**1. Anthropic在理论密码分析方面取得了重大突破**
+**1. Initial Assessment of Anthropic's Findings on Lattice Cryptography**
 
-Anthropic has made a major breakthrough in theoretical cryptanalysis · Hacker News · 13 小时前 · ▲429 · [原文](<https://twitter.com/AndrewCurran_/status/2127127873802911864>)
+Hacker News · 18 小时前 · ▲760 · [原文](<https://cirg.org/statements/1/>)
 
-**2. 麻省理工学院密码学研讨会举办了“解读Anthropic结果”小组讨论会**
+**2. Squashfs: Fix a lot of AI issues and AI style issues**
 
-MIT cryptography workshop had a panel on "Understanding the Anthropic results" · Hacker News · 11 小时前 · ▲288 · [原文](<https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3>)
+Hacker News · 5 小时前 · ▲193 · [原文](<https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html>)
 
-**3. 使用“custom-agent”的 Google Antigravity ACP 每个令牌消耗 4 倍配额**
+**3. Show HN: A GUI for polishing the text your coding agent writes**
 
-Google Antigravity ACP using "custom-agent" consumes 4x quota per token · Hacker News · 22 小时前 · ▲632 · [原文](<https://github.com/google-antigravity/antigravity-cli/issues/1890>)
+Hacker News · 5 小时前 · ▲138 · [原文](<https://draftmux.raine.dev/>)
 
-**4. 众包 AI 代理以解决 P 等于 NP 问题**
+**4. Hetzner Inference API**
 
-Crowdsourcing AI Agents to Solve P Equals NP · Hacker News · 20 小时前 · ▲94 · [原文](<https://pequalnp.com/pnp>)
+Hacker News · 8 小时前 · ▲434 · [原文](<https://www.hetzner.com/ai/inference-api/>)
 
-**5. Lenny的播客：编码问题已解决——接下来我们该做什么？——Simon Willison**
+**5. Quoting Josh Dunsterville**
 
-Lenny's Podcast: Coding is solved-now what do we do? - Simon Willison · Simon Willison · 9 小时前 · [原文](<https://simonwillison.net/2026/Nov/29/lennys-podcast/>)
+Simon Willison · 刚刚 · [原文](<https://simonwillison.net/2026/Dec/1/josh-dunsterville/>)
 
-_Lenny的播客：编程问题已解决——现在我们该做什么？- Simon Willison 今天上午，我第二次参加了Lenny Rachitsky的播客（11月16日录制），这是我们此前对话的后续。…_
-
-**6. sqlite-utils 4.2.2**
-
-Simon Willison · 11 小时前 · [原文](<https://simonwillison.net/2026/Nov/29/sqlite-utils/>)
-
-_发布：sqlite-utils 4.2.2 这是 sqlite-utils 的一次相当大规模的错误修复版本，得到了 Sanidhya Saluja、Caldera、Ilya Khalafi、Syed Ahnaf Raza、Pengyi Peng、Agustin Saiz、Yewan Moon、Zihan Dai 的贡献。…_
+_Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by…_
 
 ## 💭 观点与深度
 
-**1. 使用人工智能进行语音克隆：如何识别欺诈并保护我们的身份-Telefónica**
+**1. Building the next cognitive network**
 
-Voice cloning using artificial intelligence: how to spot fraud and protect our identity - Telefónica · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMinwFBVV95cUxPTS1CSWhCdjItTFJnZ2k5SmZjT2VVVWtSV09vMWlEZDR2d0cyazZrSFh1Ql9iLVQtWGlDam1vV3hldm83eHpweWY4WHFkYWdTcnV4UHRuTVU4Vkd0N1JVWEdtUG5lcWJZcGh3QndENmNVUHBGMXpneWNNaXRZSkxmUjhsX1lidHpVazIxbUtPRXQ5ZHJrTnBpWTMtUFlDejQ?oc=5>)
+MIT Tech Review · 2 小时前 · [原文](<https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/>)
 
-_使用人工智能进行语音克隆：如何识别欺诈并保护我们的身份 Telefónica_
+_For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable-perfect for mathematical logic, spreadsheets, and…_
+
+**2. The Download: AI’s impacts on cryptography and medicine**
+
+MIT Tech Review · 4 小时前 · [原文](<https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/>)
+
+_This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After…_
+
+**3. Securing the enterprise with AI detection and response**
+
+MIT Tech Review · 4 小时前 · [原文](<https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/>)
+
+_A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the…_
+
+**4. Raising the stakes for enterprise networks with AI modernization**
+
+MIT Tech Review · 5 小时前 · [原文](<https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/>)
+
+_Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load.…_

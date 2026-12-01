@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T16:50:40.671Z",
+  "windowHours": 36,
+  "sourcesTotal": 13,
+  "sourcesOk": 13,
+  "sourcesFailed": [],
+  "itemCount": 22,
+  "translatedCount": 0,
+  "sections": [
+    {
+      "key": "model",
+      "label": "🚀 模型与产品发布",
+      "items": [
+        {
+          "title": "It seems a Gemini ban might not be limited to just Gemini",
+          "titleZh": "",
+          "url": "https://flaviocopes.com/google-ai-account-bans/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-01T08:57:09.000Z",
+          "points": 50,
+          "discussion": "https://news.ycombinator.com/item?id=50712458"
+        },
+        {
+          "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+          "titleZh": "",
+          "url": "https://bel.belfortlabs.com/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-11-30T22:27:19.000Z",
+          "points": 244,
+          "discussion": "https://news.ycombinator.com/item?id=50707490"
+        },
+        {
+          "title": "GPT-6 Astra sabotages AI safety efforts",
+          "titleZh": "",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-01T00:22:15.000Z",
+          "points": 88,
+          "discussion": "https://news.ycombinator.com/item?id=50708911"
+        },
+        {
+          "title": "From one Claude Code session to a team of agents",
+          "titleZh": "",
+          "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-01T02:30:07.000Z",
+          "points": 59,
+          "discussion": "https://news.ycombinator.com/item?id=50710011"
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "🔬 研究前沿",
+      "items": [
+        {
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "titleZh": "",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "source": "Hugging Face",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-01T15:56:55.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI New York University",
+          "summaryZh": "",
+          "published": "2026-12-01T14:02:15.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Study proposes integrating artificial intelligence and natural processes to restore forests - Phys.org",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmUXo5R2FCQ0k3QXE1eXpJbFdKNTFnMXI0by1aZTNZMkg5ZGNZbUo0d2NzMUdPOE1pNm9WejRpQmlHc2tpenR4M1NtazB6Yk9kLVB4WTM0TU5FZjJERkREOEstcElsYXVRa3VvZkZKQm5HV2ZOdzlvdjB4bjg0dE0?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Study proposes integrating artificial intelligence and natural processes to restore forests Phys.org",
+          "summaryZh": "",
+          "published": "2026-12-01T12:00:06.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+          "titleZh": "",
+          "url": "https://arxiv.org/abs/2611.38066",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Recent open- and closed-source text-to-image (T2I) models can generate text-rich images, including scientific figures and presentation slides, yet existing benchmarks typically focus on short text, few text regions, and image-level or OCR-based aggregate metrics. This limits their ability to assess long-form content, multi-region layouts, and block-level stylistic and semantic relations. We introduce TextCanvasBench, a benchmark of 1,600 specification-guided samples spanning 8 domains and 38 subcategories of real-world text-rich visuals, from commercial posters and academic slides to digital interface panels. Required text ranges from short labels to more than 1,000 characters, and annotations identify text blocks and their roles. Our evaluation covers four complementary dimensions: glyph quality, textual content correctness, layout and style, and prompt-image semantic alignment. It assesses both image-level fidelity and block- and region-level properties, including position, orientation, reading order, typography, and selected facts and associations. Experiments on nine state-of-the-art open- and closed-source T2I models show that TextCanvasBench covers a wider range of practical scenarios and distinguishes models with similar scores on other benchmarks. Its rankings agree more closely with human judgments than those of most benchmarks in our comparison.",
+          "summaryZh": "",
+          "published": "2026-12-01T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "label": "🏢 公司与行业动向",
+      "items": [
+        {
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "titleZh": "",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "source": "OpenAI",
+          "alsoOn": [],
+          "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+          "summaryZh": "",
+          "published": "2026-12-01T16:30:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Google expands its tools for publishers as search traffic dries up",
+          "titleZh": "",
+          "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+          "summaryZh": "",
+          "published": "2026-12-01T16:01:24.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Huang defends China chip strategy, denies national security violations",
+          "titleZh": "",
+          "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+          "summaryZh": "",
+          "published": "2026-12-01T15:10:22.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+          "titleZh": "",
+          "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+          "summaryZh": "",
+          "published": "2026-12-01T14:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "titleZh": "",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+          "summaryZh": "",
+          "published": "2026-12-01T08:30:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "eng",
+      "label": "🛠 工程与开源工具",
+      "items": [
+        {
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "titleZh": "",
+          "url": "https://cirg.org/statements/1/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-11-30T22:55:32.000Z",
+          "points": 760,
+          "discussion": "https://news.ycombinator.com/item?id=50707834"
+        },
+        {
+          "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+          "titleZh": "",
+          "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-01T12:13:00.000Z",
+          "points": 193,
+          "discussion": "https://news.ycombinator.com/item?id=50713966"
+        },
+        {
+          "title": "Show HN: A GUI for polishing the text your coding agent writes",
+          "titleZh": "",
+          "url": "https://draftmux.raine.dev/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-01T11:29:50.000Z",
+          "points": 138,
+          "discussion": "https://news.ycombinator.com/item?id=50713581"
+        },
+        {
+          "title": "Hetzner Inference API",
+          "titleZh": "",
+          "url": "https://www.hetzner.com/ai/inference-api/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-01T08:51:47.000Z",
+          "points": 434,
+          "discussion": "https://news.ycombinator.com/item?id=50712416"
+        },
+        {
+          "title": "Quoting Josh Dunsterville",
+          "titleZh": "",
+          "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX - Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+          "summaryZh": "",
+          "published": "2026-12-01T16:10:18.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "ideas",
+      "label": "💭 观点与深度",
+      "items": [
+        {
+          "title": "Building the next cognitive network",
+          "titleZh": "",
+          "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable-perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…",
+          "summaryZh": "",
+          "published": "2026-12-01T15:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "The Download: AI’s impacts on cryptography and medicine",
+          "titleZh": "",
+          "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…",
+          "summaryZh": "",
+          "published": "2026-12-01T13:10:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Securing the enterprise with AI detection and response",
+          "titleZh": "",
+          "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
+          "summaryZh": "",
+          "published": "2026-12-01T13:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Raising the stakes for enterprise networks with AI modernization",
+          "titleZh": "",
+          "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
+          "summaryZh": "",
+          "published": "2026-12-01T12:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    }
+  ],
+  "markdown": "# 📰 AI 日报 · 2026-12-02\n\n> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时\n\n## 🚀 模型与产品发布\n\n**1. It seems a Gemini ban might not be limited to just Gemini**\n\nHacker News · 8 小时前 · ▲50 · [原文](<https://flaviocopes.com/google-ai-account-bans/>)\n\n**2. Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second**\n\nHacker News · 18 小时前 · ▲244 · [原文](<https://bel.belfortlabs.com/>)\n\n**3. GPT-6 Astra sabotages AI safety efforts**\n\nHacker News · 16 小时前 · ▲88 · [原文](<https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/>)\n\n**4. From one Claude Code session to a team of agents**\n\nHacker News · 14 小时前 · ▲59 · [原文](<https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html>)\n\n## 🔬 研究前沿\n\n**1. Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments**\n\nHugging Face · 刚刚 · [原文](<https://huggingface.co/blog/allenai/dr-tulu2>)\n\n**2. NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University**\n\nGoogle News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5>)\n\n_NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI New York University_\n\n**3. Study proposes integrating artificial intelligence and natural processes to restore forests - Phys.org**\n\nGoogle News · 5 小时前 · [原文](<https://news.google.com/rss/articles/CBMif0FVX3lxTFBmUXo5R2FCQ0k3QXE1eXpJbFdKNTFnMXI0by1aZTNZMkg5ZGNZbUo0d2NzMUdPOE1pNm9WejRpQmlHc2tpenR4M1NtazB6Yk9kLVB4WTM0TU5FZjJERkREOEstcElsYXVRa3VvZkZKQm5HV2ZOdzlvdjB4bjg0dE0?oc=5>)\n\n_Study proposes integrating artificial intelligence and natural processes to restore forests Phys.org_\n\n**4. TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation**\n\narXiv cs.AI · 12 小时前 · [原文](<https://arxiv.org/abs/2611.38066>)\n\n_Recent open- and closed-source text-to-image (T2I) models can generate text-rich images, including scientific figures and presentation slides, yet existing benchmarks typically focus on short text, few text regions, and…_\n\n## 🏢 公司与行业动向\n\n**1. OpenAI and AWS expand partnership at re:Invent**\n\nOpenAI · 刚刚 · [原文](<https://openai.com/index/openai-aws-reinvent-2026>)\n\n_OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production._\n\n**2. Google expands its tools for publishers as search traffic dries up**\n\nTechCrunch AI · 刚刚 · [原文](<https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/>)\n\n_Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic._\n\n**3. Huang defends China chip strategy, denies national security violations**\n\nTechCrunch AI · 2 小时前 · [原文](<https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/>)\n\n_Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security…_\n\n**4. FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome**\n\nTechCrunch AI · 3 小时前 · [原文](<https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/>)\n\n_The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S._\n\n**5. India leads Soket’s $27M round after VCs balked at its AI model ambitions**\n\nTechCrunch AI · 8 小时前 · [原文](<https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/>)\n\n_Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027._\n\n## 🛠 工程与开源工具\n\n**1. Initial Assessment of Anthropic's Findings on Lattice Cryptography**\n\nHacker News · 18 小时前 · ▲760 · [原文](<https://cirg.org/statements/1/>)\n\n**2. Squashfs: Fix a lot of AI issues and AI style issues**\n\nHacker News · 5 小时前 · ▲193 · [原文](<https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html>)\n\n**3. Show HN: A GUI for polishing the text your coding agent writes**\n\nHacker News · 5 小时前 · ▲138 · [原文](<https://draftmux.raine.dev/>)\n\n**4. Hetzner Inference API**\n\nHacker News · 8 小时前 · ▲434 · [原文](<https://www.hetzner.com/ai/inference-api/>)\n\n**5. Quoting Josh Dunsterville**\n\nSimon Willison · 刚刚 · [原文](<https://simonwillison.net/2026/Dec/1/josh-dunsterville/>)\n\n_Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by…_\n\n## 💭 观点与深度\n\n**1. Building the next cognitive network**\n\nMIT Tech Review · 2 小时前 · [原文](<https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/>)\n\n_For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable-perfect for mathematical logic, spreadsheets, and…_\n\n**2. The Download: AI’s impacts on cryptography and medicine**\n\nMIT Tech Review · 4 小时前 · [原文](<https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/>)\n\n_This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After…_\n\n**3. Securing the enterprise with AI detection and response**\n\nMIT Tech Review · 4 小时前 · [原文](<https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/>)\n\n_A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the…_\n\n**4. Raising the stakes for enterprise networks with AI modernization**\n\nMIT Tech Review · 5 小时前 · [原文](<https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/>)\n\n_Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load.…_\n"
+}
