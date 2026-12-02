@@ -1,127 +1,131 @@
-# 📰 AI 日报 · 2026-12-02
+# 📰 AI 日报 · 2026-12-03
 
 > 22 条 · 13/13 个源正常 · 覆盖最近 36 小时
 
 ## 🚀 模型与产品发布
 
-**1. It seems a Gemini ban might not be limited to just Gemini**
+**1. Gemini 4 Live and Gemini 4 Live Translate**
 
-Hacker News · 8 小时前 · ▲50 · [原文](<https://flaviocopes.com/google-ai-account-bans/>)
+Hacker News · 5 小时前 · ▲109 · [原文](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/>)
 
-**2. Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second**
+**2. The demand for frontier intelligence**
 
-Hacker News · 18 小时前 · ▲244 · [原文](<https://bel.belfortlabs.com/>)
+OpenAI · 2 小时前 · [原文](<https://openai.com/index/the-demand-for-frontier-intelligence>)
 
-**3. GPT-6 Astra sabotages AI safety efforts**
+_OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities._
 
-Hacker News · 16 小时前 · ▲88 · [原文](<https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/>)
+**3. Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost**
 
-**4. From one Claude Code session to a team of agents**
+Ars Technica AI · 3 小时前 · [原文](<https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/>)
 
-Hacker News · 14 小时前 · ▲59 · [原文](<https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html>)
+_Google's voice models are finally getting the Gemini 4 treatment._
+
+**4. Accurate scientific data curation and citation verification with Google Antigravity**
+
+Google DeepMind · 29 小时前 · [原文](<https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/>)
+
+_New Scientific Literature customizations to turn papers into datasets and verified manuscripts._
 
 ## 🔬 研究前沿
 
-**1. Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments**
+**1. CellGemma: Predicting cell responses to help accelerate cancer research**
 
-Hugging Face · 刚刚 · [原文](<https://huggingface.co/blog/allenai/dr-tulu2>)
+Google DeepMind · 29 小时前 · [原文](<https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/>)
 
-**2. NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University**
+**2. Artificial intelligence and the future of public opinion research - Nature**
 
-Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5>)
+Google News · 6 小时前 · [原文](<https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQ1phckluV04zTmtTV2NXQThGQXcxanp1RkxWMVlEWG03SFJlbUZNSkc1eWVQMTM3RGxjUG1ZVzl5LUtpUTRvNFZjbVpLM2Z3Rm9NTVFHeG1WSEU2UEJN?oc=5>)
 
-_NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI New York University_
+_Artificial intelligence and the future of public opinion research Nature_
 
-**3. Study proposes integrating artificial intelligence and natural processes to restore forests - Phys.org**
+**3. Forget the hyperbole. Here's what Anthropic's encryption paper really means.**
 
-Google News · 5 小时前 · [原文](<https://news.google.com/rss/articles/CBMif0FVX3lxTFBmUXo5R2FCQ0k3QXE1eXpJbFdKNTFnMXI0by1aZTNZMkg5ZGNZbUo0d2NzMUdPOE1pNm9WejRpQmlHc2tpenR4M1NtazB6Yk9kLVB4WTM0TU5FZjJERkREOEstcElsYXVRa3VvZkZKQm5HV2ZOdzlvdjB4bjg0dE0?oc=5>)
+Ars Technica AI · 27 小时前 · [原文](<https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/>)
 
-_Study proposes integrating artificial intelligence and natural processes to restore forests Phys.org_
+_New algorithm is wildly impractical. Here's why it matters anyway._
 
-**4. TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation**
+**4. Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics**
 
-arXiv cs.AI · 12 小时前 · [原文](<https://arxiv.org/abs/2611.38066>)
+arXiv cs.AI · 17 小时前 · [原文](<https://arxiv.org/abs/2612.00004>)
 
-_Recent open- and closed-source text-to-image (T2I) models can generate text-rich images, including scientific figures and presentation slides, yet existing benchmarks typically focus on short text, few text regions, and…_
+_Accurate prediction of battery ageing is limited not only by parameter uncertainty, but also by physical mechanisms that are absent from the governing model and progressively emerge during long-term operation. Existing…_
 
 ## 🏢 公司与行业动向
 
-**1. OpenAI and AWS expand partnership at re:Invent**
+**1. OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots**
 
-OpenAI · 刚刚 · [原文](<https://openai.com/index/openai-aws-reinvent-2026>)
+OpenAI · 21 小时前 · [原文](<https://openai.com/index/expanding-our-salesforce-partnership>)
+
+_OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin._
+
+**2. OpenAI and AWS expand partnership at re:Invent**
+
+OpenAI · 30 小时前 · [原文](<https://openai.com/index/openai-aws-reinvent-2026>)
 
 _OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production._
 
-**2. Google expands its tools for publishers as search traffic dries up**
+**3. Nvidia CEO Jensen Huang’s hearing in a word: Yikes**
 
-TechCrunch AI · 刚刚 · [原文](<https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/>)
+TechCrunch AI · 5 小时前 · [原文](<https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/>)
 
-_Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic._
+_In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him._
 
-**3. Huang defends China chip strategy, denies national security violations**
+**4. OpenAI rolls out Dots agent to ChatGPT Plus**
 
-TechCrunch AI · 2 小时前 · [原文](<https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/>)
+TechCrunch AI · 8 小时前 · [原文](<https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/>)
 
-_Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security…_
-
-**4. FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome**
-
-TechCrunch AI · 3 小时前 · [原文](<https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/>)
-
-_The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S._
-
-**5. India leads Soket’s $27M round after VCs balked at its AI model ambitions**
-
-TechCrunch AI · 8 小时前 · [原文](<https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/>)
-
-_Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027._
+_OpenAI is also updating ChatGPT mobile app's design with a tab for dots._
 
 ## 🛠 工程与开源工具
 
-**1. Initial Assessment of Anthropic's Findings on Lattice Cryptography**
+**1. Anthropic and OpenAI should release their secret internal models**
 
-Hacker News · 18 小时前 · ▲760 · [原文](<https://cirg.org/statements/1/>)
+Hacker News · 2 小时前 · ▲280 · [原文](<https://www.dwarkesh.com/p/no-internal-external-gap>)
 
-**2. Squashfs: Fix a lot of AI issues and AI style issues**
+**2. Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth**
 
-Hacker News · 5 小时前 · ▲193 · [原文](<https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html>)
+Hacker News · 刚刚 · ▲120 · [原文](<https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html>)
 
-**3. Show HN: A GUI for polishing the text your coding agent writes**
+**3. AI 'prepping' for the medium term**
 
-Hacker News · 5 小时前 · ▲138 · [原文](<https://draftmux.raine.dev/>)
+Hacker News · 6 小时前 · ▲142 · [原文](<https://anil.recoil.org/notes/ai-prepping>)
 
-**4. Hetzner Inference API**
+**4. Truss: A programming language optimized for agent-written software**
 
-Hacker News · 8 小时前 · ▲434 · [原文](<https://www.hetzner.com/ai/inference-api/>)
+Hacker News · 3 小时前 · ▲76 · [原文](<https://github.com/finiteloop/truss>)
 
-**5. Quoting Josh Dunsterville**
+**5. AI adoption is an org design problem**
 
-Simon Willison · 刚刚 · [原文](<https://simonwillison.net/2026/Dec/1/josh-dunsterville/>)
-
-_Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by…_
+Hacker News · 4 小时前 · ▲79 · [原文](<https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem>)
 
 ## 💭 观点与深度
 
-**1. Building the next cognitive network**
+**1. This Artificial Intelligence (AI) Stock Has Defied the Sell-Off and Doubled in 2026. Here’s Why It Can Soar Higher in 2027 - Yahoo Finance**
 
-MIT Tech Review · 2 小时前 · [原文](<https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/>)
+Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMipwFBVV95cUxNQTJJOWtLVHVpck5KUHQ0eDhZdkdvejZkM2JOcmF2elR6ejZBVWU0N19MV3hPaGhMZjFiTmhzZlRKOWF1dUdhT3ItNmhBMEdlSW54bm9jeWh3SVlfQkgzVWF1bGQ1OU02QnVnRHA0ZlBuMlR6eDBha2JhVFJWclA2WVNpM2FVdm9EWjZ6WDhZd2RVMGZ6cWROc0FCaDhTQVhOV0NoMHEwOA?oc=5>)
+
+_This Artificial Intelligence (AI) Stock Has Defied the Sell-Off and Doubled in 2026. Here’s Why It Can Soar Higher in 2027 Yahoo Finance_
+
+**2. Roundtables: What’s Working, What’s Changing, What’s Next in 2027**
+
+MIT Tech Review · 12 小时前 · [原文](<https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/>)
+
+_Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in…_
+
+**3. How artificial intelligence is offering new hope for stroke patients in Alaska - University of Cincinnati**
+
+Google News · 4 小时前 · [原文](<https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVdFUzcHZyS2JySUZDdjAzRGNsdkRJMnhTQkZNd0EzaWZhSTFHd2MzWkI2UjlzSkc3dEdHRTNCME5sc1BrWlJGTjAyNF85Nkw5T3VjMmhpRnhrRExOaHItMWJrUnpCZw?oc=5>)
+
+_How artificial intelligence is offering new hope for stroke patients in Alaska University of Cincinnati_
+
+**4. Building the next cognitive network**
+
+MIT Tech Review · 31 小时前 · [原文](<https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/>)
 
 _For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable-perfect for mathematical logic, spreadsheets, and…_
 
-**2. The Download: AI’s impacts on cryptography and medicine**
+**5. The Download: AI’s impacts on cryptography and medicine**
 
-MIT Tech Review · 4 小时前 · [原文](<https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/>)
+MIT Tech Review · 33 小时前 · [原文](<https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/>)
 
 _This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After…_
-
-**3. Securing the enterprise with AI detection and response**
-
-MIT Tech Review · 4 小时前 · [原文](<https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/>)
-
-_A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the…_
-
-**4. Raising the stakes for enterprise networks with AI modernization**
-
-MIT Tech Review · 5 小时前 · [原文](<https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/>)
-
-_Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load.…_
