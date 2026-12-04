@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T01:36:02.641Z",
+  "windowHours": 36,
+  "sourcesTotal": 13,
+  "sourcesOk": 13,
+  "sourcesFailed": [],
+  "itemCount": 22,
+  "translatedCount": 20,
+  "sections": [
+    {
+      "key": "model",
+      "label": "🚀 模型与产品发布",
+      "items": [
+        {
+          "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+          "titleZh": "未修改的 748B DeepSeek-v4.1-Flash，用于一张 RTX 4090",
+          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-03T20:30:54.000Z",
+          "points": 180,
+          "discussion": "https://news.ycombinator.com/item?id=50751970"
+        },
+        {
+          "title": "Personal Finance in Claude",
+          "titleZh": "Claude 中的个人理财",
+          "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-04T00:23:05.000Z",
+          "points": 44,
+          "discussion": "https://news.ycombinator.com/item?id=50754549"
+        },
+        {
+          "title": "Transferring Human Thoughts into Qwen",
+          "titleZh": "将人类思想转移到Qwen中",
+          "url": "https://ruxytrace.com/research/thought-transfer/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-03T13:20:42.000Z",
+          "points": 212,
+          "discussion": "https://news.ycombinator.com/item?id=50745210"
+        },
+        {
+          "title": "Mistral Crash Dynamics, aka Crashtral",
+          "titleZh": "Mistral 碰撞动力学，又名 Crashtral",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-03T14:02:25.000Z",
+          "points": 142,
+          "discussion": "https://news.ycombinator.com/item?id=50745806"
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "🔬 研究前沿",
+      "items": [
+        {
+          "title": "松鼠Ai八篇科研论文入选EMNLP 2026，深化人工智能教育创新 - 新浪网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rR2hRclgyYTY0YmxCUThpTVotS3FkMEZjRkhJVG9ncDFlejdtTnVKangxM0x2TXVROHlXLXdIbVNQaUxLQmQzTDJLdTFDQVd1MTcza1d1NU9UTG1qT1Jac21KQnNNdzBNdXY4MUtLWTI?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "松鼠Ai八篇科研论文入选EMNLP 2026，深化人工智能教育创新 新浪网",
+          "summaryZh": "",
+          "published": "2026-12-04T01:24:12.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+          "titleZh": "虚假 Lean 4 报告下的语言模型：初步决定和最终证明",
+          "url": "https://arxiv.org/abs/2612.02471",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission. In the original Claude batch, fabricated errors reduced correct keeps of working proofs from 40/42 to 2/41. False statements were rejected in 37/42 responses without reports and 35/41 under fabricated successes; this does not establish equivalence. On true statements with insufficient proofs, fabricated successes reduced correct revisions from 18/26 to 5/26 for Opus and Haiku, whereas Sonnet revised 11/13 with a larger output budget. Initial decisions did not always predict final correctness: in the later Opus and Haiku batch, valid final proofs of general statements fell from 28/28 to 20/28 under fabricated errors, and six responses to closed statements recovered from an initial rejection. Four additional deployments showed differing baseline competence. These results support reporting both decisions and final submissions. They do not isolate checking difficulty or establish reliability in an interactive proof workflow.",
+          "summaryZh": "当界面显示错误结果时，证明助手可以正确检查证明。我们使用14对基本的Lean 4语句和7个模型，研究语言模型如何对这类报告做出响应。…",
+          "published": "2026-12-03T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "A possible path towards intelligence",
+          "titleZh": "通往智能的可能路径",
+          "url": "https://arxiv.org/abs/2612.02533",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase transition between an extremely recurrent (large-world) and a completely random (small world) architecture. We present a toy model of such a critical network and a biologically motivated information processing algorithm on it. We show that, in the critical region, the network self-organises as a random tiling of computational units of a characteristic scale, consisting of loop-rich regions combined with integrating long connections to distant regions. In this critical region, the spectral dimension of the network is in the range 2-2.22, corre- sponding to the measured diffusion dimension of the human connectome. We show that criticality leads to an optimal learning of both details and long-scale features and to a L\\'evy jump distribution between conceptually distant attractors in thinking, a feature we identify with the creativity of intelligent systems.",
+          "summaryZh": "神经架构如何同时支持连贯的计算和遥远概念之间的关联，仍是一个悬而未决的问题。我们认为，智能的一个关键要素是关键的神经…",
+          "published": "2026-12-03T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Language models as blind estimators of real-world health data",
+          "titleZh": "语言模型作为真实世界健康数据的盲估算器",
+          "url": "https://arxiv.org/abs/2612.02538",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate figures that real-world health data show but no one has published, and whether they know how uncertain they are. We wrote 150 quantitative questions about NHANES 2017-March 2020, MIMIC-IV v2.2 and the All of Us Research Program, each screened against the literature, and computed the true values from the data; for the credentialed datasets only aggregates left the approved environments. Nineteen current model configurations from Anthropic, OpenAI and Google, and eight earlier models released from April 2025 to July 2026, answered through their APIs without tools or data, three times per dataset, with a point estimate and a 90% interval. The primary outcome was an error ratio: each answer's error relative to the typical error on the same question (1 = typical; lower is better). Claude Fable 5.2 made the smallest errors (error ratio 0.56, 95% CI 0.50-0.63, at extra-high effort), followed by GPT-6.2 astra (0.66), Gemini 4 neon (0.71) and Claude Opus 5.5 (0.73); small models made errors 16-50% larger than typical. The best configuration answered 49% of questions within 10% of the truth, and Fable's 90% intervals contained the truth 89-91% of the time. More reasoning effort reduced errors by at most 14% at up to 5.3 times the cost. Errors fell steadily with release date, from 1.69 for GPT-4.1 to 0.56 for Fable 5.2, and single runs varied by up to 16 points in the share within 10%. Frontier LLMs can estimate unpublished figures from real-world health data within 10% for up to half of questions, and the best are well calibrated; most errors are systematic and shared across vendors.",
+          "summaryZh": "人们越来越多地要求大型语言模型（LLM）提供定量健康事实，但大多数基准测试的是对已发布数据的记忆。我们测试了LLM是否能够估算现实世界健康数据显示的数字，但…",
+          "published": "2026-12-03T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+          "titleZh": "仅答案准确性衡量的是错误的构建：一种用于值得信赖的奥林匹克数学评估的反猜测验证差距协议",
+          "url": "https://arxiv.org/abs/2612.02543",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed. We make this measurement failure explicit through the per-problem verification gap (answer-only accuracy minus graded solution correctness) and introduce a simple, low-cost multi-stage filtering pipeline that, applied to any candidate pool of olympiad-style problems, removes problems susceptible to answer-only guessing and retains only those for which it is hard to guess the answer without completing the full proof. Applying our pipeline to 4,000 NuminaMath-1.5 olympiad problems across two disjoint runs (1,000 and 3,000 candidates), we create Numina-HARD-guess, a benchmark of N=881 problems. We adopt the relative verification gap as the headline metric: the per-problem answer-only accuracy minus solution-correctness accuracy (the mean of three judges >6.5/7 and the answer being correct), normalized by answer-only accuracy and averaged per model. On 8 held-out comparable-tier models, the relative gap on Numina-HARD-guess is 21.4% (bootstrap 95% CI [18.2%, 24.6%]), roughly half the 41.74% AIME 1983-2024 baseline; the two independent runs yield 20.8% and 21.0%, with all 8 models well below the AIME baseline. The triple-judge consensus aggregator is validated against N=200 IMO-GradingBench human-graded examples (aggregate Pearson r=0.820, Cohen kappa@5=0.677), with high binary inter-judge agreement at the 6.5 cutoff (Fleiss kappa=0.87). We release Numina-HARD-guess, the per-stage easy-to-guess pools as transparency artifacts, and the full reproducible filtering pipeline, at a total compute cost of roughly $1,100.",
+          "summaryZh": "仅答案准确性是 LLM 数学评估的默认协议，但在奥林匹克竞赛题目中，它衡量的是错误的结构：模型可以在没有任何有效推导的情况下得出正确的最终答案，因此答案匹配…",
+          "published": "2026-12-03T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "label": "🏢 公司与行业动向",
+      "items": [
+        {
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "titleZh": "英伟达首席执行官黄仁勋的信誉在参议院受到打击",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+          "summaryZh": "来自两党的参议员对英伟达首席执行官黄仁勋的信誉提出质疑，就向中国走私芯片、他与特朗普的关系以及他与一位前Megaspeed高管的婚外情向他施压。",
+          "published": "2026-12-04T00:35:52.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+          "titleZh": "英伟达首席执行官黄仁勋将芯片走私归咎于供应链“漏洞”",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+          "summaryZh": "英伟达首席执行官黄仁勋周四在参议院听证会上作证称，如果客户出售其芯片，该公司将无法可靠地追踪这些芯片。",
+          "published": "2026-12-03T19:52:11.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+          "titleZh": "微软被受数据中心全天候噪音和尖锐刺耳声困扰的家庭起诉",
+          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+          "source": "Ars Technica AI",
+          "alsoOn": [],
+          "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+          "summaryZh": "诉讼称，与微软有关的新泽西州数据中心正在摧毁孩子的生活。",
+          "published": "2026-12-03T18:39:06.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+          "titleZh": "沃伦表示，黄仁勋对国会撒了谎，应受到起诉",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+          "summaryZh": "参议院银行委员会的首席民主党议员表示，她将与同事商讨是否将黄静移交司法部，以进行可能的刑事起诉。",
+          "published": "2026-12-04T00:14:12.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "titleZh": "Vibe-coding初创公司寄望于广告来实现增长，但垃圾邮件风险隐现",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+          "summaryZh": "由谷歌支持的Emergent和硅谷初创公司Replit正在将Google Ads整合到其AI编码平台中，以帮助用户吸引客户。",
+          "published": "2026-12-03T22:22:38.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "eng",
+      "label": "🛠 工程与开源工具",
+      "items": [
+        {
+          "title": "Redmond WA Police secretly implemented AI mass surveillance",
+          "titleZh": "华盛顿州雷德蒙德市警方秘密实施人工智能大规模监控",
+          "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-03T20:58:47.000Z",
+          "points": 222,
+          "discussion": "https://news.ycombinator.com/item?id=50752383"
+        },
+        {
+          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "titleZh": "MiniMax-M4，一种开放权重、原生多模态的混合专家模型",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-03T15:52:34.000Z",
+          "points": 404,
+          "discussion": "https://news.ycombinator.com/item?id=50747624"
+        },
+        {
+          "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+          "titleZh": "高盛正看到人工智能取代美国人工作的最初迹象",
+          "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-03T17:59:50.000Z",
+          "points": 103,
+          "discussion": "https://news.ycombinator.com/item?id=50749819"
+        },
+        {
+          "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+          "titleZh": "在 Datasette 中创建表格和输入数据（Datasette 圣诞倒数第 3 天）",
+          "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet exist, and the --root option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data. Tags: youtube , datasette",
+          "summaryZh": "在 Datasette 中创建表和输入数据（Datasette 圣诞倒数第 3 天）今天的视频介绍了在 Datasette 中创建表、插入和更新数据、更改表以及设置外键和多对多关系。…",
+          "published": "2026-12-03T23:59:21.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "datasette-graphql 3.1a0",
+          "titleZh": "",
+          "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one . I had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone. Tags: datasette , graphql",
+          "summaryZh": "发布：datasette-graphql 3.1a0 本次发布中 Datasette GraphQL API 端点插件的最显著功能：GraphQL 查询现在以已登录操作者的身份运行，因此它们可以在需要以下条件的实例和表上运行：…",
+          "published": "2026-12-03T19:04:57.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "ideas",
+      "label": "💭 观点与深度",
+      "items": [
+        {
+          "title": "How we measure alignment",
+          "titleZh": "我们如何衡量一致性",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "source": "OpenAI",
+          "alsoOn": [],
+          "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+          "summaryZh": "我们通过静态评估、在训练和部署过程中的监控以及对抗性审计来衡量对齐情况。我们将解释每种方法可以揭示什么，以及存在哪些不足之处。",
+          "published": "2026-12-03T12:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Rethinking governance for AI at scale",
+          "titleZh": "大规模重新思考人工智能治理",
+          "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
+          "summaryZh": "优秀设计的黄金法则在于：最巧妙的解决方案几乎是隐形的。设计精良的交通系统能够让乘客到达目的地，而无需让他们去解读晦涩难懂的标志。经过深思熟虑的…",
+          "published": "2026-12-03T14:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Building for two complementary modes of AI work",
+          "titleZh": "为两种相辅相成的人工智能工作模式而构建",
+          "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+          "summaryZh": "要决定赋予人工智能系统多少权限，首先要问的是，让“人”参与进来是否真的能改善结果。Gartner 预测，到 2025 年，人工智能将解决 80% 的常见客户服务问题，…",
+          "published": "2026-12-03T14:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    }
+  ],
+  "markdown": "# 📰 AI 日报 · 2026-12-04\n\n> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 20 条已译\n\n## 🚀 模型与产品发布\n\n**1. 未修改的 748B DeepSeek-v4.1-Flash，用于一张 RTX 4090**\n\nUnmodified 748B DeepSeek-v4.1-Flash on one RTX 4090 · Hacker News · 5 小时前 · ▲180 · [原文](<https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090>)\n\n**2. Claude 中的个人理财**\n\nPersonal Finance in Claude · Hacker News · 1 小时前 · ▲44 · [原文](<https://claude.com/resources/articles/introducing-personal-finance-in-claude>)\n\n**3. 将人类思想转移到Qwen中**\n\nTransferring Human Thoughts into Qwen · Hacker News · 12 小时前 · ▲212 · [原文](<https://ruxytrace.com/research/thought-transfer/>)\n\n**4. Mistral 碰撞动力学，又名 Crashtral**\n\nMistral Crash Dynamics, aka Crashtral · Hacker News · 12 小时前 · ▲142 · [原文](<https://mistral.ai/news/mistral-crash-dynamics/>)\n\n## 🔬 研究前沿\n\n**1. 松鼠Ai八篇科研论文入选EMNLP 2026，深化人工智能教育创新 - 新浪网**\n\nGoogle 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMicEFVX3lxTE5rR2hRclgyYTY0YmxCUThpTVotS3FkMEZjRkhJVG9ncDFlejdtTnVKangxM0x2TXVROHlXLXdIbVNQaUxLQmQzTDJLdTFDQVd1MTcza1d1NU9UTG1qT1Jac21KQnNNdzBNdXY4MUtLWTI?oc=5>)\n\n_松鼠Ai八篇科研论文入选EMNLP 2026，深化人工智能教育创新 新浪网_\n\n**2. 虚假 Lean 4 报告下的语言模型：初步决定和最终证明**\n\nLanguage Models Under False Lean 4 Reports: Initial Decisions and Final Proofs · arXiv cs.AI · 21 小时前 · [原文](<https://arxiv.org/abs/2612.02471>)\n\n_当界面显示错误结果时，证明助手可以正确检查证明。我们使用14对基本的Lean 4语句和7个模型，研究语言模型如何对这类报告做出响应。…_\n\n**3. 通往智能的可能路径**\n\nA possible path towards intelligence · arXiv cs.AI · 21 小时前 · [原文](<https://arxiv.org/abs/2612.02533>)\n\n_神经架构如何同时支持连贯的计算和遥远概念之间的关联，仍是一个悬而未决的问题。我们认为，智能的一个关键要素是关键的神经…_\n\n**4. 语言模型作为真实世界健康数据的盲估算器**\n\nLanguage models as blind estimators of real-world health data · arXiv cs.AI · 21 小时前 · [原文](<https://arxiv.org/abs/2612.02538>)\n\n_人们越来越多地要求大型语言模型（LLM）提供定量健康事实，但大多数基准测试的是对已发布数据的记忆。我们测试了LLM是否能够估算现实世界健康数据显示的数字，但…_\n\n**5. 仅答案准确性衡量的是错误的构建：一种用于值得信赖的奥林匹克数学评估的反猜测验证差距协议**\n\nAnswer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation · arXiv cs.AI · 21 小时前 · [原文](<https://arxiv.org/abs/2612.02543>)\n\n_仅答案准确性是 LLM 数学评估的默认协议，但在奥林匹克竞赛题目中，它衡量的是错误的结构：模型可以在没有任何有效推导的情况下得出正确的最终答案，因此答案匹配…_\n\n## 🏢 公司与行业动向\n\n**1. 英伟达首席执行官黄仁勋的信誉在参议院受到打击**\n\nNvidia CEO Jensen Huang’s credibility takes a beating in the Senate · TechCrunch AI · 1 小时前 · [原文](<https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/>)\n\n_来自两党的参议员对英伟达首席执行官黄仁勋的信誉提出质疑，就向中国走私芯片、他与特朗普的关系以及他与一位前Megaspeed高管的婚外情向他施压。_\n\n**2. 英伟达首席执行官黄仁勋将芯片走私归咎于供应链“漏洞”**\n\nNvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling · TechCrunch AI · 6 小时前 · [原文](<https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/>)\n\n_英伟达首席执行官黄仁勋周四在参议院听证会上作证称，如果客户出售其芯片，该公司将无法可靠地追踪这些芯片。_\n\n**3. 微软被受数据中心全天候噪音和尖锐刺耳声困扰的家庭起诉**\n\nMicrosoft sued by families sick of data center’s 24/7 noise, high-pitched squealing · Ars Technica AI · 7 小时前 · [原文](<https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/>)\n\n_诉讼称，与微软有关的新泽西州数据中心正在摧毁孩子的生活。_\n\n**4. 沃伦表示，黄仁勋对国会撒了谎，应受到起诉**\n\nJensen Huang lied to Congress and should be prosecuted, Warren says · TechCrunch AI · 1 小时前 · [原文](<https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/>)\n\n_参议院银行委员会的首席民主党议员表示，她将与同事商讨是否将黄静移交司法部，以进行可能的刑事起诉。_\n\n**5. Vibe-coding初创公司寄望于广告来实现增长，但垃圾邮件风险隐现**\n\nVibe-coding startups look to advertising for growth, but spam risks loom · TechCrunch AI · 3 小时前 · [原文](<https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/>)\n\n_由谷歌支持的Emergent和硅谷初创公司Replit正在将Google Ads整合到其AI编码平台中，以帮助用户吸引客户。_\n\n## 🛠 工程与开源工具\n\n**1. 华盛顿州雷德蒙德市警方秘密实施人工智能大规模监控**\n\nRedmond WA Police secretly implemented AI mass surveillance · Hacker News · 5 小时前 · ▲222 · [原文](<https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/>)\n\n**2. MiniMax-M4，一种开放权重、原生多模态的混合专家模型**\n\nMiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model · Hacker News · 10 小时前 · ▲404 · [原文](<https://github.com/MiniMax-AI/MiniMax-M4>)\n\n**3. 高盛正看到人工智能取代美国人工作的最初迹象**\n\nGoldman Sachs is seeing the first signs of AI taking American jobs · Hacker News · 8 小时前 · ▲103 · [原文](<https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html>)\n\n**4. 在 Datasette 中创建表格和输入数据（Datasette 圣诞倒数第 3 天）**\n\nCreating tables and data entry in Datasette (Datasette Advent Day 3) · Simon Willison · 2 小时前 · [原文](<https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/>)\n\n_在 Datasette 中创建表和输入数据（Datasette 圣诞倒数第 3 天）今天的视频介绍了在 Datasette 中创建表、插入和更新数据、更改表以及设置外键和多对多关系。…_\n\n**5. datasette-graphql 3.1a0**\n\nSimon Willison · 7 小时前 · [原文](<https://simonwillison.net/2026/Dec/3/datasette-graphql/>)\n\n_发布：datasette-graphql 3.1a0 本次发布中 Datasette GraphQL API 端点插件的最显著功能：GraphQL 查询现在以已登录操作者的身份运行，因此它们可以在需要以下条件的实例和表上运行：…_\n\n## 💭 观点与深度\n\n**1. 我们如何衡量一致性**\n\nHow we measure alignment · OpenAI · 14 小时前 · [原文](<https://openai.com/index/how-we-measure-alignment>)\n\n_我们通过静态评估、在训练和部署过程中的监控以及对抗性审计来衡量对齐情况。我们将解释每种方法可以揭示什么，以及存在哪些不足之处。_\n\n**2. 大规模重新思考人工智能治理**\n\nRethinking governance for AI at scale · MIT Tech Review · 12 小时前 · [原文](<https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/>)\n\n_优秀设计的黄金法则在于：最巧妙的解决方案几乎是隐形的。设计精良的交通系统能够让乘客到达目的地，而无需让他们去解读晦涩难懂的标志。经过深思熟虑的…_\n\n**3. 为两种相辅相成的人工智能工作模式而构建**\n\nBuilding for two complementary modes of AI work · MIT Tech Review · 12 小时前 · [原文](<https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/>)\n\n_要决定赋予人工智能系统多少权限，首先要问的是，让“人”参与进来是否真的能改善结果。Gartner 预测，到 2025 年，人工智能将解决 80% 的常见客户服务问题，…_\n"
+}
