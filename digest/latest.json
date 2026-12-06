@@ -1,106 +1,40 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T08:37:33.026Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T08:22:29.728Z",
   "windowHours": 36,
   "sourcesTotal": 13,
   "sourcesOk": 13,
   "sourcesFailed": [],
-  "itemCount": 22,
-  "translatedCount": 21,
+  "itemCount": 17,
+  "translatedCount": 0,
   "sections": [
     {
       "key": "model",
       "label": "🚀 模型与产品发布",
       "items": [
         {
-          "title": "Claude still falls for old jailbreak exploits",
-          "titleZh": "克劳德仍然会中招于旧的越狱漏洞利用",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "title": "I gave Claude a $100 drone and some instructions",
+          "titleZh": "",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
           "source": "Hacker News",
           "alsoOn": [],
           "summary": "",
           "summaryZh": "",
-          "published": "2026-12-04T18:03:19.000Z",
-          "points": 349,
-          "discussion": "https://news.ycombinator.com/item?id=50764475"
+          "published": "2026-12-05T23:13:03.000Z",
+          "points": 168,
+          "discussion": "https://news.ycombinator.com/item?id=50778976"
         },
         {
-          "title": "Expanding AI access for California’s public servants",
-          "titleZh": "为加利福尼亚州的公务员提供更多使用人工智能的机会",
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
-          "source": "OpenAI",
-          "alsoOn": [],
-          "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-          "summaryZh": "符合条件的加利福尼亚州和地方政府机构可以获得 ChatGPT 企业版，无需支付每位用户的月度平台费，且使用费可享五折优惠。了解如何申请报价。",
-          "published": "2026-12-04T16:00:00.000Z",
-          "points": 0,
-          "discussion": ""
-        },
-        {
-          "title": "Sierra completes 3 months of work in 2 days with Codex",
-          "titleZh": "Sierra 使用 Codex 在 2 天内完成了 3 个月的工作量",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "source": "OpenAI",
-          "alsoOn": [],
-          "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-          "summaryZh": "Sierra 使用 Codex 构建和扩展内部 AI 平台，帮助员工查找答案、为会议做准备、交付代码等。",
-          "published": "2026-12-04T00:00:00.000Z",
-          "points": 0,
-          "discussion": ""
-        },
-        {
-          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "titleZh": "欢迎来到 Qwen 4：设备上的尖端智能",
-          "url": "https://huggingface.co/blog/qwen4",
-          "source": "Hugging Face",
-          "alsoOn": [],
-          "summary": "",
-          "summaryZh": "",
-          "published": "2026-12-04T00:00:00.000Z",
-          "points": 0,
-          "discussion": ""
-        },
-        {
-          "title": "Ash: a leading Physical AI model built for the edge",
-          "titleZh": "Ash：专为边缘计算打造的领先物理 AI 模型",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "source": "Hugging Face",
-          "alsoOn": [],
-          "summary": "",
-          "summaryZh": "",
-          "published": "2026-12-04T15:30:06.000Z",
-          "points": 0,
-          "discussion": ""
-        }
-      ]
-    },
-    {
-      "key": "research",
-      "label": "🔬 研究前沿",
-      "items": [
-        {
-          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-          "titleZh": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
-          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+          "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "titleZh": "",
+          "url": "https://ghollbeck.github.io/claude-coke-blog/",
           "source": "Hacker News",
           "alsoOn": [],
-          "summary": "https://archive.ph/vNsW4",
+          "summary": "",
           "summaryZh": "",
-          "published": "2026-12-04T22:01:24.000Z",
-          "points": 179,
-          "discussion": "https://news.ycombinator.com/item?id=50767519"
-        },
-        {
-          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-          "titleZh": "Apollo Research高管表示，OpenAI正在限制其独立评估员",
-          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-          "source": "TechCrunch AI",
-          "alsoOn": [],
-          "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-          "summaryZh": "OpenAI 在其实验室中接待独立评估员的试点项目已经招致投诉。",
-          "published": "2026-12-04T21:02:42.000Z",
-          "points": 0,
-          "discussion": ""
+          "published": "2026-12-06T00:06:27.000Z",
+          "points": 64,
+          "discussion": "https://news.ycombinator.com/item?id=50779417"
         }
       ]
     },
@@ -109,62 +43,74 @@
       "label": "🏢 公司与行业动向",
       "items": [
         {
-          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "titleZh": "在新的SEC备案文件中，随着黄仁勋调查的继续，Nvidia将矛头指向了自己的高管。",
-          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "titleZh": "",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
           "source": "TechCrunch AI",
           "alsoOn": [],
-          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-          "summaryZh": "该公司在解释季度报告为何逾期时指出，“高层基调”存在问题。",
-          "published": "2026-12-05T01:29:08.000Z",
+          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "summaryZh": "",
+          "published": "2026-12-05T20:22:40.000Z",
           "points": 0,
           "discussion": ""
         },
         {
-          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-          "titleZh": "据报道，OpenAI 的年化收入徘徊在 500 亿美元左右",
-          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-          "source": "TechCrunch AI",
-          "alsoOn": [],
-          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-          "summaryZh": "据报道，本季度的收入停滞不前，但该公司表示，其两款全新Frontier车型也存在计费问题，广告收入可能会有所改善。",
-          "published": "2026-12-05T00:14:47.000Z",
-          "points": 0,
-          "discussion": ""
-        },
-        {
-          "title": "Anthropic investor calls for global AI regulations or risk extinction - BBC",
-          "titleZh": "Anthropic投资者呼吁制定全球人工智能监管法规，否则将面临灭绝风险-英国广播公司",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
+          "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - AP News",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5",
           "source": "Google News",
           "alsoOn": [],
-          "summary": "Anthropic investor calls for global AI regulations or risk extinction BBC",
-          "summaryZh": "Anthropic 投资者呼吁制定全球人工智能监管法规，否则将面临灭绝风险 BBC",
-          "published": "2026-12-05T06:01:17.000Z",
+          "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online AP News",
+          "summaryZh": "",
+          "published": "2026-12-05T21:25:00.000Z",
           "points": 0,
           "discussion": ""
         },
         {
-          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-          "titleZh": "黄仁勋的证词让英伟达的麻烦变得更大",
-          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-          "source": "TechCrunch AI",
-          "alsoOn": [],
-          "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-          "summaryZh": "黄仁勋前往国会山是为了平息一起芯片走私事件，但结果却适得其反。",
-          "published": "2026-12-04T18:52:15.000Z",
-          "points": 0,
-          "discussion": ""
-        },
-        {
-          "title": "两家美国人工智能公司面临欧盟正式调查 - 京报网",
+          "title": "Is Artificial Intelligence Behind the Latest Cryptocurrency Market Crash? - South Florida Reporter",
           "titleZh": "",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9paUNlZ1UxNUtISmpEVGVBWXl0dFdzdlBWbWMybDdnekdMSXhOWGRkWXItc29PeGU4dnpzZzU1cU9KOXUyS0VOZ0Y3aTVFQVZ6SnBaaDhBSE1IUnMxTWc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlBJM0locFhHTmdwa0JYRVBEeWRuREZTUnBYNEx6a2pnSFVNRWRwWnJ6S3RPWUc3YjFnNlBZcFBRRHduTVNRbWJfNXBjMGp5NGtpQXJqYm5RYlBnNlc0ZkprWGNvRXJNV1VpbXY0cUkwQXJSQnV3SnY2ZFlncWhfZDE5b1YxWkNZS1JnWXY0V0NENUNoNmxCN0JXRm50b3hDbndncTQ1OWg4dw?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Is Artificial Intelligence Behind the Latest Cryptocurrency Market Crash? South Florida Reporter",
+          "summaryZh": "",
+          "published": "2026-12-06T06:09:26.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "过半项目聚焦民生！人工智能创新大赛北京区域赛收官 - 京报网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MVmtzRHdwRGJ1NjBoVkwwNUNtTFgxMEtDLVNaSlY3RHlJY2FELUJRRThrVHk0REQ3VVRYWDBDSG1zejNXd1F0VU5NT3FhOGxlWmFBX05UcUQ1Q3duX3dIZWw4MkZLNGRXa3RhSml3Sk55QQ?oc=5",
           "source": "Google 新闻中文",
           "alsoOn": [],
-          "summary": "两家美国人工智能公司面临欧盟正式调查 京报网",
+          "summary": "过半项目聚焦民生！人工智能创新大赛北京区域赛收官 京报网",
           "summaryZh": "",
-          "published": "2026-12-05T07:15:23.000Z",
+          "published": "2026-12-06T04:54:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "titleZh": "",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+          "summaryZh": "",
+          "published": "2026-12-05T18:51:03.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "2026大湾区（官洲）医学人工智能大会召开 - 中国科技网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PV0FDYlpaNnNyZUExdG44aF9mQWplZmlnTWpkWS1jdUFxZXR2endWMlVTV2JiRkRfblpwSlhZbmsxSVNqbkNDNWdRdVdKZWE1dGtGTmM5UG9PeHB0MjdkREszY2dCang1dm1JWF9uOUI?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "2026大湾区（官洲）医学人工智能大会召开 中国科技网",
+          "summaryZh": "",
+          "published": "2026-12-06T03:39:07.000Z",
           "points": 0,
           "discussion": ""
         }
@@ -175,76 +121,78 @@
       "label": "🛠 工程与开源工具",
       "items": [
         {
-          "title": "My OpenAI Dot made a discovery without me asking",
-          "titleZh": "我的OpenAI Dot在没有我询问的情况下做出了发现",
-          "url": "https://echo.ls/dots-cwc/",
+          "title": "Anthropic is not living up to its ideals",
+          "titleZh": "",
+          "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
           "source": "Hacker News",
           "alsoOn": [],
           "summary": "",
           "summaryZh": "",
-          "published": "2026-12-05T00:32:42.000Z",
-          "points": 528,
-          "discussion": "https://news.ycombinator.com/item?id=50768834"
+          "published": "2026-12-05T20:43:01.000Z",
+          "points": 345,
+          "discussion": "https://news.ycombinator.com/item?id=50777628"
         },
         {
-          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "titleZh": "OpenAI：光滑四维庞加莱猜想被证伪 [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-          "source": "Hacker News",
-          "alsoOn": [],
-          "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo...",
-          "summaryZh": "",
-          "published": "2026-12-05T01:56:13.000Z",
-          "points": 184,
-          "discussion": "https://news.ycombinator.com/item?id=50769342"
-        },
-        {
-          "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-          "titleZh": "OpenAI数学论文：奇异四维球面，光滑庞加莱猜想不成立",
-          "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+          "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+          "titleZh": "",
+          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
           "source": "Hacker News",
           "alsoOn": [],
           "summary": "",
           "summaryZh": "",
-          "published": "2026-12-05T01:08:51.000Z",
-          "points": 97,
-          "discussion": "https://news.ycombinator.com/item?id=50769076"
+          "published": "2026-12-05T21:20:56.000Z",
+          "points": 181,
+          "discussion": "https://news.ycombinator.com/item?id=50777949"
         },
         {
-          "title": "C64 3D first person game written in assembly by an LLM",
-          "titleZh": "由大语言模型（LLM）用汇编语言编写的C64 3D第一人称游戏",
-          "url": "https://github.com/needlestack/lest-c64",
+          "title": "The bitter lesson for agent memory",
+          "titleZh": "",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
           "source": "Hacker News",
           "alsoOn": [],
           "summary": "",
           "summaryZh": "",
-          "published": "2026-12-04T19:33:25.000Z",
-          "points": 118,
-          "discussion": "https://news.ycombinator.com/item?id=50765708"
+          "published": "2026-12-06T00:06:28.000Z",
+          "points": 282,
+          "discussion": "https://news.ycombinator.com/item?id=50779419"
         },
         {
-          "title": "Who is accountable for the acts of AI systems?",
-          "titleZh": "谁应对人工智能系统的行为负责？",
-          "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "titleZh": "",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "source": "Hacker News",
+          "alsoOn": [
+            "OpenAI"
+          ],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-05T17:24:50.000Z",
+          "points": 90,
+          "discussion": "https://news.ycombinator.com/item?id=50775658"
+        },
+        {
+          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "titleZh": "",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
           "source": "Hacker News",
           "alsoOn": [],
           "summary": "",
           "summaryZh": "",
-          "published": "2026-12-04T19:20:57.000Z",
-          "points": 52,
-          "discussion": "https://news.ycombinator.com/item?id=50765531"
+          "published": "2026-12-06T02:30:00.000Z",
+          "points": 58,
+          "discussion": "https://news.ycombinator.com/item?id=50780294"
         },
         {
-          "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
-          "titleZh": "由于担心人工智能将破解其加密技术，比特币跌破5万美元",
-          "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+          "title": "All-Attention Transformer",
+          "titleZh": "",
+          "url": "https://arxiv.org/abs/1907.01470",
           "source": "Hacker News",
           "alsoOn": [],
           "summary": "",
           "summaryZh": "",
-          "published": "2026-12-04T18:44:07.000Z",
-          "points": 50,
-          "discussion": "https://news.ycombinator.com/item?id=50765013"
+          "published": "2026-12-05T20:52:00.000Z",
+          "points": 44,
+          "discussion": "https://news.ycombinator.com/item?id=50777717"
         }
       ]
     },
@@ -253,55 +201,43 @@
       "label": "💭 观点与深度",
       "items": [
         {
-          "title": "November sponsors-only newsletter",
-          "titleZh": "11月赞助商专享通讯",
-          "url": "https://simonwillison.net/2026/Dec/4/november/",
-          "source": "Simon Willison",
+          "title": "How artificial intelligence got its name, and why ‘super intelligence’ isn’t the same thing - Local News Matters",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaldEV1MzZDBZUFRfYlkxVnQtbkx4bDdSc0JDLU1YZDc3Nm1BSHZuLWRKY0NwbzhjSXZkZ2kzUzBQaXpROXJtbjlRVzhXVlY1ZE5KX2VBdWNtQWxWT2FVWlZIYWtEYVZJNlRVNjRnTW5QZlNrQ2JCRFZEQnR1eWlZbGViQXpjY2dJLUVjWEplaHZ1YWJ0VjlheGlSSWJJc2FGaTBaQzdRbEp6ZTZkZ1A0QUVDbmh6SHhBazlHQVpmbEk4NUhhdm9N?oc=5",
+          "source": "Google News",
           "alsoOn": [],
-          "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter",
-          "summaryZh": "我刚刚发送了11月份的赞助商专享月度通讯。如果您是赞助人（或现在开始赞助），您可以在此处访问。本月：AIE Code Summit Engineering上的LLM拐点…",
-          "published": "2026-12-04T18:48:52.000Z",
+          "summary": "How artificial intelligence got its name, and why ‘super intelligence’ isn’t the same thing Local News Matters",
+          "summaryZh": "",
+          "published": "2026-12-06T00:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Why Israel Matters in America’s Artificial Intelligence Competition with China - Middle East Forum",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0lxZ2xlaloyS2J2Rzhkek11YXZ5YkRyN0NYaVV4MTBNVjMzbU5FVnp3bWpHVHBsRTg4MjVVeWNFTlhLU1NwcTh5MzV4UkVWUjNkLUZOV09xejZVNEVCWUVTY1dzTm1teXRoQVk3UDVlWHozVmxBQmtrSDN3WnkzdWpEVmgtajFUc1czTVZpbmxBel8zWURpUGVwRWZWVWotUjl5SkFBelVxS1pPbVpuTVY1b3g?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Why Israel Matters in America’s Artificial Intelligence Competition with China Middle East Forum",
+          "summaryZh": "",
+          "published": "2026-12-05T15:02:57.000Z",
           "points": 0,
           "discussion": ""
         },
         {
           "title": "Ars Live: How to make sure AI benefits society",
-          "titleZh": "Ars Live：如何确保人工智能造福社会",
+          "titleZh": "",
           "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
           "source": "Ars Technica AI",
           "alsoOn": [],
           "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-          "summaryZh": "与我们一起聆听Alondra Nelson的演讲，她曾参与制定《人工智能权利法案》。",
+          "summaryZh": "",
           "published": "2026-12-04T19:48:39.000Z",
-          "points": 0,
-          "discussion": ""
-        },
-        {
-          "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-          "titleZh": "要闻速览：空气呼吸式卫星和人工智能对制药行业的颠覆",
-          "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-          "source": "MIT Tech Review",
-          "alsoOn": [],
-          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
-          "summaryZh": "这是今日的《The Download》，这是我们的工作日简讯，每日为您报道科技界最新动态。空气呼吸式发动机正在竞相争夺最低的地球轨道。一个国际…",
-          "published": "2026-12-04T13:10:00.000Z",
-          "points": 0,
-          "discussion": ""
-        },
-        {
-          "title": "Here’s how AI is hijacking the drug industry from the inside",
-          "titleZh": "以下是人工智能如何从内部颠覆制药行业",
-          "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-          "source": "MIT Tech Review",
-          "alsoOn": [],
-          "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
-          "summaryZh": "在由汤姆·汉克斯主演的电影《菲利普斯船长》中，一名面露饥饿之色的海盗登上了一艘货船，并说出了一句令人难忘且充满威胁的台词：“现在我才是船长。”最近，Anthropic这家于……上市的前沿人工智能实验室…",
-          "published": "2026-12-04T10:00:00.000Z",
           "points": 0,
           "discussion": ""
         }
       ]
     }
   ],
-  "markdown": "# 📰 AI 日报 · 2026-12-05\n\n> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 21 条已译\n\n## 🚀 模型与产品发布\n\n**1. 克劳德仍然会中招于旧的越狱漏洞利用**\n\nClaude still falls for old jailbreak exploits · Hacker News · 15 小时前 · ▲349 · [原文](<https://spectrum.ieee.org/anthropic-ipo-security>)\n\n**2. 为加利福尼亚州的公务员提供更多使用人工智能的机会**\n\nExpanding AI access for California’s public servants · OpenAI · 17 小时前 · [原文](<https://openai.com/index/expanding-ai-access-california-government>)\n\n_符合条件的加利福尼亚州和地方政府机构可以获得 ChatGPT 企业版，无需支付每位用户的月度平台费，且使用费可享五折优惠。了解如何申请报价。_\n\n**3. Sierra 使用 Codex 在 2 天内完成了 3 个月的工作量**\n\nSierra completes 3 months of work in 2 days with Codex · OpenAI · 33 小时前 · [原文](<https://openai.com/business/customer-stories/sierra-internal-ai-codex>)\n\n_Sierra 使用 Codex 构建和扩展内部 AI 平台，帮助员工查找答案、为会议做准备、交付代码等。_\n\n**4. 欢迎来到 Qwen 4：设备上的尖端智能**\n\nWelcome Qwen 4: Cutting-edge intelligence on-device · Hugging Face · 33 小时前 · [原文](<https://huggingface.co/blog/qwen4>)\n\n**5. Ash：专为边缘计算打造的领先物理 AI 模型**\n\nAsh: a leading Physical AI model built for the edge · Hugging Face · 17 小时前 · [原文](<https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model>)\n\n## 🔬 研究前沿\n\n**1. OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题**\n\nOpenAI's matrix multiplication paper solved a harder problem in computer science · Hacker News · 11 小时前 · ▲179 · [原文](<https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/>)\n\n_https://archive.ph/vNsW4_\n\n**2. Apollo Research高管表示，OpenAI正在限制其独立评估员**\n\nOpenAI is restricting its independent evaluators, Apollo Research exec says · TechCrunch AI · 12 小时前 · [原文](<https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/>)\n\n_OpenAI 在其实验室中接待独立评估员的试点项目已经招致投诉。_\n\n## 🏢 公司与行业动向\n\n**1. 在新的SEC备案文件中，随着黄仁勋调查的继续，Nvidia将矛头指向了自己的高管。**\n\nIn new SEC filing, Nvidia faults its own bosses as Huang probe continues · TechCrunch AI · 7 小时前 · [原文](<https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/>)\n\n_该公司在解释季度报告为何逾期时指出，“高层基调”存在问题。_\n\n**2. 据报道，OpenAI 的年化收入徘徊在 500 亿美元左右**\n\nOpenAI’s annualized revenue reportedly hovers at $50B · TechCrunch AI · 8 小时前 · [原文](<https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/>)\n\n_据报道，本季度的收入停滞不前，但该公司表示，其两款全新Frontier车型也存在计费问题，广告收入可能会有所改善。_\n\n**3. Anthropic投资者呼吁制定全球人工智能监管法规，否则将面临灭绝风险-英国广播公司**\n\nAnthropic investor calls for global AI regulations or risk extinction - BBC · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5>)\n\n_Anthropic 投资者呼吁制定全球人工智能监管法规，否则将面临灭绝风险 BBC_\n\n**4. 黄仁勋的证词让英伟达的麻烦变得更大**\n\nJensen Huang’s testimony has made Nvidia’s mess a lot bigger · TechCrunch AI · 14 小时前 · [原文](<https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/>)\n\n_黄仁勋前往国会山是为了平息一起芯片走私事件，但结果却适得其反。_\n\n**5. 两家美国人工智能公司面临欧盟正式调查 - 京报网**\n\nGoogle 新闻中文 · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMiXkFVX3lxTE9paUNlZ1UxNUtISmpEVGVBWXl0dFdzdlBWbWMybDdnekdMSXhOWGRkWXItc29PeGU4dnpzZzU1cU9KOXUyS0VOZ0Y3aTVFQVZ6SnBaaDhBSE1IUnMxTWc?oc=5>)\n\n_两家美国人工智能公司面临欧盟正式调查 京报网_\n\n## 🛠 工程与开源工具\n\n**1. 我的OpenAI Dot在没有我询问的情况下做出了发现**\n\nMy OpenAI Dot made a discovery without me asking · Hacker News · 8 小时前 · ▲528 · [原文](<https://echo.ls/dots-cwc/>)\n\n**2. OpenAI：光滑四维庞加莱猜想被证伪 [pdf]**\n\nOpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf] · Hacker News · 7 小时前 · ▲184 · [原文](<https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf>)\n\n_https://github.com/openai/math/tree/main/preprints/Exotic-fo..._\n\n**3. OpenAI数学论文：奇异四维球面，光滑庞加莱猜想不成立**\n\nOpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false · Hacker News · 7 小时前 · ▲97 · [原文](<https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026>)\n\n**4. 由大语言模型（LLM）用汇编语言编写的C64 3D第一人称游戏**\n\nC64 3D first person game written in assembly by an LLM · Hacker News · 13 小时前 · ▲118 · [原文](<https://github.com/needlestack/lest-c64>)\n\n**5. 谁应对人工智能系统的行为负责？**\n\nWho is accountable for the acts of AI systems? · Hacker News · 13 小时前 · ▲52 · [原文](<https://www.harvardmagazine.com/ai/ai-legal-responsibility>)\n\n**6. 由于担心人工智能将破解其加密技术，比特币跌破5万美元**\n\nBitcoin drops below $50k on fears AI will crack its encryption · Hacker News · 14 小时前 · ▲50 · [原文](<https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html>)\n\n## 💭 观点与深度\n\n**1. 11月赞助商专享通讯**\n\nNovember sponsors-only newsletter · Simon Willison · 14 小时前 · [原文](<https://simonwillison.net/2026/Dec/4/november/>)\n\n_我刚刚发送了11月份的赞助商专享月度通讯。如果您是赞助人（或现在开始赞助），您可以在此处访问。本月：AIE Code Summit Engineering上的LLM拐点…_\n\n**2. Ars Live：如何确保人工智能造福社会**\n\nArs Live: How to make sure AI benefits society · Ars Technica AI · 13 小时前 · [原文](<https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/>)\n\n_与我们一起聆听Alondra Nelson的演讲，她曾参与制定《人工智能权利法案》。_\n\n**3. 要闻速览：空气呼吸式卫星和人工智能对制药行业的颠覆**\n\nThe Download: Air-breathing satellites and AI’s drug industry takeover · MIT Tech Review · 19 小时前 · [原文](<https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/>)\n\n_这是今日的《The Download》，这是我们的工作日简讯，每日为您报道科技界最新动态。空气呼吸式发动机正在竞相争夺最低的地球轨道。一个国际…_\n\n**4. 以下是人工智能如何从内部颠覆制药行业**\n\nHere’s how AI is hijacking the drug industry from the inside · MIT Tech Review · 23 小时前 · [原文](<https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/>)\n\n_在由汤姆·汉克斯主演的电影《菲利普斯船长》中，一名面露饥饿之色的海盗登上了一艘货船，并说出了一句令人难忘且充满威胁的台词：“现在我才是船长。”最近，Anthropic这家于……上市的前沿人工智能实验室…_\n"
+  "markdown": "# 📰 AI 日报 · 2026-12-06\n\n> 17 条 · 13/13 个源正常 · 覆盖最近 36 小时\n\n## 🚀 模型与产品发布\n\n**1. I gave Claude a $100 drone and some instructions**\n\nHacker News · 9 小时前 · ▲168 · [原文](<https://oleksgorpynich.com/blog/claude-drone>)\n\n**2. Claude Coke: Would Al agents buy cocaine from the dark web?**\n\nHacker News · 8 小时前 · ▲64 · [原文](<https://ghollbeck.github.io/claude-coke-blog/>)\n\n## 🏢 公司与行业动向\n\n**1. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’**\n\nTechCrunch AI · 12 小时前 · [原文](<https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/>)\n\n_OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies._\n\n**2. AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - AP News**\n\nGoogle News · 11 小时前 · [原文](<https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5>)\n\n_AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online AP News_\n\n**3. Is Artificial Intelligence Behind the Latest Cryptocurrency Market Crash? - South Florida Reporter**\n\nGoogle News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlBJM0locFhHTmdwa0JYRVBEeWRuREZTUnBYNEx6a2pnSFVNRWRwWnJ6S3RPWUc3YjFnNlBZcFBRRHduTVNRbWJfNXBjMGp5NGtpQXJqYm5RYlBnNlc0ZkprWGNvRXJNV1VpbXY0cUkwQXJSQnV3SnY2ZFlncWhfZDE5b1YxWkNZS1JnWXY0V0NENUNoNmxCN0JXRm50b3hDbndncTQ1OWg4dw?oc=5>)\n\n_Is Artificial Intelligence Behind the Latest Cryptocurrency Market Crash? South Florida Reporter_\n\n**4. 过半项目聚焦民生！人工智能创新大赛北京区域赛收官 - 京报网**\n\nGoogle 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMickFVX3lxTE1MVmtzRHdwRGJ1NjBoVkwwNUNtTFgxMEtDLVNaSlY3RHlJY2FELUJRRThrVHk0REQ3VVRYWDBDSG1zejNXd1F0VU5NT3FhOGxlWmFBX05UcUQ1Q3duX3dIZWw4MkZLNGRXa3RhSml3Sk55QQ?oc=5>)\n\n_过半项目聚焦民生！人工智能创新大赛北京区域赛收官 京报网_\n\n**5. YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts**\n\nTechCrunch AI · 14 小时前 · [原文](<https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/>)\n\n_YouTube stopped short of removing or fully demonetizing AI-generated music._\n\n**6. 2026大湾区（官洲）医学人工智能大会召开 - 中国科技网**\n\nGoogle 新闻中文 · 5 小时前 · [原文](<https://news.google.com/rss/articles/CBMicEFVX3lxTE5PV0FDYlpaNnNyZUExdG44aF9mQWplZmlnTWpkWS1jdUFxZXR2endWMlVTV2JiRkRfblpwSlhZbmsxSVNqbkNDNWdRdVdKZWE1dGtGTmM5UG9PeHB0MjdkREszY2dCang1dm1JWF9uOUI?oc=5>)\n\n_2026大湾区（官洲）医学人工智能大会召开 中国科技网_\n\n## 🛠 工程与开源工具\n\n**1. Anthropic is not living up to its ideals**\n\nHacker News · 12 小时前 · ▲345 · [原文](<https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals>)\n\n**2. Brazil Sends Google the Bill for YouTube's Fake AI Doctors**\n\nHacker News · 11 小时前 · ▲181 · [原文](<https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/>)\n\n**3. The bitter lesson for agent memory**\n\nHacker News · 8 小时前 · ▲282 · [原文](<https://hatchery.build/blog/the-bitter-lesson-for-agent-memory>)\n\n**4. Joint statement from OpenAI and Anthropic on recent advances in cryptography**\n\nHacker News · 15 小时前 · ▲90 （亦见于 OpenAI） · [原文](<https://openai.com/index/joint-statement-recent-advances-cryptography/>)\n\n**5. Plato's Key-a rotation and a global scale let an LLM use other's representations**\n\nHacker News · 6 小时前 · ▲58 · [原文](<https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key>)\n\n**6. All-Attention Transformer**\n\nHacker News · 12 小时前 · ▲44 · [原文](<https://arxiv.org/abs/1907.01470>)\n\n## 💭 观点与深度\n\n**1. How artificial intelligence got its name, and why ‘super intelligence’ isn’t the same thing - Local News Matters**\n\nGoogle News · 8 小时前 · [原文](<https://news.google.com/rss/articles/CBMixwFBVV95cUxQaldEV1MzZDBZUFRfYlkxVnQtbkx4bDdSc0JDLU1YZDc3Nm1BSHZuLWRKY0NwbzhjSXZkZ2kzUzBQaXpROXJtbjlRVzhXVlY1ZE5KX2VBdWNtQWxWT2FVWlZIYWtEYVZJNlRVNjRnTW5QZlNrQ2JCRFZEQnR1eWlZbGViQXpjY2dJLUVjWEplaHZ1YWJ0VjlheGlSSWJJc2FGaTBaQzdRbEp6ZTZkZ1A0QUVDbmh6SHhBazlHQVpmbEk4NUhhdm9N?oc=5>)\n\n_How artificial intelligence got its name, and why ‘super intelligence’ isn’t the same thing Local News Matters_\n\n**2. Why Israel Matters in America’s Artificial Intelligence Competition with China - Middle East Forum**\n\nGoogle News · 17 小时前 · [原文](<https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0lxZ2xlaloyS2J2Rzhkek11YXZ5YkRyN0NYaVV4MTBNVjMzbU5FVnp3bWpHVHBsRTg4MjVVeWNFTlhLU1NwcTh5MzV4UkVWUjNkLUZOV09xejZVNEVCWUVTY1dzTm1teXRoQVk3UDVlWHozVmxBQmtrSDN3WnkzdWpEVmgtajFUc1czTVZpbmxBel8zWURpUGVwRWZWVWotUjl5SkFBelVxS1pPbVpuTVY1b3g?oc=5>)\n\n_Why Israel Matters in America’s Artificial Intelligence Competition with China Middle East Forum_\n\n**3. Ars Live: How to make sure AI benefits society**\n\nArs Technica AI · 2 天前 · [原文](<https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/>)\n\n_Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights._\n"
 }
