@@ -1,97 +1,129 @@
-# 📰 AI 日报 · 2026-12-06
+# 📰 AI 日报 · 2026-12-07
 
-> 17 条 · 13/13 个源正常 · 覆盖最近 36 小时
+> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 19 条已译
 
 ## 🚀 模型与产品发布
 
-**1. I gave Claude a $100 drone and some instructions**
+**1. Claude 现在正在消耗您自己的代币，为 Anthropic 准备漏洞报告**
 
-Hacker News · 9 小时前 · ▲168 · [原文](<https://oleksgorpynich.com/blog/claude-drone>)
+Claude now burns your own tokens preparing bug reports for Anthropic · Hacker News · 10 小时前 · ▲392 · [原文](<https://twitter.com/game00dev/status/2129709935953076495>)
 
-**2. Claude Coke: Would Al agents buy cocaine from the dark web?**
+**2. Gemini API 中的“对话中”系统指令**
 
-Hacker News · 8 小时前 · ▲64 · [原文](<https://ghollbeck.github.io/claude-coke-blog/>)
+Mid-conversation system instructions in the Gemini API · Hacker News · 16 小时前 · ▲94 · [原文](<https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/>)
+
+## 🔬 研究前沿
+
+**1. StudyBolt-将所有 AI 学习工具整合到一个平台**
+
+StudyBolt - Every AI study tool combined into one platform · Hacker News · 12 小时前 · ▲102 · [原文](<https://studybolt.ai/>)
+
+**2. 为什么个性化 LLM 代理无法更新隐性偏好**
+
+Why Personalized LLM Agents Fail at Implicit Preference Updates · arXiv cs.AI · 4 小时前 · [原文](<https://arxiv.org/abs/2612.06323>)
+
+_用户与个性化助手之间的契合并非一成不变的成就。情况在不断变化，用户通常通过生活事件而非明确的声明来传达这些变化。无论…_
+
+**3. 大型语言模型如何自主进行决策分析：在经典的因果关系图中，边界在哪里？**
+
+How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram · arXiv cs.AI · 4 小时前 · [原文](<https://arxiv.org/abs/2612.06327>)
+
+_大型语言模型能否自主地正确进行决策分析？我们在石油勘探者影响图上测试了来自四家提供商的七个模型，这是一个具有已知正确答案的经典问题。答案…_
+
+**4. SWO：用于自我改进型 AI 代理的结构化工作流优化**
+
+SWO: Structured Workflow Optimization for Self-Improving AI Agents · arXiv cs.AI · 4 小时前 · [原文](<https://arxiv.org/abs/2612.06334>)
+
+_要可靠地部署 AI 代理，仍然需要大量的人力来检查故障、识别根本原因、修改相应的工作流组件，并反复重新评估系统。这一挑战…_
+
+**5. OwnPI：您自己的主要研究者**
+
+OwnPI: Your Own Principal Investigator · arXiv cs.AI · 4 小时前 · [原文](<https://arxiv.org/abs/2612.06341>)
+
+_人工智能研究代理越来越多地支持整个科学过程中的各种任务，但将这些任务协调为一个持续的研究工作流程仍然是一项挑战。在此，我们介绍一款名为OwnPI的研究代理，其设计旨在…_
 
 ## 🏢 公司与行业动向
 
-**1. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’**
+**1. OpenAI 和 Anthropic 在其模型发现加密弱点后提前进行后量子切换-人工智能新闻**
 
-TechCrunch AI · 12 小时前 · [原文](<https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/>)
+OpenAI and Anthropic bring forward post-quantum switch after their models found cryptography weaknesses - AI News · Google News · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMingFBVV95cUxPS3dIMGY2Vl9yVE91SFJDYWRzRW5TZ0xjQXZ1dGVTZWhxUWtrckVzcTdvdzQxWVZvUUtvRWo4Ykc2RG4zYVBSSGFtZWJXSHhleUZWWEV0ZDAzcVNqRURTLTNndlU0TXJkVUJVRjZnUmxaWi16cHZtNGthVlMxQWYyOXVwRGNlV0lrNUlycUwzNWhNYV9zOWZ2azVXU0RWZw?oc=5>)
 
-_OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies._
+_OpenAI 和 Anthropic 在其模型发现加密弱点后提前进行后量子切换 AI 新闻_
 
-**2. AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - AP News**
+**2. 总检察长托德·布兰奇（Todd Blanche）认为英伟达没有犯下任何罪行**
 
-Google News · 11 小时前 · [原文](<https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5>)
+Attorney General Todd Blanche doesn’t think Nvidia committed any crimes · TechCrunch AI · 13 小时前 · [原文](<https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/>)
 
-_AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online AP News_
+_美国司法部长在多个周日新闻节目中出面为英伟达辩护。_
 
-**3. Is Artificial Intelligence Behind the Latest Cryptocurrency Market Crash? - South Florida Reporter**
+**3. “人工智能与行业发展”第九届中国行业发展论坛举行 - 上海交通大学 新闻网**
 
-Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlBJM0locFhHTmdwa0JYRVBEeWRuREZTUnBYNEx6a2pnSFVNRWRwWnJ6S3RPWUc3YjFnNlBZcFBRRHduTVNRbWJfNXBjMGp5NGtpQXJqYm5RYlBnNlc0ZkprWGNvRXJNV1VpbXY0cUkwQXJSQnV3SnY2ZFlncWhfZDE5b1YxWkNZS1JnWXY0V0NENUNoNmxCN0JXRm50b3hDbndncTQ1OWg4dw?oc=5>)
+Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FamtFSjRHN3dJSmd0S2k5RnFIcnJZSGo4a2stUk16NDlPZ0JWdEw2ai1sY296UWVnNHhLeXhZTlpKQVZlbVZlMUd6ZThYeW9zN0lxTHhqZXJNa2Z3Z0Jj?oc=5>)
 
-_Is Artificial Intelligence Behind the Latest Cryptocurrency Market Crash? South Florida Reporter_
+_“人工智能与行业发展”第九届中国行业发展论坛举行 上海交通大学 新闻网_
 
-**4. 过半项目聚焦民生！人工智能创新大赛北京区域赛收官 - 京报网**
+**4. 我国科学家揭示大模型可自发形成类人“情绪地图” - 中国科技网**
 
-Google 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMickFVX3lxTE1MVmtzRHdwRGJ1NjBoVkwwNUNtTFgxMEtDLVNaSlY3RHlJY2FELUJRRThrVHk0REQ3VVRYWDBDSG1zejNXd1F0VU5NT3FhOGxlWmFBX05UcUQ1Q3duX3dIZWw4MkZLNGRXa3RhSml3Sk55QQ?oc=5>)
+Google 新闻中文 · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMicEFVX3lxTE5VQkxMTEo0S3Z4SmRmVk9MemRvdTRwU0JhZmViOEFoVDJGSFBRNUxTS0dOejJuSUZaYnV4eHlWUUt1VUdQck9Gam80YXk2cUNsQ3d1NXB5MERXOTdJZG1iODBfZ1lsN2s4dkdYQzZnQ3o?oc=5>)
 
-_过半项目聚焦民生！人工智能创新大赛北京区域赛收官 京报网_
+_我国科学家揭示大模型可自发形成类人“情绪地图” 中国科技网_
 
-**5. YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts**
+**5. 计算机科学与工程学院举办人工智能与软件产业论坛 - 钟声网**
 
-TechCrunch AI · 14 小时前 · [原文](<https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/>)
+Google 新闻中文 · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMiYkFVX3lxTE13aU5KOEVXN0RneEJQcEVwYk1sYXI5MTJPQXRrZUNZWlh0aTNpS2dRTzQyc29ZaFE1dHpyZXlRejFvX0JnYnVWZU5PT2UzaHc2ZS1KdllGWXV0S2s0cngwUnNB?oc=5>)
 
-_YouTube stopped short of removing or fully demonetizing AI-generated music._
+_计算机科学与工程学院举办人工智能与软件产业论坛 钟声网_
 
-**6. 2026大湾区（官洲）医学人工智能大会召开 - 中国科技网**
+**6. Vibe-coding初创公司Anything在估值达到1亿美元一年后关闭了其AI应用生成器**
 
-Google 新闻中文 · 5 小时前 · [原文](<https://news.google.com/rss/articles/CBMicEFVX3lxTE5PV0FDYlpaNnNyZUExdG44aF9mQWplZmlnTWpkWS1jdUFxZXR2endWMlVTV2JiRkRfblpwSlhZbmsxSVNqbkNDNWdRdVdKZWE1dGtGTmM5UG9PeHB0MjdkREszY2dCang1dm1JWF9uOUI?oc=5>)
+Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation · TechCrunch AI · 12 小时前 · [原文](<https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/>)
 
-_2026大湾区（官洲）医学人工智能大会召开 中国科技网_
+_Anything建议其应用开发客户迁移至竞争对手Replit。_
 
 ## 🛠 工程与开源工具
 
-**1. Anthropic is not living up to its ideals**
+**1. OpenAI的首席财务官透露，“30亿美元的广告运行率”是根据一天的数据年化得出的**
 
-Hacker News · 12 小时前 · ▲345 · [原文](<https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals>)
+OpenAI's CFO reveals "$3B ad run rate" was annualized off one day · Hacker News · 18 小时前 · ▲346 · [原文](<https://twitter.com/ns123abc/status/2128911006709457268>)
 
-**2. Brazil Sends Google the Bill for YouTube's Fake AI Doctors**
+**2. 美国国家安全局正在考虑对人工智能驱动的加密工作施加限制**
 
-Hacker News · 11 小时前 · ▲181 · [原文](<https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/>)
+NSA weighing restrictions on AI-powered cryptography work · Hacker News · 13 小时前 · ▲308 · [原文](<https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/>)
 
-**3. The bitter lesson for agent memory**
+**3. 从运营 LLM 蜜罐网络中汲取的经验教训**
 
-Hacker News · 8 小时前 · ▲282 · [原文](<https://hatchery.build/blog/the-bitter-lesson-for-agent-memory>)
+Learnings from running an LLM honeypot network · Hacker News · 13 小时前 · ▲103 · [原文](<https://vectoral.com/blog/llm-honeypot-network>)
 
-**4. Joint statement from OpenAI and Anthropic on recent advances in cryptography**
+**4. 是时候用人工智能取代经理了吗？**
 
-Hacker News · 15 小时前 · ▲90 （亦见于 OpenAI） · [原文](<https://openai.com/index/joint-statement-recent-advances-cryptography/>)
+Time to Replace the Managers with AI? · Hacker News · 29 小时前 · ▲50 · [原文](<https://openexecutive.ai>)
 
-**5. Plato's Key-a rotation and a global scale let an LLM use other's representations**
+**5. Datasette 应用-根据您在 Datasette 中的数据构建自定义 HTML+JS 应用（Datasette 圣诞倒数第 6 天）**
 
-Hacker News · 6 小时前 · ▲58 · [原文](<https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key>)
+Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) · Simon Willison · 12 小时前 · [原文](<https://simonwillison.net/2026/Dec/6/datasette-apps/>)
 
-**6. All-Attention Transformer**
+_Datasette 应用-根据您在 Datasette 中的数据构建自定义 HTML+JS 应用（Datasette 圣诞倒数第 6 天）Datasette 应用是位于 Datasette 内部的 HTML+JavaScript 应用，运行在沙盒中，允许它们…_
 
-Hacker News · 12 小时前 · ▲44 · [原文](<https://arxiv.org/abs/1907.01470>)
+**6. Datasette Agent-用于分析 SQLite 中数据的 AI 助手（Datasette 倒数第 5 天）**
+
+Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) · Simon Willison · 33 小时前 · [原文](<https://simonwillison.net/2026/Dec/5/datasette-agent/>)
+
+_Datasette Agent-用于分析 SQLite 中数据的 AI 助手（Datasette 圣诞倒数第 5 天）一段介绍 Datasette Agent 的视频，Datasette Agent 是 Datasette 的 AI 助手，可以帮助分析和探索 SQLite 中存储的数据…_
 
 ## 💭 观点与深度
 
-**1. How artificial intelligence got its name, and why ‘super intelligence’ isn’t the same thing - Local News Matters**
+**1. LLM UI 的缺陷以及如何避免**
 
-Google News · 8 小时前 · [原文](<https://news.google.com/rss/articles/CBMixwFBVV95cUxQaldEV1MzZDBZUFRfYlkxVnQtbkx4bDdSc0JDLU1YZDc3Nm1BSHZuLWRKY0NwbzhjSXZkZ2kzUzBQaXpROXJtbjlRVzhXVlY1ZE5KX2VBdWNtQWxWT2FVWlZIYWtEYVZJNlRVNjRnTW5QZlNrQ2JCRFZEQnR1eWlZbGViQXpjY2dJLUVjWEplaHZ1YWJ0VjlheGlSSWJJc2FGaTBaQzdRbEp6ZTZkZ1A0QUVDbmh6SHhBazlHQVpmbEk4NUhhdm9N?oc=5>)
+LLM UI smells and how to avoid them · Hacker News · 20 小时前 · ▲940 · [原文](<https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb>)
 
-_How artificial intelligence got its name, and why ‘super intelligence’ isn’t the same thing Local News Matters_
+**2. LLM UI 的“坏味道”及其避免方法**
 
-**2. Why Israel Matters in America’s Artificial Intelligence Competition with China - Middle East Forum**
+LLM UI Smells & How to Avoid Them · Simon Willison · 4 小时前 · [原文](<https://simonwillison.net/2026/Dec/7/llm-ui-smells/>)
 
-Google News · 17 小时前 · [原文](<https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0lxZ2xlaloyS2J2Rzhkek11YXZ5YkRyN0NYaVV4MTBNVjMzbU5FVnp3bWpHVHBsRTg4MjVVeWNFTlhLU1NwcTh5MzV4UkVWUjNkLUZOV09xejZVNEVCWUVTY1dzTm1teXRoQVk3UDVlWHozVmxBQmtrSDN3WnkzdWpEVmgtajFUc1czTVZpbmxBel8zWURpUGVwRWZWVWotUjl5SkFBelVxS1pPbVpuTVY1b3g?oc=5>)
+_LLM UI 缺陷及其避免方法每个人都熟悉 LLM 生成文本的特征——“值得命名”、“没有 X 就没有 Y”、“这就是 X 很重要的原因”等等。您越是依赖 Claude 等工具来帮助进行 UI 设计，…_
 
-_Why Israel Matters in America’s Artificial Intelligence Competition with China Middle East Forum_
+**3. 意大利如何将人工智能引入议会民主制-Decode39**
 
-**3. Ars Live: How to make sure AI benefits society**
+How Italy is bringing artificial intelligence into parliamentary democracy - Decode39 · Google News · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2FiUEFNbFNMajRkNExWY0szQWhyVFJULVBwaS05dGktWm5Kbl9hWFRodW9pZXF6VWxkUVBRWHVOc3VvT2t4akd3WVRBYlJqMlREZDVQSWVJQzJRY2FXazVrT1dHZWJmWURvSi1XejhCSjJzbkVocERIU1ZiekxmYmRDemF4UmR4QXRzcFphYWRMTElYTGRxSVNHVmNtWWhSSE5sNw?oc=5>)
 
-Ars Technica AI · 2 天前 · [原文](<https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/>)
-
-_Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights._
+_意大利如何将人工智能引入议会民主制度 Decode39_
