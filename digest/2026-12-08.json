@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T11:28:49.736Z",
+  "windowHours": 36,
+  "sourcesTotal": 13,
+  "sourcesOk": 13,
+  "sourcesFailed": [],
+  "itemCount": 22,
+  "translatedCount": 20,
+  "sections": [
+    {
+      "key": "model",
+      "label": "🚀 模型与产品发布",
+      "items": [
+        {
+          "title": "Show HN: Frostbyte - A lightweight Linear alternative for you and Claude Code",
+          "titleZh": "Show HN：Frostbyte——一款适合您和Claude Code的轻量级Linear替代品",
+          "url": "https://getfrostbyte.dev/?via=hn",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem. Most of my code now is written by Claude or Codex. Last year, I kept my plan/vision in local markdown files that were stored in the repo. This worked for a while, but it got confusing for me rather quickly. I couldn't easily corrolate my plan to any product feedback, and I needed something more visual that would update as I worked (I need to review whatever the agent is doing). Frostbyte is a leaner take on Linear and Jira, where your agent works from and manages the product plan alongisde you and anyone else in your team. It connects via MCP, with plugins for Claude Code, Codex, Cursor and other agents. At the start of a session the agent reads any active task, the active release currently in development and any decisions it's made along the way, and update's them as it goes. The biggest improvment I've found over the other platforms is the less complicated approach. I never used most of the features the big tools offer, so Frostbyte railroads you into the three things I think are the most important: - Getting ideas out of my head and into a more detailed plan before I forget them - Planning work in releases, so the first version and any that follow only have what they need - Turning user requests into shipped changes, through a feedback page users can post to You can click around a sample project on the homepage (or the use case pages found in the nav) wihtout an account, and signing up is one click with Google or GitHub. The free plan is one project and 250 tasks to get started and see if Frostbyte works for you. Paid plans start at $19 and $39 a month. Frostbyte never sees your code either. The agent only reads & writes plan data through the MCP tools (unless you connect GitHub to link pull requests and isues), and you can always export or delete your data anytime. I'm building it solo from Adelaide, Australia, and its definitely still evolving. I'd love to hear from anyone if Frostbyte helps solve similar issues they have whilst working on their SaaS, app, game, or anything else. All the best :) Thomas",
+          "summaryZh": "大家好，我是Thomas。我从13岁起就开始尝试开发和规划应用程序（我今年22岁）。我尝试过使用Trello、Notion、Linear以及其他一些工具，但它们都未能真正帮助我将想法转化为…",
+          "published": "2026-12-07T23:38:36.000Z",
+          "points": 42,
+          "discussion": "https://news.ycombinator.com/item?id=50802246"
+        },
+        {
+          "title": "Post-quantum SSH on the Hub",
+          "titleZh": "Hub 上的后量子 SSH",
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "source": "Hugging Face",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-08T00:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Harness Adapters for All, Now!",
+          "titleZh": "立即购买适用于所有设备的线束适配器！",
+          "url": "https://huggingface.co/blog/harness-adapters-for-all",
+          "source": "Hugging Face",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-07T00:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "🔬 研究前沿",
+      "items": [
+        {
+          "title": "Artificial Intelligence for Aging and Cancer Research - Temple Now",
+          "titleZh": "用于衰老和癌症研究的人工智能-Temple Now",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDN3YXNMeGNjRHExWjlKMmxkWWEydjIxWGVYRzNELWd4S3VfR0N1S3ZXSEV2ZkE0UGpVTHBsUHpfOXJhUjNYZ1EzR0ljRS12b1BJZHdJLVJZaU41Y0tid1ZnME9hQndlRTdnMG50ZHRTWTZaOTQ1bE9VbFlndWZ6Zjg1aXR4emtPREVIbHpoOA?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Artificial Intelligence for Aging and Cancer Research Temple Now",
+          "summaryZh": "用于衰老和癌症研究的人工智能 Temple Now",
+          "published": "2026-12-07T22:11:09.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance",
+          "titleZh": "使用经修改的归一化谷歌距离 (Normalized Google Distance) 从维基百科和 WordNet 进行语义相关性测量",
+          "url": "https://arxiv.org/abs/2612.08000",
+          "source": "arXiv cs.CL",
+          "alsoOn": [],
+          "summary": "Many applications in natural language processing require semantic relatedness between words to be quantified. Existing WordNet based approaches fail in case of non-dictionary words, jargons or some proper nouns. Meaning of terms evolve over years which have not been reflected in WordNet. However, WordNet cannot be ignored as it considers the semantics of the language along with its contextual meaning. Hence, we propose a method which uses data from Wikipedia and WordNet's Brown corpus to calculate semantic relatedness using modified form of Normalized Google Distance (NGD). NGD incorporates word sense derived from WordNet and occurrence over the data from Wikipedia. Through experiments we performed on a set of selected word pairs, we found that the proposed method calculates relatedness that significantly correlates human intuition.",
+          "summaryZh": "自然语言处理中的许多应用需要对单词之间的语义相关性进行量化。对于非字典词、行话或某些专有名词，现有的基于WordNet的方法会失效。含义…",
+          "published": "2026-12-08T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+          "titleZh": "TraceGate：用于本地代理的跨运行时跟踪规范化和分层质量关卡",
+          "url": "https://arxiv.org/abs/2612.08011",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these cases, while runtime-specific logs make process checks difficult to reuse. We present TraceGate, a local-first trace substrate and evaluation protocol for heterogeneous agent runtimes. A small bridge normalizes native hook or workspace events, a host persists append-only task traces, and a layered gate moves from task status to flat event checks and then to a typed trace graph. We study a working Rust and Tauri prototype using 235 local traces containing 15,153 events from three source formats. The corpus exposes practical problems that benchmark-ready datasets often omit: legacy source labels, lifecycle events inferred from metadata, unmatched tool calls, and completed tasks containing internal failure signals. On 192 structurally clean traces, we generate 1,242 deterministic fault cases while retaining each trace's non-target context. Outcome-only gating reaches 50.6% recall; flat sequence checks reach 75.0%; graph-integrity checks reach 93.7% and an F1 of 0.968 (95% grouped-bootstrap interval, 0.962--0.972). The remaining misses are all silent tool-output corruptions whose structure and success flags remain valid. This negative result matters: trace structure closes a large operational blind spot, but it cannot establish semantic correctness. We therefore formulate quality gating as an evidence hierarchy in which semantic or effect claims require an independent verifier or an explicit abstention, and we describe how provenance-preserving failures can become replayable regression cases without silently rewriting release policy.",
+          "summaryZh": "在工具出现故障、结果不匹配或执行路径不完整的情况下，代理仍可以返回一个合理的答案。仅结果评估会隐藏这些情况，而运行时特定日志则使流程检查难以…",
+          "published": "2026-12-08T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "State Tokens for Learning Agents: Steering Values After Training",
+          "titleZh": "用于学习智能体的状态标记：训练后的引导值",
+          "url": "https://arxiv.org/abs/2612.08012",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE: another party's welfare is at stake), or parametric (a value dial k) - fixed by constructed supervision: the truth condition is experimenter-controlled, not estimated from text. In a toy environment where every hidden quantity is known, we show sparse preference tuning (pairs on the ~20% of games where experts disagree) is unanchored: badly off in level (k*=4.7 where 0.5 was specified; r=0.50) and improved by label corruption. In nonlinear worlds it is safe but broken: most harm-avoidant, matching the intended expert on only 36% of decisions (explicit: 97%). The same objective with dense supervision calibrates like cloning (r=0.96): in this controlled setting, supervision coverage, rather than the objective's form, separates calibrated values from unanchored ones - and sparse tuning silently destroys an audit readout on the same pipeline (97% to 50%, reporting stakes everywhere). What coverage cannot buy is control after training: one state-conditioned model tracks its dial at inference (r=0.96), steering harm from 77% to 2-9% without retraining, retaining a partial steering lever under optimization pressure, and reporting a stake readout verifiable against ground truth (99.7% in distribution; 31% on out-of-distribution stakes). A DistilBERT bridge on the same text-rendered games replicates the core mechanisms: a learned dial token steers at inference (r=0.92), more precisely than a matched text instruction (r=0.71); the coverage law replicates; and a naive audit reads its own conditioning token until the report channel is separated from the control channel. We claim nothing about phenomenal experience, transfer beyond this bridge, or solved safety problems. Code and results: https://github.com/bariskanber/state_tokens",
+          "summaryZh": "状态标记是特殊的标记，其语义是关于模型与任务关系的命题——认知性（ABSTAIN：对我来说无法回答）、评价性（CARE：另一方的福祉受到威胁）或参数性。…",
+          "published": "2026-12-08T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "label": "🏢 公司与行业动向",
+      "items": [
+        {
+          "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue - The New York Times",
+          "titleZh": "OpenAI为阻止人工智能代理失控而奋力拼搏的幕后故事-纽约时报",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue The New York Times",
+          "summaryZh": "OpenAI 为阻止人工智能代理失控而奋力抗争的幕后故事《纽约时报》",
+          "published": "2026-12-08T10:01:57.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "OpenAI and Anthropic unveil AI speedometers but no brakes - Tech Xplore",
+          "titleZh": "OpenAI和Anthropic推出AI速度表，但没有刹车-Tech Xplore",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeU9xMFl5OWtUNVcyS0VUWFNycm5iTXZnUExPUFYxMGtuWFRsV3BiZzlDT3RJWlRkM2tBRFF4WVloZm9SbXZadmxxdGtkLWF5ZE9qbFpQRXVGdTZLYUhqUHN3UHNheENReGdvYldHYkFSQ3ZNUVVNUVhWcFVvVzdqLVVxMjhYWnc?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "OpenAI and Anthropic unveil AI speedometers but no brakes Tech Xplore",
+          "summaryZh": "OpenAI和Anthropic推出人工智能速度表，但没有刹车 Tech Xplore",
+          "published": "2026-12-08T10:00:02.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "titleZh": "英伟达与北京监管机构的秘密交易帮助中国人工智能实验室迎头赶上",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+          "summaryZh": "DeepSeek表示，它使用了Nvidia与中国政府之间的一项秘密协议所涉的技术，以在2024年训练一个尖端的大型语言模型。",
+          "published": "2026-12-07T21:23:35.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "外交部：人工智能的发展和治理需要践行真正的多边主义 - 中国日报网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WRWEtQkUyX0JjZ0laUzBRdjBuRENZSG1pU19UZ2pjbndxYWNpZURzcjVhWDhFbTJIZmhNNWFSVnBCREFHcEl2MWk1azBTQnFZdG5manV0N0FvLWhYN1QyTkV5Q1VmWDR6bUQxQmtiWWowWUVrdUlNMmwtNmw?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "外交部：人工智能的发展和治理需要践行真正的多边主义 中国日报网",
+          "summaryZh": "",
+          "published": "2026-12-08T10:58:13.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "以人工智能赋能人才培养--对外汉语教育学院举办专题学习 - 北京大学新闻网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kbTV2Nkp0V1h0eU5RWGE0bkM2dE44WkhmOG1tSUp2N3ZuVExweDRjelVyQlMxYXp1b1Y5SFFJY2hzQzJnLUhLLUVvMjhGSFRteHB3OERJQm8?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "以人工智能赋能人才培养--对外汉语教育学院举办专题学习 北京大学新闻网",
+          "summaryZh": "",
+          "published": "2026-12-08T09:52:05.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "eng",
+      "label": "🛠 工程与开源工具",
+      "items": [
+        {
+          "title": "Ten years ago I asked HN for help",
+          "titleZh": "十年前，我向HN求助",
+          "url": "https://news.ycombinator.com/item?id=50805617",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents. At first I mostly applied to jobs in fields where I wanted to work, and within a couple of months I was applying to anything that would take me. I had a few offers early on, maintenance jobs in Java and PHP paying around 30k€ a year, barely enough to pay rent and eat. I turned them down and was starting to regret it as the as the rejections piled up. I asked HN what to do, and most people said roughly the same thing: take any job, and see a doctor. I took the first part seriously. It took +250 applications, but in 2018 I came back to say things had gotten better: a job, my own tiny place, I'd lost weight and was exercising. Getting a job and putting my life back on track helped a lot, but it didn't cure the depression. Last year I finally followed the 2nd advice and sought medical help. I was diagnosed with ADHD and mild depression, and I'm being treated for both. I should have done it sooner. I read so much about ADHD overdiagnosis that I convinced myself getting assessed would just be looking for an excuse. It's easy to be nice to someone whose story has already worked out. In 2016 mine hadn't, and people still took the time to write thoughtful replies, some with practical advice and some just offering to listen. A few offered to talk privately, and I took some of them up on it. I think about those conversations more than I expected to. Today I'm a staff engineer, and a lot of my time goes into hiring and mentoring junior developers. The junior hiring problem was already there in 2016. Someone in my 2018 thread pointed out that a lot of companies didn't have the bandwidth to train new grads and would rather hire someone with four years of experience. AI has given companies another reason to avoid hiring juniors, but the reluctance itself isn't new. I don't buy that junior developers are no longer needed. The juniors I work with get things done with AI tools faster than I ever could at that stage. They can also go the wrong way faster, and catching that is increasingly what mentoring looks like: helping people use the tools without outsourcing the learning that makes them good engineers. If you're hiring and have the room, AI is a reason to get more juniors, not an excuse to stop. I ended my 2018 post with \"be kind when you can\", and I still stand by that. I know this is survivorship bias talking, and not everyone's story turns out like mine. I don't have a formula. I just know that talking to people made a difference for me. If you're somewhere tonight feeling stuck and worried about what comes next, reach out to someone. It doesn't have to be a big speech or even a coherent explanation of how you feel. I did it ten years ago, and people answered. Some of them stayed with me for 10 years.",
+          "summaryZh": "2016年：https://news.ycombinator.com/item?id=13134183 2018年：https://news.ycombinator.com/item?id=17745688 10年前的今天，我在这里发帖，因为我不知道还能做什么。我以软件工程专业毕业。…",
+          "published": "2026-12-08T08:17:34.000Z",
+          "points": 395,
+          "discussion": "https://news.ycombinator.com/item?id=50805617"
+        },
+        {
+          "title": "Ask HN: Is learning a waste of time?",
+          "titleZh": "问HN：学习是浪费时间吗？",
+          "url": "https://news.ycombinator.com/item?id=50797973",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" in 25 minutes. They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin. It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn't seem all that far fetched when looking 5-10 years into the future) what's the point in learning these things? If someone like me is looking to build skills that they hope will be marketable in the future, what are we supposed to focus on now? How are we supposed to know what won't just be made obsolete by a smarter computer? The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them. I learned about time zones, handling offline + syncing across devices, indexedDB, matching up state across tabs, web locks, lots of cool tech and it was all interesting and fun, but I was also hoping these skills I spent time on would contribute to a career down the road. Now I'm not so sure. And I don't know what to focus on next. I like learning, but I also need to make money to survive. Do I start a poop scooping business or something? How am I supposed to know what to invest my time into career-wise when things are changing so quickly?",
+          "summaryZh": "我花了大约3年时间，投入了大约3100个小时，打造了我一直希望拥有的时间跟踪器。我为自己设计的一个小计时器感到自豪，于是把它分享到了Reddit上。不久之后，尽管…",
+          "published": "2026-12-07T17:37:36.000Z",
+          "points": 754,
+          "discussion": "https://news.ycombinator.com/item?id=50797973"
+        },
+        {
+          "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+          "titleZh": "纽约市学校关闭了谷歌搜索的AI功能：“我们正在表明立场”",
+          "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-07T18:47:02.000Z",
+          "points": 117,
+          "discussion": "https://news.ycombinator.com/item?id=50798847"
+        },
+        {
+          "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+          "titleZh": "神经可变形优化器：用于布料仿真的学习型迭代求解器",
+          "url": "https://zhoujingyu.com/nedo/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-08T02:03:23.000Z",
+          "points": 128,
+          "discussion": "https://news.ycombinator.com/item?id=50803387"
+        },
+        {
+          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+          "titleZh": "向HN提问：人工智能“技能”是否无关紧要？",
+          "url": "https://news.ycombinator.com/item?id=50796504",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). But wikis, graph dbs, project management frameworks, skills etc. don't really tip the scales in terms of final output. This is not to say workflows don't matter at all but they are kind of personal in terms of how people like to work, tasks they need to repeat a lot, etc. and they are not really able to push output quality past what you get from user domain knowledge and model ability.",
+          "summaryZh": "上个月，我们在工作中举行了一些分享会，大家在会上谈论了他们出于不同目的的AI工作流程。我越来越倾向于认为，人工智能技能并不重要，甚至根本不存在。我…",
+          "published": "2026-12-07T15:39:06.000Z",
+          "points": 380,
+          "discussion": "https://news.ycombinator.com/item?id=50796504"
+        }
+      ]
+    },
+    {
+      "key": "ideas",
+      "label": "💭 观点与深度",
+      "items": [
+        {
+          "title": "Why \"unstable intelligence\" is a more accurate name for AI than Trump's exaggerated \"super\" propaganda - Milwaukee Independent",
+          "titleZh": "为什么“不稳定智能”比特朗普夸大的“超级”宣传更准确地描述了人工智能——《密尔沃基独立报》",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd3pUamZ3WHZQMGJaYzQzbTlWbVRxX1NHTUE1VDZpREtoZUxDN2xoYU1HLU16elFpR3paTzFJdFB5UmY4MkhuUjNVWEpMSXpXM3p3bnlueDdXTjNTX3pJaWkzc21HamRZbDI2NVRZekhSV1Z3RGlmekRHSFVaMkFqNzh2ancxVWRSXzcxWUR6SWNiT1FKS3JRM2dqUm9LN19MWllHeDROWVdQak0zZm5rZWVKSlhTYXdzVnRXUkhnOA?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Why \"unstable intelligence\" is a more accurate name for AI than Trump's exaggerated \"super\" propaganda Milwaukee Independent",
+          "summaryZh": "为什么“不稳定智能”比特朗普夸大的“超级”宣传更准确地描述了人工智能？《密尔沃基独立报》",
+          "published": "2026-12-08T11:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+          "titleZh": "最新资讯：OpenAI的首席科学家制定了一项人工智能发展放缓计划",
+          "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” -Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
+          "summaryZh": "这是The Download的今日版，这是我们的工作日简讯，每日为您提供科技界最新动态。OpenAI首席科学家：“我们必须设定一个停止点”——Will Douglas…",
+          "published": "2026-12-07T13:10:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+          "titleZh": "OpenAI的首席科学家：“我们必须设定一个停止点”",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+          "summaryZh": "每次与OpenAI的首席科学家Jakub Pachocki交谈时，他听起来都比上次更加担心未来。“我最担心的情况是我们会进入人工智能的军备竞赛。”他…",
+          "published": "2026-12-07T11:21:08.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "titleZh": "人工智能的密码学恐慌揭示了一个不会消失的沟通问题",
+          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography-which hides sensitive data like bank information and state secrets behind exceedingly difficult math-is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+          "summaryZh": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。如需第一时间在您的收件箱中收到此类文章，请在此处订阅。加密技术——用于隐藏银行信息和国家机密等敏感数据…",
+          "published": "2026-12-07T18:28:21.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Ars Live: How to make sure AI benefits society",
+          "titleZh": "Ars Live：如何确保人工智能造福社会",
+          "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "source": "Ars Technica AI",
+          "alsoOn": [],
+          "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+          "summaryZh": "与我们一起与Alondra Nelson进行对话，她曾参与制定《人工智能权利法案》。",
+          "published": "2026-12-07T16:00:39.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    }
+  ],
+  "markdown": "# 📰 AI 日报 · 2026-12-08\n\n> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 20 条已译\n\n## 🚀 模型与产品发布\n\n**1. Show HN：Frostbyte——一款适合您和Claude Code的轻量级Linear替代品**\n\nShow HN: Frostbyte - A lightweight Linear alternative for you and Claude Code · Hacker News · 12 小时前 · ▲42 · [原文](<https://getfrostbyte.dev/?via=hn>)\n\n_大家好，我是Thomas。我从13岁起就开始尝试开发和规划应用程序（我今年22岁）。我尝试过使用Trello、Notion、Linear以及其他一些工具，但它们都未能真正帮助我将想法转化为…_\n\n**2. Hub 上的后量子 SSH**\n\nPost-quantum SSH on the Hub · Hugging Face · 11 小时前 · [原文](<https://huggingface.co/blog/ssh-post-quantum>)\n\n**3. 立即购买适用于所有设备的线束适配器！**\n\nHarness Adapters for All, Now! · Hugging Face · 35 小时前 · [原文](<https://huggingface.co/blog/harness-adapters-for-all>)\n\n## 🔬 研究前沿\n\n**1. 用于衰老和癌症研究的人工智能-Temple Now**\n\nArtificial Intelligence for Aging and Cancer Research - Temple Now · Google News · 13 小时前 · [原文](<https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDN3YXNMeGNjRHExWjlKMmxkWWEydjIxWGVYRzNELWd4S3VfR0N1S3ZXSEV2ZkE0UGpVTHBsUHpfOXJhUjNYZ1EzR0ljRS12b1BJZHdJLVJZaU41Y0tid1ZnME9hQndlRTdnMG50ZHRTWTZaOTQ1bE9VbFlndWZ6Zjg1aXR4emtPREVIbHpoOA?oc=5>)\n\n_用于衰老和癌症研究的人工智能 Temple Now_\n\n**2. 使用经修改的归一化谷歌距离 (Normalized Google Distance) 从维基百科和 WordNet 进行语义相关性测量**\n\nSemantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance · arXiv cs.CL · 6 小时前 · [原文](<https://arxiv.org/abs/2612.08000>)\n\n_自然语言处理中的许多应用需要对单词之间的语义相关性进行量化。对于非字典词、行话或某些专有名词，现有的基于WordNet的方法会失效。含义…_\n\n**3. TraceGate：用于本地代理的跨运行时跟踪规范化和分层质量关卡**\n\nTraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents · arXiv cs.AI · 6 小时前 · [原文](<https://arxiv.org/abs/2612.08011>)\n\n_在工具出现故障、结果不匹配或执行路径不完整的情况下，代理仍可以返回一个合理的答案。仅结果评估会隐藏这些情况，而运行时特定日志则使流程检查难以…_\n\n**4. 用于学习智能体的状态标记：训练后的引导值**\n\nState Tokens for Learning Agents: Steering Values After Training · arXiv cs.AI · 6 小时前 · [原文](<https://arxiv.org/abs/2612.08012>)\n\n_状态标记是特殊的标记，其语义是关于模型与任务关系的命题——认知性（ABSTAIN：对我来说无法回答）、评价性（CARE：另一方的福祉受到威胁）或参数性。…_\n\n## 🏢 公司与行业动向\n\n**1. OpenAI为阻止人工智能代理失控而奋力拼搏的幕后故事-纽约时报**\n\nInside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue - The New York Times · Google News · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5>)\n\n_OpenAI 为阻止人工智能代理失控而奋力抗争的幕后故事《纽约时报》_\n\n**2. OpenAI和Anthropic推出AI速度表，但没有刹车-Tech Xplore**\n\nOpenAI and Anthropic unveil AI speedometers but no brakes - Tech Xplore · Google News · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMihwFBVV95cUxQeU9xMFl5OWtUNVcyS0VUWFNycm5iTXZnUExPUFYxMGtuWFRsV3BiZzlDT3RJWlRkM2tBRFF4WVloZm9SbXZadmxxdGtkLWF5ZE9qbFpQRXVGdTZLYUhqUHN3UHNheENReGdvYldHYkFSQ3ZNUVVNUVhWcFVvVzdqLVVxMjhYWnc?oc=5>)\n\n_OpenAI和Anthropic推出人工智能速度表，但没有刹车 Tech Xplore_\n\n**3. 英伟达与北京监管机构的秘密交易帮助中国人工智能实验室迎头赶上**\n\nNvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up · TechCrunch AI · 14 小时前 · [原文](<https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/>)\n\n_DeepSeek表示，它使用了Nvidia与中国政府之间的一项秘密协议所涉的技术，以在2024年训练一个尖端的大型语言模型。_\n\n**4. 外交部：人工智能的发展和治理需要践行真正的多边主义 - 中国日报网**\n\nGoogle 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMifEFVX3lxTE1WRWEtQkUyX0JjZ0laUzBRdjBuRENZSG1pU19UZ2pjbndxYWNpZURzcjVhWDhFbTJIZmhNNWFSVnBCREFHcEl2MWk1azBTQnFZdG5manV0N0FvLWhYN1QyTkV5Q1VmWDR6bUQxQmtiWWowWUVrdUlNMmwtNmw?oc=5>)\n\n_外交部：人工智能的发展和治理需要践行真正的多边主义 中国日报网_\n\n**5. 以人工智能赋能人才培养--对外汉语教育学院举办专题学习 - 北京大学新闻网**\n\nGoogle 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kbTV2Nkp0V1h0eU5RWGE0bkM2dE44WkhmOG1tSUp2N3ZuVExweDRjelVyQlMxYXp1b1Y5SFFJY2hzQzJnLUhLLUVvMjhGSFRteHB3OERJQm8?oc=5>)\n\n_以人工智能赋能人才培养--对外汉语教育学院举办专题学习 北京大学新闻网_\n\n## 🛠 工程与开源工具\n\n**1. 十年前，我向HN求助**\n\nTen years ago I asked HN for help · Hacker News · 3 小时前 · ▲395 · [原文](<https://news.ycombinator.com/item?id=50805617>)\n\n_2016年：https://news.ycombinator.com/item?id=13134183 2018年：https://news.ycombinator.com/item?id=17745688 10年前的今天，我在这里发帖，因为我不知道还能做什么。我以软件工程专业毕业。…_\n\n**2. 问HN：学习是浪费时间吗？**\n\nAsk HN: Is learning a waste of time? · Hacker News · 18 小时前 · ▲754 · [原文](<https://news.ycombinator.com/item?id=50797973>)\n\n_我花了大约3年时间，投入了大约3100个小时，打造了我一直希望拥有的时间跟踪器。我为自己设计的一个小计时器感到自豪，于是把它分享到了Reddit上。不久之后，尽管…_\n\n**3. 纽约市学校关闭了谷歌搜索的AI功能：“我们正在表明立场”**\n\nNYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand' · Hacker News · 17 小时前 · ▲117 · [原文](<https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/>)\n\n**4. 神经可变形优化器：用于布料仿真的学习型迭代求解器**\n\nNeural Deformable Optimizer: a learned iterative solver for cloth simulation · Hacker News · 9 小时前 · ▲128 · [原文](<https://zhoujingyu.com/nedo/>)\n\n**5. 向HN提问：人工智能“技能”是否无关紧要？**\n\nAsk HN: Is AI \"Skill\" Irrelevant? · Hacker News · 20 小时前 · ▲380 · [原文](<https://news.ycombinator.com/item?id=50796504>)\n\n_上个月，我们在工作中举行了一些分享会，大家在会上谈论了他们出于不同目的的AI工作流程。我越来越倾向于认为，人工智能技能并不重要，甚至根本不存在。我…_\n\n## 💭 观点与深度\n\n**1. 为什么“不稳定智能”比特朗普夸大的“超级”宣传更准确地描述了人工智能——《密尔沃基独立报》**\n\nWhy \"unstable intelligence\" is a more accurate name for AI than Trump's exaggerated \"super\" propaganda - Milwaukee Independent · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMivwFBVV95cUxNd3pUamZ3WHZQMGJaYzQzbTlWbVRxX1NHTUE1VDZpREtoZUxDN2xoYU1HLU16elFpR3paTzFJdFB5UmY4MkhuUjNVWEpMSXpXM3p3bnlueDdXTjNTX3pJaWkzc21HamRZbDI2NVRZekhSV1Z3RGlmekRHSFVaMkFqNzh2ancxVWRSXzcxWUR6SWNiT1FKS3JRM2dqUm9LN19MWllHeDROWVdQak0zZm5rZWVKSlhTYXdzVnRXUkhnOA?oc=5>)\n\n_为什么“不稳定智能”比特朗普夸大的“超级”宣传更准确地描述了人工智能？《密尔沃基独立报》_\n\n**2. 最新资讯：OpenAI的首席科学家制定了一项人工智能发展放缓计划**\n\nThe Download: OpenAI’s chief scientist has an AI slowdown plan · MIT Tech Review · 22 小时前 · [原文](<https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/>)\n\n_这是The Download的今日版，这是我们的工作日简讯，每日为您提供科技界最新动态。OpenAI首席科学家：“我们必须设定一个停止点”——Will Douglas…_\n\n**3. OpenAI的首席科学家：“我们必须设定一个停止点”**\n\nOpenAI’s chief scientist: “We must establish a stopping point” · MIT Tech Review · 24 小时前 · [原文](<https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/>)\n\n_每次与OpenAI的首席科学家Jakub Pachocki交谈时，他听起来都比上次更加担心未来。“我最担心的情况是我们会进入人工智能的军备竞赛。”他…_\n\n**4. 人工智能的密码学恐慌揭示了一个不会消失的沟通问题**\n\nAI’s cryptography scare exposed a communication problem that isn’t going away · MIT Tech Review · 17 小时前 · [原文](<https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/>)\n\n_这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。如需第一时间在您的收件箱中收到此类文章，请在此处订阅。加密技术——用于隐藏银行信息和国家机密等敏感数据…_\n\n**5. Ars Live：如何确保人工智能造福社会**\n\nArs Live: How to make sure AI benefits society · Ars Technica AI · 19 小时前 · [原文](<https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/>)\n\n_与我们一起与Alondra Nelson进行对话，她曾参与制定《人工智能权利法案》。_\n"
+}
