@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T14:56:13.613Z",
+  "windowHours": 36,
+  "sourcesTotal": 13,
+  "sourcesOk": 13,
+  "sourcesFailed": [],
+  "itemCount": 22,
+  "translatedCount": 21,
+  "sections": [
+    {
+      "key": "model",
+      "label": "🚀 模型与产品发布",
+      "items": [
+        {
+          "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+          "titleZh": "通过让Claude越过每一堵墙，以7美元的价格修复六个Google WiFi圆盘",
+          "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-10T08:34:00.000Z",
+          "points": 105,
+          "discussion": "https://news.ycombinator.com/item?id=50835309"
+        },
+        {
+          "title": "Qwen-SVG",
+          "titleZh": "",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-10T12:50:21.000Z",
+          "points": 174,
+          "discussion": "https://news.ycombinator.com/item?id=50837516"
+        },
+        {
+          "title": "Anthropic announces Explore, a Claude artifacts app store",
+          "titleZh": "Anthropic宣布推出Claude Artifacts应用商店Explore",
+          "url": "https://claude.com/resources/articles/explore-artifacts",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-09T21:50:25.000Z",
+          "points": 151,
+          "discussion": "https://news.ycombinator.com/item?id=50829443"
+        },
+        {
+          "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+          "titleZh": "在我们的新网络靶场中，Kimi K3.1 Pro 的表现与 Claude Mythos 5 相当。",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-09T18:24:12.000Z",
+          "points": 436,
+          "discussion": "https://news.ycombinator.com/item?id=50826435"
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "🔬 研究前沿",
+      "items": [
+        {
+          "title": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare - Harvard University",
+          "titleZh": "研究：人工智能可以将人们与急需的艾滋病医疗保健联系起来-哈佛大学",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjZNT29CYnhURkdueEd2Z0hQc1UzeVI2WTZKR0cxNU1KU3ZtNUJ2bVFsbmlpSWJXUkZLd0NZVkszNXA1a1MxeGl2WHZjbVZnNjI3QVFRMmFYQlFCN284eTBOUlg0M0F5dXRGcm9jR0x1QjR3dXNycVJMbVJpcW9fUG80WDVDRm9KZ04tMzZOTHBFZ1lGT0dZUm9KTEdUeFVuMWMxU2dQTmc?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare Harvard University",
+          "summaryZh": "研究：人工智能可以将人们与急需的艾滋病医疗保健联系起来哈佛大学",
+          "published": "2026-12-10T13:59:01.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+          "titleZh": "NeuralSound 和 Moises 的双轨音乐源分离对照基准",
+          "url": "https://arxiv.org/abs/2612.13797",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were evaluated using SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, global SDR, spectral distances, and CLAP-based Fr\\'echet Audio Distance (FAD). Statistical comparisons employed paired Wilcoxon signed-rank tests with Holm correction and bootstrap confidence intervals. NeuralSound achieved higher scores on most objective metrics, with median paired SI-SDR improvements of 0.51 dB for vocals (95% CI: [0.31, 0.67]; 39/50 tracks) and 0.96 dB for accompaniment (95% CI: [0.70, 1.31]; 43/50 tracks). BSS Eval SDR and CLAP-FAD also favoured NeuralSound on both stems. However, A-weighted mel-spectral distance and residual levels during vocal-free passages showed no significant differences, while Moises performed better on individual tracks by up to 6.4 dB in vocal SI-SDR. Overall, NeuralSound demonstrated a modest but consistent objective advantage under the tested conditions, although perceptual superiority remains unverified. Disclosure: this comparison was conducted by NeuralSound, which has a commercial interest in the results; independent verification is encouraged.",
+          "summaryZh": "商业音乐源分离服务被广泛用于人声分离和乐器提取，但对其性能的标准化评估仍然有限。本研究介绍了由开发人员进行的…",
+          "published": "2026-12-10T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+          "titleZh": "以机器速度实现人类理解：一种具有条件边界和模拟的研究理解决策模型",
+          "url": "https://arxiv.org/abs/2612.13798",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short assessment of a reader can save when the system's model of that reader is wrong. We pose comprehension as a decision problem under uncertainty about what a reader knows, with the outcome fixed first: the active time needed to reach a stated quality, unaided, at a delay, on changed problems. Thirteen elementary propositions give conditional bounds. On eight published proof graphs with simulated readers, a system asks ten questions, then teaches or skips each unit. When its model of readers fits, it has about 70 percent of the saving of a tutor who knows the reader's state, 15 points of it from the prior alone. With readers of another kind, whom the model does not fit, it has about 15 percent. Choosing questions by expected saving and by reduction of uncertainty gives similar mean plan times. On small graphs solved exactly, with readers held fixed, a wrong model costs more than looking one step ahead. A scalar reader model trails the graph model at ten questions in every case and catches up with more questions when the graph or state model is wrong. A mixture is the most even in the cases tested. In a time model with assumed constants, five levers give a 2.23-fold paper throughput and a 1.46-fold index of new units retained if returns cost 0.04 of a reading. At the 0.13 we propose the figures are 1.81 and 1.18, and returns then lower throughput while raising the units held. None is an observed human learning gain. We propose a method that keeps unaided, assisted and independent evidence apart, and a protocol to test it with delayed, unaided tasks. The method is not implemented, and we report no experiment with readers.",
+          "summaryZh": "如今，研究成果的数量和篇幅都更大，其中一些是由机器生成和核查的，而人们的理解能力似乎并未跟上步伐。我们想知道是什么限制了研究人员对研究论文的理解，…",
+          "published": "2026-12-10T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+          "titleZh": "SDGYM 对用于生成合成数据的生成式关系模型进行基准测试",
+          "url": "https://arxiv.org/abs/2612.13814",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These criteria help enterprises shortlist techniques worth evaluating. To our surprise, a GRM method based on GaussianCopula itself remains competitive on quality and runtime across many datasets.",
+          "summaryZh": "SDGym 根据两个指标（合成数据质量和运行时间）对不同数据集中的生成式关系模型 (GRM) 进行基准测试。它提出了一个实际问题：当我们投入更多资源时，合成数据的质量能提高多少？…",
+          "published": "2026-12-10T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+          "titleZh": "Myla：在资源受限的MoE推理中，通过精简硬件最大限度地提高吞吐量",
+          "url": "https://arxiv.org/abs/2612.13878",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes resource-constrained CPU-GPU systems for local Mixture-of-Experts (MoE) inference. Rather than treating the CPU as a passive offload device, Myla makes it a first-class compute engine, adapting to each platform's GPU memory, CPU throughput, arithmetic support, and PCIe bandwidth. Hardware measurements guide expert-granular GPU residency and phase-specific execution. Reuse-aware prefill decides when to execute experts on the CPU or stream their weights to the GPU, while decode keeps weights stationary to avoid repeated expert-weight transfers. Fused CPU kernels, generation-compatible GPU kernels, and lightweight layer-granular coordination overlap CPU and GPU work. An analytical model predicts unseen-model decode throughput with 4.8% mean error to guide deployment decisions. Across seven lean systems, Myla achieves a 1.35x geometric-mean speedup over tuned llama.cpp. With Myla on both platforms, lean GPUs deliver up to 3.2x the generated tokens/s per GPU acquisition dollar of a consumer-grade RTX3090.",
+          "summaryZh": "较旧的GPU仍存在于工作站和计算集群中，但现代推理软件越来越倾向于使用更新的硬件，导致这些设备在新兴工作负载上支持有限或性能不佳。我们提出…",
+          "published": "2026-12-10T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "label": "🏢 公司与行业动向",
+      "items": [
+        {
+          "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+          "titleZh": "诉讼文件称，Dario Amodei批准从LibGen种子下载500万本书",
+          "url": "https://twitter.com/i/trending/2130681329087906197",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "https://torrentfreak.com/images/concord-anthropic-tac.pdf",
+          "summaryZh": "",
+          "published": "2026-12-09T18:43:50.000Z",
+          "points": 1072,
+          "discussion": "https://news.ycombinator.com/item?id=50826766"
+        },
+        {
+          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "titleZh": "使用联想ThinkStation PGX（NVIDIA GB10）上的小语言模型，您可以在 24 小时内构建什么",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "source": "Hugging Face",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-09T19:14:53.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+          "titleZh": "Palantir 前员工押注于人工智能编码工具的不足之处，估值达 13.5 亿美元",
+          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+          "summaryZh": "在不到六个月的时间里，Conduct的估值飙升了4.5倍，原因是投资者加大了对企业AI驱动的软件现代化的投入。",
+          "published": "2026-12-10T13:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Prediction: This Underrated Artificial Intelligence (AI) Stock Will Soar 101% in 2027 (Hint: Meta, Google, Amazon, and AMD Are Its Customers) - Nasdaq",
+          "titleZh": "预测：这只被低估的人工智能（AI）股票将在2027年飙升101%（提示：Meta、谷歌、亚马逊和AMD是其客户）- 纳斯达克",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOGJ2WmVmWEVrZWljMS1Db2U5UURvMFQtYXhreThxQmJxYXpaZk4xb0Uwd21nRVFocHhUdzY3cjN3YUEtWF9XTGVWNVlPQjBwOVFKNC1HNGpCRWFHbjNaLWROcWp4c0ZBN2Y1MGFDRnY4ZjZGWmc1RE5HcGhjb3B5cXU1bDY2OTAyRFVaeVVNX0Z5WHdrMDdFYU9SWEwyWktOX2RmNUtHYWtnY08zRm1USm9oQjhWQWZ1UEVJdHlUUQ?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Prediction: This Underrated Artificial Intelligence (AI) Stock Will Soar 101% in 2027 (Hint: Meta, Google, Amazon, and AMD Are Its Customers) Nasdaq",
+          "summaryZh": "预测：这只被低估的人工智能 (AI) 股票将在 2027 年飙升 101%（提示：Meta、谷歌、亚马逊和 AMD 都是其客户）纳斯达克",
+          "published": "2026-12-10T09:40:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Nvidia just issued a slew of new warnings about problems with its business",
+          "titleZh": "Nvidia刚刚发布了一系列有关其业务问题的新警告",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+          "summaryZh": "英伟达的官方10-Q报告中充满了警告和对自身业务问题的承认，涉及的范围从出口合规到中国销售，再到新云业务的困境。",
+          "published": "2026-12-10T00:38:14.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "eng",
+      "label": "🛠 工程与开源工具",
+      "items": [
+        {
+          "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "titleZh": "一项旨在规定对前沿人工智能进行联邦监督的法案 [pdf]",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-10T04:24:35.000Z",
+          "points": 389,
+          "discussion": "https://news.ycombinator.com/item?id=50833479"
+        },
+        {
+          "title": "Google AI Ultra plan in eligible coding agents",
+          "titleZh": "符合条件的编码代理中的 Google AI Ultra 方案",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-09T22:38:06.000Z",
+          "points": 93,
+          "discussion": "https://news.ycombinator.com/item?id=50830140"
+        },
+        {
+          "title": "PSF Fundraiser campaign for 2026",
+          "titleZh": "2026年PSF筹款活动",
+          "url": "https://simonwillison.net/2026/Dec/10/donate/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there , make your own snake, and donate some money to help support Python and the Python ecosystem! Tags: python , psf",
+          "summaryZh": "2026年PSF筹款活动我们的Python软件基金会年度筹款页面现在提供了一个工具，让您制作自己的蛇！这是我的——我决定把自己变成一条卡拉OK蛇：Cristián做得太棒了！…",
+          "published": "2026-12-10T01:39:20.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "ideas",
+      "label": "💭 观点与深度",
+      "items": [
+        {
+          "title": "How much water and electricity does AI use?",
+          "titleZh": "人工智能消耗多少水和电？",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+          "source": "Hacker News",
+          "alsoOn": [
+            "OpenAI"
+          ],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-09T21:02:22.000Z",
+          "points": 249,
+          "discussion": "https://news.ycombinator.com/item?id=50828791"
+        },
+        {
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "titleZh": "马自达和OpenAI如何借助Astra重新思考汽车设计",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "source": "OpenAI",
+          "alsoOn": [],
+          "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+          "summaryZh": "马自达和OpenAI正在探索将AI代理用于汽车设计，使用模拟来测试碰撞部件、改善空气动力学并为未来研究提供参考。",
+          "published": "2026-12-09T16:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "The Download: An AI doomsday forecast and the end of gas stations",
+          "titleZh": "最新资讯：人工智能对世界末日的预测以及加油站的消亡",
+          "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,…",
+          "summaryZh": "这是今日的《The Download》，这是我们的工作日简报，每日为您提供科技界最新动态。一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们在4月份核实了这一预测是否正中靶心。…",
+          "published": "2026-12-10T13:10:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "titleZh": "苏醒的代理：CUGA如何倾听、行动和反馈",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "source": "Hugging Face",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-09T17:04:49.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+          "titleZh": "一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们核实了这一预测是否正中靶心",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+          "summaryZh": "2025年4月，一家名为AI Futures Project的非营利研究机构发布了一份颇具影响力的报告，名为《AI 2027》。该报告试图以极其详细的方式预测人工智能在未来几年内可能如何发展。…",
+          "published": "2026-12-09T14:54:05.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    }
+  ],
+  "markdown": "# 📰 AI 日报 · 2026-12-10\n\n> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 21 条已译\n\n## 🚀 模型与产品发布\n\n**1. 通过让Claude越过每一堵墙，以7美元的价格修复六个Google WiFi圆盘**\n\nUnbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall · Hacker News · 6 小时前 · ▲105 · [原文](<https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/>)\n\n**2. Qwen-SVG**\n\nHacker News · 2 小时前 · ▲174 · [原文](<https://github.com/QwenLM/Qwen-SVG>)\n\n**3. Anthropic宣布推出Claude Artifacts应用商店Explore**\n\nAnthropic announces Explore, a Claude artifacts app store · Hacker News · 17 小时前 · ▲151 · [原文](<https://claude.com/resources/articles/explore-artifacts>)\n\n**4. 在我们的新网络靶场中，Kimi K3.1 Pro 的表现与 Claude Mythos 5 相当。**\n\nKimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges · Hacker News · 21 小时前 · ▲436 · [原文](<https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges>)\n\n## 🔬 研究前沿\n\n**1. 研究：人工智能可以将人们与急需的艾滋病医疗保健联系起来-哈佛大学**\n\nStudy: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare - Harvard University · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjZNT29CYnhURkdueEd2Z0hQc1UzeVI2WTZKR0cxNU1KU3ZtNUJ2bVFsbmlpSWJXUkZLd0NZVkszNXA1a1MxeGl2WHZjbVZnNjI3QVFRMmFYQlFCN284eTBOUlg0M0F5dXRGcm9jR0x1QjR3dXNycVJMbVJpcW9fUG80WDVDRm9KZ04tMzZOTHBFZ1lGT0dZUm9KTEdUeFVuMWMxU2dQTmc?oc=5>)\n\n_研究：人工智能可以将人们与急需的艾滋病医疗保健联系起来哈佛大学_\n\n**2. NeuralSound 和 Moises 的双轨音乐源分离对照基准**\n\nA Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation · arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.13797>)\n\n_商业音乐源分离服务被广泛用于人声分离和乐器提取，但对其性能的标准化评估仍然有限。本研究介绍了由开发人员进行的…_\n\n**3. 以机器速度实现人类理解：一种具有条件边界和模拟的研究理解决策模型**\n\nHuman Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations · arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.13798>)\n\n_如今，研究成果的数量和篇幅都更大，其中一些是由机器生成和核查的，而人们的理解能力似乎并未跟上步伐。我们想知道是什么限制了研究人员对研究论文的理解，…_\n\n**4. SDGYM 对用于生成合成数据的生成式关系模型进行基准测试**\n\nSDGYM Benchmarking generative relational models for synthetic data generation · arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.13814>)\n\n_SDGym 根据两个指标（合成数据质量和运行时间）对不同数据集中的生成式关系模型 (GRM) 进行基准测试。它提出了一个实际问题：当我们投入更多资源时，合成数据的质量能提高多少？…_\n\n**5. Myla：在资源受限的MoE推理中，通过精简硬件最大限度地提高吞吐量**\n\nMyla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference · arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.13878>)\n\n_较旧的GPU仍存在于工作站和计算集群中，但现代推理软件越来越倾向于使用更新的硬件，导致这些设备在新兴工作负载上支持有限或性能不佳。我们提出…_\n\n## 🏢 公司与行业动向\n\n**1. 诉讼文件称，Dario Amodei批准从LibGen种子下载500万本书**\n\nDario Amodei approved torrenting 5M books from LibGen, lawsuit filings say · Hacker News · 20 小时前 · ▲1072 · [原文](<https://twitter.com/i/trending/2130681329087906197>)\n\n_https://torrentfreak.com/images/concord-anthropic-tac.pdf_\n\n**2. 使用联想ThinkStation PGX（NVIDIA GB10）上的小语言模型，您可以在 24 小时内构建什么**\n\nWhat You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) · Hugging Face · 20 小时前 · [原文](<https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx>)\n\n**3. Palantir 前员工押注于人工智能编码工具的不足之处，估值达 13.5 亿美元**\n\nPalantir alums hit $1.35B valuation betting on what AI coding tools miss · TechCrunch AI · 2 小时前 · [原文](<https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/>)\n\n_在不到六个月的时间里，Conduct的估值飙升了4.5倍，原因是投资者加大了对企业AI驱动的软件现代化的投入。_\n\n**4. 预测：这只被低估的人工智能（AI）股票将在2027年飙升101%（提示：Meta、谷歌、亚马逊和AMD是其客户）- 纳斯达克**\n\nPrediction: This Underrated Artificial Intelligence (AI) Stock Will Soar 101% in 2027 (Hint: Meta, Google, Amazon, and AMD Are Its Customers) - Nasdaq · Google News · 5 小时前 · [原文](<https://news.google.com/rss/articles/CBMivwFBVV95cUxQOGJ2WmVmWEVrZWljMS1Db2U5UURvMFQtYXhreThxQmJxYXpaZk4xb0Uwd21nRVFocHhUdzY3cjN3YUEtWF9XTGVWNVlPQjBwOVFKNC1HNGpCRWFHbjNaLWROcWp4c0ZBN2Y1MGFDRnY4ZjZGWmc1RE5HcGhjb3B5cXU1bDY2OTAyRFVaeVVNX0Z5WHdrMDdFYU9SWEwyWktOX2RmNUtHYWtnY08zRm1USm9oQjhWQWZ1UEVJdHlUUQ?oc=5>)\n\n_预测：这只被低估的人工智能 (AI) 股票将在 2027 年飙升 101%（提示：Meta、谷歌、亚马逊和 AMD 都是其客户）纳斯达克_\n\n**5. Nvidia刚刚发布了一系列有关其业务问题的新警告**\n\nNvidia just issued a slew of new warnings about problems with its business · TechCrunch AI · 14 小时前 · [原文](<https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/>)\n\n_英伟达的官方10-Q报告中充满了警告和对自身业务问题的承认，涉及的范围从出口合规到中国销售，再到新云业务的困境。_\n\n## 🛠 工程与开源工具\n\n**1. 一项旨在规定对前沿人工智能进行联邦监督的法案 [pdf]**\n\nA bill to provide for federal oversight of frontier AI [pdf] · Hacker News · 11 小时前 · ▲389 · [原文](<https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf>)\n\n**2. 符合条件的编码代理中的 Google AI Ultra 方案**\n\nGoogle AI Ultra plan in eligible coding agents · Hacker News · 16 小时前 · ▲93 · [原文](<https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/>)\n\n**3. 2026年PSF筹款活动**\n\nPSF Fundraiser campaign for 2026 · Simon Willison · 13 小时前 · [原文](<https://simonwillison.net/2026/Dec/10/donate/>)\n\n_2026年PSF筹款活动我们的Python软件基金会年度筹款页面现在提供了一个工具，让您制作自己的蛇！这是我的——我决定把自己变成一条卡拉OK蛇：Cristián做得太棒了！…_\n\n## 💭 观点与深度\n\n**1. 人工智能消耗多少水和电？**\n\nHow much water and electricity does AI use? · Hacker News · 18 小时前 · ▲249 （亦见于 OpenAI） · [原文](<https://openai.com/index/how-much-water-and-electricity-does-ai-use/>)\n\n**2. 马自达和OpenAI如何借助Astra重新思考汽车设计**\n\nHow Mazda and OpenAI are rethinking automotive design with Astra · OpenAI · 23 小时前 · [原文](<https://openai.com/index/mazda-openai-automotive-design-astra>)\n\n_马自达和OpenAI正在探索将AI代理用于汽车设计，使用模拟来测试碰撞部件、改善空气动力学并为未来研究提供参考。_\n\n**3. 最新资讯：人工智能对世界末日的预测以及加油站的消亡**\n\nThe Download: An AI doomsday forecast and the end of gas stations · MIT Tech Review · 2 小时前 · [原文](<https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/>)\n\n_这是今日的《The Download》，这是我们的工作日简报，每日为您提供科技界最新动态。一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们在4月份核实了这一预测是否正中靶心。…_\n\n**4. 苏醒的代理：CUGA如何倾听、行动和反馈**\n\nAgents That Wake Up: How CUGA Listens, Acts and Reports Back · Hugging Face · 22 小时前 · [原文](<https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up>)\n\n**5. 一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们核实了这一预测是否正中靶心**\n\nA landmark report forecast AI doom by 2030. We checked if it’s on track · MIT Tech Review · 24 小时前 · [原文](<https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/>)\n\n_2025年4月，一家名为AI Futures Project的非营利研究机构发布了一份颇具影响力的报告，名为《AI 2027》。该报告试图以极其详细的方式预测人工智能在未来几年内可能如何发展。…_\n"
+}
