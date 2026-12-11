@@ -1,127 +1,131 @@
-# 📰 AI 日报 · 2026-12-10
+# 📰 AI 日报 · 2026-12-11
 
-> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 21 条已译
+> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 22 条已译
 
 ## 🚀 模型与产品发布
 
-**1. 通过让Claude越过每一堵墙，以7美元的价格修复六个Google WiFi圆盘**
+**1. Claude试图用一种虚构的语言来隐藏自己的思考。一位语言学家对其进行了解码**
 
-Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall · Hacker News · 6 小时前 · ▲105 · [原文](<https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/>)
+Claude tried to hide its thinking in a made-up language. A linguist decodes it · Hacker News · 14 小时前 · ▲400 · [原文](<https://twitter.com/echinaceous/status/2130878499208724658>)
 
-**2. Qwen-SVG**
+_https://applescoop.org/story/anthropic-model-4-gaberil-secre..._
 
-Hacker News · 2 小时前 · ▲174 · [原文](<https://github.com/QwenLM/Qwen-SVG>)
+**2. 缓解电网拥堵**
 
-**3. Anthropic宣布推出Claude Artifacts应用商店Explore**
+Easing power grid congestion · Google DeepMind · 刚刚 · [原文](<https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/>)
 
-Anthropic announces Explore, a Claude artifacts app store · Hacker News · 17 小时前 · ▲151 · [原文](<https://claude.com/resources/articles/explore-artifacts>)
+_CANOS-PST 和 CANOS-Switch 可帮助电网运营商在毫秒级的时间内缓解电网拥堵。_
 
-**4. 在我们的新网络靶场中，Kimi K3.1 Pro 的表现与 Claude Mythos 5 相当。**
+**3. 针对真实音频的准确、稳健的转录**
 
-Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges · Hacker News · 21 小时前 · ▲436 · [原文](<https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges>)
+Accurate, robust transcription for real-world audio · Google DeepMind · 23 小时前 · [原文](<https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/>)
+
+**4. 在旧金山投资**
+
+Investing in San Francisco · OpenAI · 25 小时前 · [原文](<https://openai.com/index/investing-in-san-francisco-housing>)
+
+_OpenAI 将向住房加速基金提供高达 1 亿美元的贷款。其目标是帮助旧金山停滞的住房项目破土动工。_
 
 ## 🔬 研究前沿
 
-**1. 研究：人工智能可以将人们与急需的艾滋病医疗保健联系起来-哈佛大学**
+**1. Qwen-SVG：通过纯代码表示实现统一的视觉-语言-音频生成**
 
-Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare - Harvard University · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjZNT29CYnhURkdueEd2Z0hQc1UzeVI2WTZKR0cxNU1KU3ZtNUJ2bVFsbmlpSWJXUkZLd0NZVkszNXA1a1MxeGl2WHZjbVZnNjI3QVFRMmFYQlFCN284eTBOUlg0M0F5dXRGcm9jR0x1QjR3dXNycVJMbVJpcW9fUG80WDVDRm9KZ04tMzZOTHBFZ1lGT0dZUm9KTEdUeFVuMWMxU2dQTmc?oc=5>)
+Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation · arXiv cs.AI · 11 小时前 · [原文](<https://arxiv.org/abs/2612.15631>)
 
-_研究：人工智能可以将人们与急需的艾滋病医疗保健联系起来哈佛大学_
+_语言通过字符传达意义，图像和视频以像素捕捉外观和运动，音频则以波形记录声音。在这些表征方式中，只有语言在…_
 
-**2. NeuralSound 和 Moises 的双轨音乐源分离对照基准**
+**2. 评估结果是否是设计选择的产物？从生成式人工智能简历筛选的审计研究中汲取的经验教训**
 
-A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation · arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.13797>)
+Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening · arXiv cs.AI · 11 小时前 · [原文](<https://arxiv.org/abs/2612.15599>)
 
-_商业音乐源分离服务被广泛用于人声分离和乐器提取，但对其性能的标准化评估仍然有限。本研究介绍了由开发人员进行的…_
+_生成式人工智能支持多种多样的任务、任务制定方式的多样性以及各种各样的输入类型。这种灵活性也为研究人员在设计中提供了许多自由度，…_
 
-**3. 以机器速度实现人类理解：一种具有条件边界和模拟的研究理解决策模型**
+**3. ChEBI2Logic：用于化学分类的自然语言到逻辑的翻译**
 
-Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations · arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.13798>)
+ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification · arXiv cs.AI · 11 小时前 · [原文](<https://arxiv.org/abs/2612.15625>)
 
-_如今，研究成果的数量和篇幅都更大，其中一些是由机器生成和核查的，而人们的理解能力似乎并未跟上步伐。我们想知道是什么限制了研究人员对研究论文的理解，…_
+_生物学相关化学实体（ChEBI）等化学本体提供了用于组织化学知识的结构化分类法，但将这些分类法手动扩展到新分子仍然是一项…_
 
-**4. SDGYM 对用于生成合成数据的生成式关系模型进行基准测试**
+**4. 用于多目标布尔优化问题的偏好引导算法**
 
-SDGYM Benchmarking generative relational models for synthetic data generation · arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.13814>)
+Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems · arXiv cs.AI · 11 小时前 · [原文](<https://arxiv.org/abs/2612.15677>)
 
-_SDGym 根据两个指标（合成数据质量和运行时间）对不同数据集中的生成式关系模型 (GRM) 进行基准测试。它提出了一个实际问题：当我们投入更多资源时，合成数据的质量能提高多少？…_
-
-**5. Myla：在资源受限的MoE推理中，通过精简硬件最大限度地提高吞吐量**
-
-Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference · arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.13878>)
-
-_较旧的GPU仍存在于工作站和计算集群中，但现代推理软件越来越倾向于使用更新的硬件，导致这些设备在新兴工作负载上支持有限或性能不佳。我们提出…_
+_多目标布尔优化（MOBO）问题最近出现了大量采用基于 SAT 的技术来枚举所有帕累托最优解的方法。命题逻辑策略已被证明能够…_
 
 ## 🏢 公司与行业动向
 
-**1. 诉讼文件称，Dario Amodei批准从LibGen种子下载500万本书**
+**1. 英伟达与微软对抗开放权重人工智能规则的内幕**
 
-Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say · Hacker News · 20 小时前 · ▲1072 · [原文](<https://twitter.com/i/trending/2130681329087906197>)
+Inside Nvidia and Microsoft's fight against open-weight AI rules · Hacker News · 13 小时前 · ▲45 · [原文](<https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888>)
 
-_https://torrentfreak.com/images/concord-anthropic-tac.pdf_
+**2. 要闻速递：AI的IVF赌注和Nvidia的反走私计划**
 
-**2. 使用联想ThinkStation PGX（NVIDIA GB10）上的小语言模型，您可以在 24 小时内构建什么**
+The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan · MIT Tech Review · 3 小时前 · [原文](<https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/>)
 
-What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) · Hugging Face · 20 小时前 · [原文](<https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx>)
+_这是The Download的今日版，这是我们的工作日通讯，每日为您提供科技界最新动态。人工智能正在渗透到IVF领域。我们不知道它是否真的有帮助。人工智能…_
 
-**3. Palantir 前员工押注于人工智能编码工具的不足之处，估值达 13.5 亿美元**
+**3. 英伟达的股价完全回吐了黄仁勋效应带来的涨幅**
 
-Palantir alums hit $1.35B valuation betting on what AI coding tools miss · TechCrunch AI · 2 小时前 · [原文](<https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/>)
+Nvidia’s stock gives back its Huang bump entirely · TechCrunch AI · 15 小时前 · [原文](<https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/>)
 
-_在不到六个月的时间里，Conduct的估值飙升了4.5倍，原因是投资者加大了对企业AI驱动的软件现代化的投入。_
+_11 月 23 日，黄仁勋受到了英雄般的欢迎。不到三周后，英伟达的股价几乎回吐了当时带来的所有涨幅。_
 
-**4. 预测：这只被低估的人工智能（AI）股票将在2027年飙升101%（提示：Meta、谷歌、亚马逊和AMD是其客户）- 纳斯达克**
+**4. AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序**
 
-Prediction: This Underrated Artificial Intelligence (AI) Stock Will Soar 101% in 2027 (Hint: Meta, Google, Amazon, and AMD Are Its Customers) - Nasdaq · Google News · 5 小时前 · [原文](<https://news.google.com/rss/articles/CBMivwFBVV95cUxQOGJ2WmVmWEVrZWljMS1Db2U5UURvMFQtYXhreThxQmJxYXpaZk4xb0Uwd21nRVFocHhUdzY3cjN3YUEtWF9XTGVWNVlPQjBwOVFKNC1HNGpCRWFHbjNaLWROcWp4c0ZBN2Y1MGFDRnY4ZjZGWmc1RE5HcGhjb3B5cXU1bDY2OTAyRFVaeVVNX0Z5WHdrMDdFYU9SWEwyWktOX2RmNUtHYWtnY08zRm1USm9oQjhWQWZ1UEVJdHlUUQ?oc=5>)
+AI agent Instinct rolls out its own app ahead of WhatsApp removal · TechCrunch AI · 8 小时前 · [原文](<https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/>)
 
-_预测：这只被低估的人工智能 (AI) 股票将在 2027 年飙升 101%（提示：Meta、谷歌、亚马逊和 AMD 都是其客户）纳斯达克_
+_Instinct并不是唯一一款被WhatsApp下架的AI代理；Twin等初创公司旗下的产品也同样被下架。_
 
-**5. Nvidia刚刚发布了一系列有关其业务问题的新警告**
+**5. 康德与人工智能时代对上帝的重新发现-www.lvivherald.com**
 
-Nvidia just issued a slew of new warnings about problems with its business · TechCrunch AI · 14 小时前 · [原文](<https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/>)
+Kant and the rediscovery of God in the age of artificial intelligence - www.lvivherald.com · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiowFBVV95cUxNcjlxRTJTSzB3OGtIa3JweXBPeGdtdmtQOXVuUk9odWpfU1NJVC1QV3RPUzIwWHA2RmxkcXB4VUVMc05maC00V1FFSU51SEUzU2dWdWw4S3ljXzJOZUZGd3VYUjN3Vko5QkYtc1F6TlA5ZTByVWt4LWxfbDBSb3ZxaFluTG5lalhFR1htb0xkT3pBNjhiVUJ0Yzlla0xDZjFEVTln?oc=5>)
 
-_英伟达的官方10-Q报告中充满了警告和对自身业务问题的承认，涉及的范围从出口合规到中国销售，再到新云业务的困境。_
+_康德与人工智能时代对上帝的重新发现 www.lvivherald.com_
 
 ## 🛠 工程与开源工具
 
-**1. 一项旨在规定对前沿人工智能进行联邦监督的法案 [pdf]**
+**1. 美国政府和尖端人工智能实验室正密谋消灭开源权重人工智能模型？**
 
-A bill to provide for federal oversight of frontier AI [pdf] · Hacker News · 11 小时前 · ▲389 · [原文](<https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf>)
+US govt and frontier AI labs plotting to kill off open-weight AI models? · Hacker News · 13 小时前 · ▲851 · [原文](<https://twitter.com/franzbruckhoff/status/2130839147124519241>)
 
-**2. 符合条件的编码代理中的 Google AI Ultra 方案**
+**2. OpenFace-开源人工智能模型的永久档案库**
 
-Google AI Ultra plan in eligible coding agents · Hacker News · 16 小时前 · ▲93 · [原文](<https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/>)
+OpenFace - a permanent archive for open-source AI models · Hacker News · 7 小时前 · ▲293 · [原文](<https://openface.co/>)
 
-**3. 2026年PSF筹款活动**
+**3. 更新我们8月份风险报告中的一致性和人工智能研发风险评估**
 
-PSF Fundraiser campaign for 2026 · Simon Willison · 13 小时前 · [原文](<https://simonwillison.net/2026/Dec/10/donate/>)
+Updating the alignment and AI R&D risk assessments from our August Risk Report · Hacker News · 7 小时前 · ▲109 · [原文](<https://www.anthropic.com/news/risk-report-updates>)
 
-_2026年PSF筹款活动我们的Python软件基金会年度筹款页面现在提供了一个工具，让您制作自己的蛇！这是我的——我决定把自己变成一条卡拉OK蛇：Cristián做得太棒了！…_
+**4. 您的儿子是开源人工智能黑客吗？**
+
+Is your son an open source AI hacker? · Hacker News · 11 小时前 · ▲829 · [原文](<https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html>)
+
+_https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon..._
+
+**5. Artex：人工智能自主渗透测试系统**
+
+Artex: AI autonomous penetration testing system · Hacker News · 15 小时前 · ▲181 · [原文](<https://github.com/BaaRai/ARTEX>)
 
 ## 💭 观点与深度
 
-**1. 人工智能消耗多少水和电？**
+**1. 如何使用 AI 制作真正的像素风游戏**
 
-How much water and electricity does AI use? · Hacker News · 18 小时前 · ▲249 （亦见于 OpenAI） · [原文](<https://openai.com/index/how-much-water-and-electricity-does-ai-use/>)
+How to Make Real Pixel Art Games with AI · Hacker News · 10 小时前 · ▲228 · [原文](<https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai>)
 
-**2. 马自达和OpenAI如何借助Astra重新思考汽车设计**
+**2. 人工智能正在渗透到IVF领域。我们不知道它是否真的有帮助。**
 
-How Mazda and OpenAI are rethinking automotive design with Astra · OpenAI · 23 小时前 · [原文](<https://openai.com/index/mazda-openai-automotive-design-astra>)
+AI is infiltrating IVF. We don’t know if it’s actually helping. · MIT Tech Review · 6 小时前 · [原文](<https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/>)
 
-_马自达和OpenAI正在探索将AI代理用于汽车设计，使用模拟来测试碰撞部件、改善空气动力学并为未来研究提供参考。_
+_人工智能正在迅速渗透到医学领域。人工智能工具正被用于记录医生诊疗、分流患者和分析影像。它们甚至可能还能帮助人们生育。这就是…_
 
-**3. 最新资讯：人工智能对世界末日的预测以及加油站的消亡**
+**3. 最新资讯：人工智能对世界末日的预测以及加油站的终结**
 
-The Download: An AI doomsday forecast and the end of gas stations · MIT Tech Review · 2 小时前 · [原文](<https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/>)
+The Download: An AI doomsday forecast and the end of gas stations · MIT Tech Review · 27 小时前 · [原文](<https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/>)
 
-_这是今日的《The Download》，这是我们的工作日简报，每日为您提供科技界最新动态。一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们在4月份核实了这一预测是否正中靶心。…_
+_这是今日的《The Download》，这是我们的工作日简报，每日为您报道科技界最新动态。一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们在4月份核实了这一预测是否正中靶心。…_
 
-**4. 苏醒的代理：CUGA如何倾听、行动和反馈**
+**4. 圆桌会议：2027 年的有效做法、正在发生的变化以及未来展望**
 
-Agents That Wake Up: How CUGA Listens, Acts and Reports Back · Hugging Face · 22 小时前 · [原文](<https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up>)
+Roundtables: What’s Working, What’s Changing, What’s Next in 2027 · MIT Tech Review · 30 小时前 · [原文](<https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/>)
 
-**5. 一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们核实了这一预测是否正中靶心**
-
-A landmark report forecast AI doom by 2030. We checked if it’s on track · MIT Tech Review · 24 小时前 · [原文](<https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/>)
-
-_2025年4月，一家名为AI Futures Project的非营利研究机构发布了一份颇具影响力的报告，名为《AI 2027》。该报告试图以极其详细的方式预测人工智能在未来几年内可能如何发展。…_
+_收听本期节目或在下方观看随着2026年即将结束，人工智能和气候技术领域出现了哪些最重大的事件？2027年又将迎来哪些新动态？与《麻省理工科技评论》执行主编Niall一起…_
