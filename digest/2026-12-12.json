@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T15:12:11.998Z",
+  "windowHours": 36,
+  "sourcesTotal": 13,
+  "sourcesOk": 13,
+  "sourcesFailed": [],
+  "itemCount": 22,
+  "translatedCount": 0,
+  "sections": [
+    {
+      "key": "model",
+      "label": "🚀 模型与产品发布",
+      "items": [
+        {
+          "title": "GPT-6.3 Astra",
+          "titleZh": "",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source": "Hacker News",
+          "alsoOn": [
+            "Simon Willison"
+          ],
+          "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418",
+          "summaryZh": "",
+          "published": "2026-12-11T18:57:48.000Z",
+          "points": 1585,
+          "discussion": "https://news.ycombinator.com/item?id=50857431"
+        },
+        {
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "titleZh": "",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-11T21:12:51.000Z",
+          "points": 461,
+          "discussion": "https://news.ycombinator.com/item?id=50859326"
+        },
+        {
+          "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "titleZh": "",
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-11T16:36:22.000Z",
+          "points": 477,
+          "discussion": "https://news.ycombinator.com/item?id=50855390"
+        },
+        {
+          "title": "Introducing GPT-6.3 Astra",
+          "titleZh": "",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI",
+          "alsoOn": [],
+          "summary": "We’re introducing GPT-6.3 Astra, our new flagship model for your hardest work.",
+          "summaryZh": "",
+          "published": "2026-12-11T19:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Easing power grid congestion",
+          "titleZh": "",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "source": "Google DeepMind",
+          "alsoOn": [],
+          "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+          "summaryZh": "",
+          "published": "2026-12-11T14:59:34.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "🔬 研究前沿",
+      "items": [
+        {
+          "title": "Search smuggling: AI rigs its research to prove its point",
+          "titleZh": "",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-12T06:09:21.000Z",
+          "points": 395,
+          "discussion": "https://news.ycombinator.com/item?id=50863065"
+        },
+        {
+          "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+          "titleZh": "",
+          "url": "https://arxiv.org/abs/2612.15631",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
+          "summaryZh": "",
+          "published": "2026-12-12T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Artificial Intelligence and the Ethics of Self-Study - The CPA Journal",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXdpeGZKZjRHWGNHMUhuX3VmeGF6bjE0N3dtek9oVDBzZDN5MWdRdmxrbFFid3FWWE51SWh3SVYtandnc1o0YzJCNjZvbjZNSTAzbzdQNW5KWG5YVU5UWXdmSWNBdmNUUXFGZl9FeGFPNWNIOWtJQi1qRnhrVG1tU0hCRTE2SGREbWF3eTlSS21YZUNCRDRtWA?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Artificial Intelligence and the Ethics of Self-Study The CPA Journal",
+          "summaryZh": "",
+          "published": "2026-12-11T20:05:04.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+          "titleZh": "",
+          "url": "https://arxiv.org/abs/2612.15599",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon through an analysis of 40 papers on gender and racial bias in generative AI resume screening. Although these studies address the same broad research question and rely on similar methods, they reach strikingly different conclusions. To understand this divergence, we adapt recent work on integrative experiment design from the social sciences, and decompose the evaluation designs in these papers into 46 distinct dimensions along which the studies exhibit considerable variation. We then run 762 counterfactual evaluations by combinatorially varying the evaluation design choices from these original papers to see how conclusions shift under the reasonable alternatives adopted in other papers. We find that results are remarkably fragile: a different design choice changes the conclusion from the reproduced evaluations as much as 81% of the time. However, this fragility is not always idiosyncratic. In some settings, we can train a model that predicts the result of unseen evaluation designs with a mean held-out predictive $R^2$ of 0.779, revealing that seemingly fragile evaluation results may still have a learnable structure. Overall, these findings suggest that even rigorous evaluations with reasonable design choices may provide surprisingly limited insight when considered in isolation. We therefore propose large-scale retrospective sensitivity analyses and predictive evaluations as new goals for the field.",
+          "summaryZh": "",
+          "published": "2026-12-12T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+          "titleZh": "",
+          "url": "https://arxiv.org/abs/2612.15625",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in ChEBI into formal logic for rule-based and explainable chemical classification. ChEBI2Logic uses multi-shot LLM prompts with multiple feedback loops to generate and automatically validate logical definitions. As logical formalisms, ChEBI2Logic uses first-order logic (FOL) with TPTP syntax or ASP with gringo syntax. The result is a classification system that is by design modular (auxiliary predicates are automatically generated and shared across definitions) and platform-independent (the definitions come in a standardized syntax which can be parsed by various tools). Besides classification, the definitions can also be used to verify ontological relations directly and identify new relations. We evaluate ChEBI2Logic on 367 ChEBI classes using different LLMs. Among these models, Claude Opus 5.5 with gringo syntax achieves the strongest performance. In comparison to C3PO, a suite of LLM-generated Python classifiers, ChEBI2Logic achieves a higher F1 score (+17.4 pp macro F1 comparing the best individual runs, +5.4 pp comparing the ensembles). Our analysis identifies challenges for logic-based chemical classification. Overall, these results demonstrate the feasibility of natural language to logic translation for chemical classification.",
+          "summaryZh": "",
+          "published": "2026-12-12T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "label": "🏢 公司与行业动向",
+      "items": [
+        {
+          "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 - The Globe and Mail",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObFRWQ1NidlR1ZV9Fend2enh0UHRkLVpaM1JxclFFc2g4U0oxS2NsalRPRlZ6XzJwazRiUzhkSTFxMENfWEdYTERvOGxBbnREb3BDV1BxY29oa2FPREt6bWRWQXZXU1NUZHdHa3kwWTVFaTBldUpWRld2VEZpbkE2d2o1T0JiZDRuR1lFWGRpSjM3VzQ3cDRYcGNWcTVpdnpBbk9kSzNjMTVaaHpZeWwzbmVXbWd2Yi1wVjR2N3p3VWhaNl9waU8xdl9JWHkxMWFlTU11eWdadHk1WWVTNjk3NUJtUkpaZDdWTVJKc0d0T2xYam54M2h4WmJB?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 The Globe and Mail",
+          "summaryZh": "",
+          "published": "2026-12-12T14:26:20.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia) - Yahoo Finance",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTi1Qc0c2MVJaVlJtM2hBTll0REdqbGZ5ZEF6RjBIbUVRdlhPaXpwQkctd0tGd3FDT2pFa01SZ1Jyb3NIb2tfbTl0X0hBaHVtRzJXS09OcDFEeThQWXRTck51VXluT2RPMjJxa0RWLTRoY2xQTERfdTVmTGtMWFpwVWlzYzZCdkctOWJKbmc0azJ3Q0lpajAyM0pLMGsyaU8wTnc?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia) Yahoo Finance",
+          "summaryZh": "",
+          "published": "2026-12-12T11:56:02.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "AI + 城市治理密集落地，基础设施智能化先行 - 新浪网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0WGQycWlQZTktYTdCbk1HWlF4QzBFYjgxalgwSVRUYWp3MkJ4OENtWVhvbmRZZDBHTjFsWUtHYnltWlRCeTVNWHNZVWNyVnhja2JXeXA2VDJSWVBBUVQtSU9zWEFOMUMwaVBlUnBVTFo5WGdPTVkwajQyNkhsajg?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "AI + 城市治理密集落地，基础设施智能化先行 新浪网",
+          "summaryZh": "",
+          "published": "2026-12-12T13:45:23.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington - Fortune",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWZFcU9iTFlMUDBodjI2Ul9odDNxT3ZueUozREh1X1N3ckRBNzFOZlpqN2k2R3NnZnU2cjZlUDYxYlJFaUpyNDFMbWhGc3Bual96bm1neHhpZjZhWlVqUUY3alQxN0Fobk1NVjdkR3FyajNrR051b1liYWFRQURGdll0NHhoTkUzYTI2NVlkZkUzdw?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington Fortune",
+          "summaryZh": "",
+          "published": "2026-12-12T13:33:37.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "中韩法律界重庆共话人工智能法治 携手助力企业跨境投资 - 重庆新闻",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52VDMtNW1iUjRqWGlJWGhmNVBSWTVvSjBhMzM2SVpXUmlTWW5tUzRWOWs2aktVWkU2ZjQyX25ySjZWR2o4MWlHcU1UcVpYblR2cjIteFNHdFJkZ1ZNb3pxeDRQSWVwclBlY3U0?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "中韩法律界重庆共话人工智能法治 携手助力企业跨境投资 重庆新闻",
+          "summaryZh": "",
+          "published": "2026-12-12T09:59:42.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "eng",
+      "label": "🛠 工程与开源工具",
+      "items": [
+        {
+          "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+          "titleZh": "",
+          "url": "https://eraofai.org/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-12T01:34:36.000Z",
+          "points": 86,
+          "discussion": "https://news.ycombinator.com/item?id=50861666"
+        },
+        {
+          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "titleZh": "",
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-11T17:12:56.000Z",
+          "points": 214,
+          "discussion": "https://news.ycombinator.com/item?id=50855968"
+        },
+        {
+          "title": "AI is about to bestow income inequality we've never seen before",
+          "titleZh": "",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-11T22:36:40.000Z",
+          "points": 65,
+          "discussion": "https://news.ycombinator.com/item?id=50860283"
+        },
+        {
+          "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+          "titleZh": "",
+          "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-11T17:03:34.000Z",
+          "points": 60,
+          "discussion": "https://news.ycombinator.com/item?id=50855832"
+        },
+        {
+          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "titleZh": "",
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , datasette , datasette-agent",
+          "summaryZh": "",
+          "published": "2026-12-11T23:52:35.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "ideas",
+      "label": "💭 观点与深度",
+      "items": [
+        {
+          "title": "How is Westborough Public Schools using - and teaching about - artificial intelligence? - Community Advocate",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSFEtdnVyZTFMQkpjam5JN21XT1RHYnlwc29US3dZTl9OUlFBRlNFQlZ6cS16QmdfMkF2bDNtaERTbU1KTEVyTVkyd1JqT1dkMEFIWklUQlA3d05lTDc2aXNscUFjaW1SM1U3ZUpfc2ktbzlDQWU4alpJU1FCUlpKQU9hYkV2cWVGRmpYNzk2TTVZT0gzeVVncFQ1RUxaSC1TS19Ya25HLUNibjE5NjRzTlMtMHd5dzFjeUZxaUtYa2oxNXRyQTdJdGtDZEZGS3VReGo3QmRuLUREb1U5UXotdU5PRzdxLUktcEtPNWhDNWo5akF5UE9fejZWUlItdU1OakF3cGltdw?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "How is Westborough Public Schools using - and teaching about - artificial intelligence? Community Advocate",
+          "summaryZh": "",
+          "published": "2026-12-12T14:05:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+          "titleZh": "",
+          "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation-whether to screen sperm, analyze eggs, aid…",
+          "summaryZh": "",
+          "published": "2026-12-11T10:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    }
+  ],
+  "markdown": "# 📰 AI 日报 · 2026-12-12\n\n> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时\n\n## 🚀 模型与产品发布\n\n**1. GPT-6.3 Astra**\n\nHacker News · 20 小时前 · ▲1585 （亦见于 Simon Willison） · [原文](<https://openai.com/index/introducing-gpt-6-3-astra/>)\n\n_https://x.com/ArtificialAnlys/status/2131467792155312418_\n\n**2. GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task**\n\nHacker News · 18 小时前 · ▲461 · [原文](<https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence>)\n\n**3. Claude suspected I was removing DRM from Kindle books I own and shut itself down**\n\nHacker News · 23 小时前 · ▲477 · [原文](<https://twitter.com/jcenters/status/2131159012800626885>)\n\n**4. Introducing GPT-6.3 Astra**\n\nOpenAI · 20 小时前 · [原文](<https://openai.com/index/introducing-gpt-6-3-astra>)\n\n_We’re introducing GPT-6.3 Astra, our new flagship model for your hardest work._\n\n**5. Easing power grid congestion**\n\nGoogle DeepMind · 24 小时前 · [原文](<https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/>)\n\n_CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds._\n\n## 🔬 研究前沿\n\n**1. Search smuggling: AI rigs its research to prove its point**\n\nHacker News · 9 小时前 · ▲395 · [原文](<https://www.danshapiro.com/blog/2026/12/search-smuggling/>)\n\n**2. Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation**\n\narXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.15631>)\n\n_Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level…_\n\n**3. Artificial Intelligence and the Ethics of Self-Study - The CPA Journal**\n\nGoogle News · 19 小时前 · [原文](<https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXdpeGZKZjRHWGNHMUhuX3VmeGF6bjE0N3dtek9oVDBzZDN5MWdRdmxrbFFid3FWWE51SWh3SVYtandnc1o0YzJCNjZvbjZNSTAzbzdQNW5KWG5YVU5UWXdmSWNBdmNUUXFGZl9FeGFPNWNIOWtJQi1qRnhrVG1tU0hCRTE2SGREbWF3eTlSS21YZUNCRDRtWA?oc=5>)\n\n_Artificial Intelligence and the Ethics of Self-Study The CPA Journal_\n\n**4. Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening**\n\narXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.15599>)\n\n_Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design…_\n\n**5. ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification**\n\narXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.15625>)\n\n_Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a…_\n\n## 🏢 公司与行业动向\n\n**1. Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 - The Globe and Mail**\n\nGoogle News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMi-gFBVV95cUxObFRWQ1NidlR1ZV9Fend2enh0UHRkLVpaM1JxclFFc2g4U0oxS2NsalRPRlZ6XzJwazRiUzhkSTFxMENfWEdYTERvOGxBbnREb3BDV1BxY29oa2FPREt6bWRWQXZXU1NUZHdHa3kwWTVFaTBldUpWRld2VEZpbkE2d2o1T0JiZDRuR1lFWGRpSjM3VzQ3cDRYcGNWcTVpdnpBbk9kSzNjMTVaaHpZeWwzbmVXbWd2Yi1wVjR2N3p3VWhaNl9waU8xdl9JWHkxMWFlTU11eWdadHk1WWVTNjk3NUJtUkpaZDdWTVJKc0d0T2xYam54M2h4WmJB?oc=5>)\n\n_Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 The Globe and Mail_\n\n**2. My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia) - Yahoo Finance**\n\nGoogle News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiogFBVV95cUxNTi1Qc0c2MVJaVlJtM2hBTll0REdqbGZ5ZEF6RjBIbUVRdlhPaXpwQkctd0tGd3FDT2pFa01SZ1Jyb3NIb2tfbTl0X0hBaHVtRzJXS09OcDFEeThQWXRTck51VXluT2RPMjJxa0RWLTRoY2xQTERfdTVmTGtMWFpwVWlzYzZCdkctOWJKbmc0azJ3Q0lpajAyM0pLMGsyaU8wTnc?oc=5>)\n\n_My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia) Yahoo Finance_\n\n**3. AI + 城市治理密集落地，基础设施智能化先行 - 新浪网**\n\nGoogle 新闻中文 · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMif0FVX3lxTFA0WGQycWlQZTktYTdCbk1HWlF4QzBFYjgxalgwSVRUYWp3MkJ4OENtWVhvbmRZZDBHTjFsWUtHYnltWlRCeTVNWHNZVWNyVnhja2JXeXA2VDJSWVBBUVQtSU9zWEFOMUMwaVBlUnBVTFo5WGdPTVkwajQyNkhsajg?oc=5>)\n\n_AI + 城市治理密集落地，基础设施智能化先行 新浪网_\n\n**4. Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington - Fortune**\n\nGoogle News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWZFcU9iTFlMUDBodjI2Ul9odDNxT3ZueUozREh1X1N3ckRBNzFOZlpqN2k2R3NnZnU2cjZlUDYxYlJFaUpyNDFMbWhGc3Bual96bm1neHhpZjZhWlVqUUY3alQxN0Fobk1NVjdkR3FyajNrR051b1liYWFRQURGdll0NHhoTkUzYTI2NVlkZkUzdw?oc=5>)\n\n_Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington Fortune_\n\n**5. 中韩法律界重庆共话人工智能法治 携手助力企业跨境投资 - 重庆新闻**\n\nGoogle 新闻中文 · 5 小时前 · [原文](<https://news.google.com/rss/articles/CBMia0FVX3lxTE52VDMtNW1iUjRqWGlJWGhmNVBSWTVvSjBhMzM2SVpXUmlTWW5tUzRWOWs2aktVWkU2ZjQyX25ySjZWR2o4MWlHcU1UcVpYblR2cjIteFNHdFJkZ1ZNb3pxeDRQSWVwclBlY3U0?oc=5>)\n\n_中韩法律界重庆共话人工智能法治 携手助力企业跨境投资 重庆新闻_\n\n## 🛠 工程与开源工具\n\n**1. Show HN: AI Era: an open timeline of artificial intelligence since 1700**\n\nHacker News · 14 小时前 · ▲86 · [原文](<https://eraofai.org/>)\n\n**2. Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning**\n\nHacker News · 22 小时前 · ▲214 · [原文](<https://arxiv.org/abs/2509.24372>)\n\n**3. AI is about to bestow income inequality we've never seen before**\n\nHacker News · 17 小时前 · ▲65 · [原文](<https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy>)\n\n**4. I asked my agent for a Kubernetes cluster. It built me Buubernetes**\n\nHacker News · 22 小时前 · ▲60 · [原文](<https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to>)\n\n**5. Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)**\n\nSimon Willison · 15 小时前 · [原文](<https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/>)\n\n_Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in…_\n\n## 💭 观点与深度\n\n**1. How is Westborough Public Schools using - and teaching about - artificial intelligence? - Community Advocate**\n\nGoogle News · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMihwJBVV95cUxOSFEtdnVyZTFMQkpjam5JN21XT1RHYnlwc29US3dZTl9OUlFBRlNFQlZ6cS16QmdfMkF2bDNtaERTbU1KTEVyTVkyd1JqT1dkMEFIWklUQlA3d05lTDc2aXNscUFjaW1SM1U3ZUpfc2ktbzlDQWU4alpJU1FCUlpKQU9hYkV2cWVGRmpYNzk2TTVZT0gzeVVncFQ1RUxaSC1TS19Ya25HLUNibjE5NjRzTlMtMHd5dzFjeUZxaUtYa2oxNXRyQTdJdGtDZEZGS3VReGo3QmRuLUREb1U5UXotdU5PRzdxLUktcEtPNWhDNWo5akF5UE9fejZWUlItdU1OakF3cGltdw?oc=5>)\n\n_How is Westborough Public Schools using - and teaching about - artificial intelligence? Community Advocate_\n\n**2. AI is infiltrating IVF. We don’t know if it’s actually helping.**\n\nMIT Tech Review · 29 小时前 · [原文](<https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/>)\n\n_Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the…_\n"
+}

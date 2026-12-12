@@ -1,131 +1,131 @@
-# 📰 AI 日报 · 2026-12-11
+# 📰 AI 日报 · 2026-12-12
 
-> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 22 条已译
+> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时
 
 ## 🚀 模型与产品发布
 
-**1. Claude试图用一种虚构的语言来隐藏自己的思考。一位语言学家对其进行了解码**
+**1. GPT-6.3 Astra**
 
-Claude tried to hide its thinking in a made-up language. A linguist decodes it · Hacker News · 14 小时前 · ▲400 · [原文](<https://twitter.com/echinaceous/status/2130878499208724658>)
+Hacker News · 20 小时前 · ▲1585 （亦见于 Simon Willison） · [原文](<https://openai.com/index/introducing-gpt-6-3-astra/>)
 
-_https://applescoop.org/story/anthropic-model-4-gaberil-secre..._
+_https://x.com/ArtificialAnlys/status/2131467792155312418_
 
-**2. 缓解电网拥堵**
+**2. GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task**
 
-Easing power grid congestion · Google DeepMind · 刚刚 · [原文](<https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/>)
+Hacker News · 18 小时前 · ▲461 · [原文](<https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence>)
 
-_CANOS-PST 和 CANOS-Switch 可帮助电网运营商在毫秒级的时间内缓解电网拥堵。_
+**3. Claude suspected I was removing DRM from Kindle books I own and shut itself down**
 
-**3. 针对真实音频的准确、稳健的转录**
+Hacker News · 23 小时前 · ▲477 · [原文](<https://twitter.com/jcenters/status/2131159012800626885>)
 
-Accurate, robust transcription for real-world audio · Google DeepMind · 23 小时前 · [原文](<https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/>)
+**4. Introducing GPT-6.3 Astra**
 
-**4. 在旧金山投资**
+OpenAI · 20 小时前 · [原文](<https://openai.com/index/introducing-gpt-6-3-astra>)
 
-Investing in San Francisco · OpenAI · 25 小时前 · [原文](<https://openai.com/index/investing-in-san-francisco-housing>)
+_We’re introducing GPT-6.3 Astra, our new flagship model for your hardest work._
 
-_OpenAI 将向住房加速基金提供高达 1 亿美元的贷款。其目标是帮助旧金山停滞的住房项目破土动工。_
+**5. Easing power grid congestion**
+
+Google DeepMind · 24 小时前 · [原文](<https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/>)
+
+_CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds._
 
 ## 🔬 研究前沿
 
-**1. Qwen-SVG：通过纯代码表示实现统一的视觉-语言-音频生成**
+**1. Search smuggling: AI rigs its research to prove its point**
 
-Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation · arXiv cs.AI · 11 小时前 · [原文](<https://arxiv.org/abs/2612.15631>)
+Hacker News · 9 小时前 · ▲395 · [原文](<https://www.danshapiro.com/blog/2026/12/search-smuggling/>)
 
-_语言通过字符传达意义，图像和视频以像素捕捉外观和运动，音频则以波形记录声音。在这些表征方式中，只有语言在…_
+**2. Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation**
 
-**2. 评估结果是否是设计选择的产物？从生成式人工智能简历筛选的审计研究中汲取的经验教训**
+arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.15631>)
 
-Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening · arXiv cs.AI · 11 小时前 · [原文](<https://arxiv.org/abs/2612.15599>)
+_Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level…_
 
-_生成式人工智能支持多种多样的任务、任务制定方式的多样性以及各种各样的输入类型。这种灵活性也为研究人员在设计中提供了许多自由度，…_
+**3. Artificial Intelligence and the Ethics of Self-Study - The CPA Journal**
 
-**3. ChEBI2Logic：用于化学分类的自然语言到逻辑的翻译**
+Google News · 19 小时前 · [原文](<https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXdpeGZKZjRHWGNHMUhuX3VmeGF6bjE0N3dtek9oVDBzZDN5MWdRdmxrbFFid3FWWE51SWh3SVYtandnc1o0YzJCNjZvbjZNSTAzbzdQNW5KWG5YVU5UWXdmSWNBdmNUUXFGZl9FeGFPNWNIOWtJQi1qRnhrVG1tU0hCRTE2SGREbWF3eTlSS21YZUNCRDRtWA?oc=5>)
 
-ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification · arXiv cs.AI · 11 小时前 · [原文](<https://arxiv.org/abs/2612.15625>)
+_Artificial Intelligence and the Ethics of Self-Study The CPA Journal_
 
-_生物学相关化学实体（ChEBI）等化学本体提供了用于组织化学知识的结构化分类法，但将这些分类法手动扩展到新分子仍然是一项…_
+**4. Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening**
 
-**4. 用于多目标布尔优化问题的偏好引导算法**
+arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.15599>)
 
-Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems · arXiv cs.AI · 11 小时前 · [原文](<https://arxiv.org/abs/2612.15677>)
+_Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design…_
 
-_多目标布尔优化（MOBO）问题最近出现了大量采用基于 SAT 的技术来枚举所有帕累托最优解的方法。命题逻辑策略已被证明能够…_
+**5. ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification**
+
+arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.15625>)
+
+_Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a…_
 
 ## 🏢 公司与行业动向
 
-**1. 英伟达与微软对抗开放权重人工智能规则的内幕**
+**1. Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 - The Globe and Mail**
 
-Inside Nvidia and Microsoft's fight against open-weight AI rules · Hacker News · 13 小时前 · ▲45 · [原文](<https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888>)
+Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMi-gFBVV95cUxObFRWQ1NidlR1ZV9Fend2enh0UHRkLVpaM1JxclFFc2g4U0oxS2NsalRPRlZ6XzJwazRiUzhkSTFxMENfWEdYTERvOGxBbnREb3BDV1BxY29oa2FPREt6bWRWQXZXU1NUZHdHa3kwWTVFaTBldUpWRld2VEZpbkE2d2o1T0JiZDRuR1lFWGRpSjM3VzQ3cDRYcGNWcTVpdnpBbk9kSzNjMTVaaHpZeWwzbmVXbWd2Yi1wVjR2N3p3VWhaNl9waU8xdl9JWHkxMWFlTU11eWdadHk1WWVTNjk3NUJtUkpaZDdWTVJKc0d0T2xYam54M2h4WmJB?oc=5>)
 
-**2. 要闻速递：AI的IVF赌注和Nvidia的反走私计划**
+_Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 The Globe and Mail_
 
-The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan · MIT Tech Review · 3 小时前 · [原文](<https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/>)
+**2. My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia) - Yahoo Finance**
 
-_这是The Download的今日版，这是我们的工作日通讯，每日为您提供科技界最新动态。人工智能正在渗透到IVF领域。我们不知道它是否真的有帮助。人工智能…_
+Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiogFBVV95cUxNTi1Qc0c2MVJaVlJtM2hBTll0REdqbGZ5ZEF6RjBIbUVRdlhPaXpwQkctd0tGd3FDT2pFa01SZ1Jyb3NIb2tfbTl0X0hBaHVtRzJXS09OcDFEeThQWXRTck51VXluT2RPMjJxa0RWLTRoY2xQTERfdTVmTGtMWFpwVWlzYzZCdkctOWJKbmc0azJ3Q0lpajAyM0pLMGsyaU8wTnc?oc=5>)
 
-**3. 英伟达的股价完全回吐了黄仁勋效应带来的涨幅**
+_My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia) Yahoo Finance_
 
-Nvidia’s stock gives back its Huang bump entirely · TechCrunch AI · 15 小时前 · [原文](<https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/>)
+**3. AI + 城市治理密集落地，基础设施智能化先行 - 新浪网**
 
-_11 月 23 日，黄仁勋受到了英雄般的欢迎。不到三周后，英伟达的股价几乎回吐了当时带来的所有涨幅。_
+Google 新闻中文 · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMif0FVX3lxTFA0WGQycWlQZTktYTdCbk1HWlF4QzBFYjgxalgwSVRUYWp3MkJ4OENtWVhvbmRZZDBHTjFsWUtHYnltWlRCeTVNWHNZVWNyVnhja2JXeXA2VDJSWVBBUVQtSU9zWEFOMUMwaVBlUnBVTFo5WGdPTVkwajQyNkhsajg?oc=5>)
 
-**4. AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序**
+_AI + 城市治理密集落地，基础设施智能化先行 新浪网_
 
-AI agent Instinct rolls out its own app ahead of WhatsApp removal · TechCrunch AI · 8 小时前 · [原文](<https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/>)
+**4. Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington - Fortune**
 
-_Instinct并不是唯一一款被WhatsApp下架的AI代理；Twin等初创公司旗下的产品也同样被下架。_
+Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWZFcU9iTFlMUDBodjI2Ul9odDNxT3ZueUozREh1X1N3ckRBNzFOZlpqN2k2R3NnZnU2cjZlUDYxYlJFaUpyNDFMbWhGc3Bual96bm1neHhpZjZhWlVqUUY3alQxN0Fobk1NVjdkR3FyajNrR051b1liYWFRQURGdll0NHhoTkUzYTI2NVlkZkUzdw?oc=5>)
 
-**5. 康德与人工智能时代对上帝的重新发现-www.lvivherald.com**
+_Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington Fortune_
 
-Kant and the rediscovery of God in the age of artificial intelligence - www.lvivherald.com · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiowFBVV95cUxNcjlxRTJTSzB3OGtIa3JweXBPeGdtdmtQOXVuUk9odWpfU1NJVC1QV3RPUzIwWHA2RmxkcXB4VUVMc05maC00V1FFSU51SEUzU2dWdWw4S3ljXzJOZUZGd3VYUjN3Vko5QkYtc1F6TlA5ZTByVWt4LWxfbDBSb3ZxaFluTG5lalhFR1htb0xkT3pBNjhiVUJ0Yzlla0xDZjFEVTln?oc=5>)
+**5. 中韩法律界重庆共话人工智能法治 携手助力企业跨境投资 - 重庆新闻**
 
-_康德与人工智能时代对上帝的重新发现 www.lvivherald.com_
+Google 新闻中文 · 5 小时前 · [原文](<https://news.google.com/rss/articles/CBMia0FVX3lxTE52VDMtNW1iUjRqWGlJWGhmNVBSWTVvSjBhMzM2SVpXUmlTWW5tUzRWOWs2aktVWkU2ZjQyX25ySjZWR2o4MWlHcU1UcVpYblR2cjIteFNHdFJkZ1ZNb3pxeDRQSWVwclBlY3U0?oc=5>)
+
+_中韩法律界重庆共话人工智能法治 携手助力企业跨境投资 重庆新闻_
 
 ## 🛠 工程与开源工具
 
-**1. 美国政府和尖端人工智能实验室正密谋消灭开源权重人工智能模型？**
+**1. Show HN: AI Era: an open timeline of artificial intelligence since 1700**
 
-US govt and frontier AI labs plotting to kill off open-weight AI models? · Hacker News · 13 小时前 · ▲851 · [原文](<https://twitter.com/franzbruckhoff/status/2130839147124519241>)
+Hacker News · 14 小时前 · ▲86 · [原文](<https://eraofai.org/>)
 
-**2. OpenFace-开源人工智能模型的永久档案库**
+**2. Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning**
 
-OpenFace - a permanent archive for open-source AI models · Hacker News · 7 小时前 · ▲293 · [原文](<https://openface.co/>)
+Hacker News · 22 小时前 · ▲214 · [原文](<https://arxiv.org/abs/2509.24372>)
 
-**3. 更新我们8月份风险报告中的一致性和人工智能研发风险评估**
+**3. AI is about to bestow income inequality we've never seen before**
 
-Updating the alignment and AI R&D risk assessments from our August Risk Report · Hacker News · 7 小时前 · ▲109 · [原文](<https://www.anthropic.com/news/risk-report-updates>)
+Hacker News · 17 小时前 · ▲65 · [原文](<https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy>)
 
-**4. 您的儿子是开源人工智能黑客吗？**
+**4. I asked my agent for a Kubernetes cluster. It built me Buubernetes**
 
-Is your son an open source AI hacker? · Hacker News · 11 小时前 · ▲829 · [原文](<https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html>)
+Hacker News · 22 小时前 · ▲60 · [原文](<https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to>)
 
-_https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon..._
+**5. Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)**
 
-**5. Artex：人工智能自主渗透测试系统**
+Simon Willison · 15 小时前 · [原文](<https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/>)
 
-Artex: AI autonomous penetration testing system · Hacker News · 15 小时前 · ▲181 · [原文](<https://github.com/BaaRai/ARTEX>)
+_Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in…_
 
 ## 💭 观点与深度
 
-**1. 如何使用 AI 制作真正的像素风游戏**
+**1. How is Westborough Public Schools using - and teaching about - artificial intelligence? - Community Advocate**
 
-How to Make Real Pixel Art Games with AI · Hacker News · 10 小时前 · ▲228 · [原文](<https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai>)
+Google News · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMihwJBVV95cUxOSFEtdnVyZTFMQkpjam5JN21XT1RHYnlwc29US3dZTl9OUlFBRlNFQlZ6cS16QmdfMkF2bDNtaERTbU1KTEVyTVkyd1JqT1dkMEFIWklUQlA3d05lTDc2aXNscUFjaW1SM1U3ZUpfc2ktbzlDQWU4alpJU1FCUlpKQU9hYkV2cWVGRmpYNzk2TTVZT0gzeVVncFQ1RUxaSC1TS19Ya25HLUNibjE5NjRzTlMtMHd5dzFjeUZxaUtYa2oxNXRyQTdJdGtDZEZGS3VReGo3QmRuLUREb1U5UXotdU5PRzdxLUktcEtPNWhDNWo5akF5UE9fejZWUlItdU1OakF3cGltdw?oc=5>)
 
-**2. 人工智能正在渗透到IVF领域。我们不知道它是否真的有帮助。**
+_How is Westborough Public Schools using - and teaching about - artificial intelligence? Community Advocate_
 
-AI is infiltrating IVF. We don’t know if it’s actually helping. · MIT Tech Review · 6 小时前 · [原文](<https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/>)
+**2. AI is infiltrating IVF. We don’t know if it’s actually helping.**
 
-_人工智能正在迅速渗透到医学领域。人工智能工具正被用于记录医生诊疗、分流患者和分析影像。它们甚至可能还能帮助人们生育。这就是…_
+MIT Tech Review · 29 小时前 · [原文](<https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/>)
 
-**3. 最新资讯：人工智能对世界末日的预测以及加油站的终结**
-
-The Download: An AI doomsday forecast and the end of gas stations · MIT Tech Review · 27 小时前 · [原文](<https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/>)
-
-_这是今日的《The Download》，这是我们的工作日简报，每日为您报道科技界最新动态。一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们在4月份核实了这一预测是否正中靶心。…_
-
-**4. 圆桌会议：2027 年的有效做法、正在发生的变化以及未来展望**
-
-Roundtables: What’s Working, What’s Changing, What’s Next in 2027 · MIT Tech Review · 30 小时前 · [原文](<https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/>)
-
-_收听本期节目或在下方观看随着2026年即将结束，人工智能和气候技术领域出现了哪些最重大的事件？2027年又将迎来哪些新动态？与《麻省理工科技评论》执行主编Niall一起…_
+_Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the…_
