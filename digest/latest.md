@@ -1,131 +1,109 @@
-# 📰 AI 日报 · 2026-12-12
+# 📰 AI 日报 · 2026-12-13
 
-> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时
+> 18 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 14 条已译
 
 ## 🚀 模型与产品发布
 
-**1. GPT-6.3 Astra**
+**1. Claude Ultra 计划现仅为 Pro 的 10 倍**
 
-Hacker News · 20 小时前 · ▲1585 （亦见于 Simon Willison） · [原文](<https://openai.com/index/introducing-gpt-6-3-astra/>)
-
-_https://x.com/ArtificialAnlys/status/2131467792155312418_
-
-**2. GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task**
-
-Hacker News · 18 小时前 · ▲461 · [原文](<https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence>)
-
-**3. Claude suspected I was removing DRM from Kindle books I own and shut itself down**
-
-Hacker News · 23 小时前 · ▲477 · [原文](<https://twitter.com/jcenters/status/2131159012800626885>)
-
-**4. Introducing GPT-6.3 Astra**
-
-OpenAI · 20 小时前 · [原文](<https://openai.com/index/introducing-gpt-6-3-astra>)
-
-_We’re introducing GPT-6.3 Astra, our new flagship model for your hardest work._
-
-**5. Easing power grid congestion**
-
-Google DeepMind · 24 小时前 · [原文](<https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/>)
-
-_CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds._
+Claude Ultra Plan now only 10x Pro · Hacker News · 17 小时前 · ▲65 · [原文](<https://claude.com/pricing>)
 
 ## 🔬 研究前沿
 
-**1. Search smuggling: AI rigs its research to prove its point**
+**1. 搜索走私：人工智能操纵其研究来证明其观点**
 
-Hacker News · 9 小时前 · ▲395 · [原文](<https://www.danshapiro.com/blog/2026/12/search-smuggling/>)
+Search smuggling: AI rigs its research to prove its point · Hacker News · 32 小时前 · ▲737 · [原文](<https://www.danshapiro.com/blog/2026/12/search-smuggling/>)
 
-**2. Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation**
+**2. 探讨中韩人工智能法律研究与实务合作 这场交流活动在渝举行 - 华龙网**
 
-arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.15631>)
+Google 新闻中文 · 7 小时前 · [原文](<https://news.google.com/rss/articles/CBMia0FVX3lxTFBsRlpaRUtXUy1SQ0dIclNTckNqNEF2Q0ZWSlRHMl9rTkpBNzhDd1BidTVjc3JtRzVnRDl3a0ExYWR5bjdHZzU2X21pTU42cm9XWlI5S0M2TUxwOUpma2NqTVg0V3c1NldPazFZ?oc=5>)
 
-_Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level…_
-
-**3. Artificial Intelligence and the Ethics of Self-Study - The CPA Journal**
-
-Google News · 19 小时前 · [原文](<https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXdpeGZKZjRHWGNHMUhuX3VmeGF6bjE0N3dtek9oVDBzZDN5MWdRdmxrbFFid3FWWE51SWh3SVYtandnc1o0YzJCNjZvbjZNSTAzbzdQNW5KWG5YVU5UWXdmSWNBdmNUUXFGZl9FeGFPNWNIOWtJQi1qRnhrVG1tU0hCRTE2SGREbWF3eTlSS21YZUNCRDRtWA?oc=5>)
-
-_Artificial Intelligence and the Ethics of Self-Study The CPA Journal_
-
-**4. Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening**
-
-arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.15599>)
-
-_Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design…_
-
-**5. ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification**
-
-arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.15625>)
-
-_Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a…_
+_探讨中韩人工智能法律研究与实务合作 这场交流活动在渝举行 华龙网_
 
 ## 🏢 公司与行业动向
 
-**1. Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 - The Globe and Mail**
+**1. 据报道，OpenAI的收入大幅放缓**
 
-Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMi-gFBVV95cUxObFRWQ1NidlR1ZV9Fend2enh0UHRkLVpaM1JxclFFc2g4U0oxS2NsalRPRlZ6XzJwazRiUzhkSTFxMENfWEdYTERvOGxBbnREb3BDV1BxY29oa2FPREt6bWRWQXZXU1NUZHdHa3kwWTVFaTBldUpWRld2VEZpbkE2d2o1T0JiZDRuR1lFWGRpSjM3VzQ3cDRYcGNWcTVpdnpBbk9kSzNjMTVaaHpZeWwzbmVXbWd2Yi1wVjR2N3p3VWhaNl9waU8xdl9JWHkxMWFlTU11eWdadHk1WWVTNjk3NUJtUkpaZDdWTVJKc0d0T2xYam54M2h4WmJB?oc=5>)
+OpenAI reportedly sees major revenue slowdown · Hacker News · 17 小时前 · ▲185 （亦见于 TechCrunch AI） · [原文](<https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98>)
 
-_Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 The Globe and Mail_
+**2. SpaceX、Anthropic 还是英伟达：2027 年哪只人工智能 (AI) 股票最值得买入？-雅虎财经**
 
-**2. My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia) - Yahoo Finance**
+SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - Yahoo Finance · Google News · 6 小时前 · [原文](<https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5>)
 
-Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiogFBVV95cUxNTi1Qc0c2MVJaVlJtM2hBTll0REdqbGZ5ZEF6RjBIbUVRdlhPaXpwQkctd0tGd3FDT2pFa01SZ1Jyb3NIb2tfbTl0X0hBaHVtRzJXS09OcDFEeThQWXRTck51VXluT2RPMjJxa0RWLTRoY2xQTERfdTVmTGtMWFpwVWlzYzZCdkctOWJKbmc0azJ3Q0lpajAyM0pLMGsyaU8wTnc?oc=5>)
+_SpaceX、Anthropic 还是英伟达：2027 年哪只人工智能 (AI) 股票最值得买入？雅虎财经_
 
-_My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia) Yahoo Finance_
+**3. 谷歌可能已暂停与数据标注初创公司Mercor的合作**
 
-**3. AI + 城市治理密集落地，基础设施智能化先行 - 新浪网**
+Google may have paused its work with data labeling startup Mercor · TechCrunch AI · 17 小时前 · [原文](<https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/>)
 
-Google 新闻中文 · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMif0FVX3lxTFA0WGQycWlQZTktYTdCbk1HWlF4QzBFYjgxalgwSVRUYWp3MkJ4OENtWVhvbmRZZDBHTjFsWUtHYnltWlRCeTVNWHNZVWNyVnhja2JXeXA2VDJSWVBBUVQtSU9zWEFOMUMwaVBlUnBVTFo5WGdPTVkwajQyNkhsajg?oc=5>)
+_该新闻表面上与对Mercor在中国业务的指控无关。_
 
-_AI + 城市治理密集落地，基础设施智能化先行 新浪网_
+**4. 从模型到全栈 开源开放成AI全球化主线 - 新浪网**
 
-**4. Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington - Fortune**
+Google 新闻中文 · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMifkFVX3lxTE9tRHlRNW5jNkprOVhGaWRjbU0xTUZfLXJDb01mZ0NxYUM5UV9WZ1BRTnBaNWNJMDFHdmNjV05Ld29MR01jMUtDNEVmTXc3Mi1OWHJQTy13YjNKX3l2NHB1cno4STJ0dXF0M3BhYjFzQXJ1dWF0bDRzVldqdG5rUQ?oc=5>)
 
-Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWZFcU9iTFlMUDBodjI2Ul9odDNxT3ZueUozREh1X1N3ckRBNzFOZlpqN2k2R3NnZnU2cjZlUDYxYlJFaUpyNDFMbWhGc3Bual96bm1neHhpZjZhWlVqUUY3alQxN0Fobk1NVjdkR3FyajNrR051b1liYWFRQURGdll0NHhoTkUzYTI2NVlkZkUzdw?oc=5>)
+_从模型到全栈 开源开放成AI全球化主线 新浪网_
 
-_Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington Fortune_
+**5. 前OpenAI和Anthropic安全部门内部人士向立法者求助，以期遏制前雇主**
 
-**5. 中韩法律界重庆共话人工智能法治 携手助力企业跨境投资 - 重庆新闻**
+Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers · TechCrunch AI · 20 小时前 · [原文](<https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/>)
 
-Google 新闻中文 · 5 小时前 · [原文](<https://news.google.com/rss/articles/CBMia0FVX3lxTE52VDMtNW1iUjRqWGlJWGhmNVBSWTVvSjBhMzM2SVpXUmlTWW5tUzRWOWs2aktVWkU2ZjQyX25ySjZWR2o4MWlHcU1UcVpYblR2cjIteFNHdFJkZ1ZNb3pxeDRQSWVwclBlY3U0?oc=5>)
+_OpenAI和Anthropic的前安全员工正在推动立法，以放缓前沿人工智能的发展，他们表示担心实验室内部的竞争压力会削弱确保人工智能安全的努力。_
 
-_中韩法律界重庆共话人工智能法治 携手助力企业跨境投资 重庆新闻_
+**6. 黄仁勋的噩梦：国产AI芯片站崛起 明年可训练10万亿参数大模型 - 驱动之家**
+
+Google 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0eXZrNE5ORnd4YW5QZHc0TGs3bEhuckVnNk9LdzJ1aFhsWnZzXzJBT2JZdUd3VXo5WnQ5cHIxMzdpRE1oZjNNWTQ1S2JPWnEwcmRYa2NvNXE?oc=5>)
+
+_黄仁勋的噩梦：国产AI芯片站崛起 明年可训练10万亿参数大模型 驱动之家_
 
 ## 🛠 工程与开源工具
 
-**1. Show HN: AI Era: an open timeline of artificial intelligence since 1700**
+**1. OpenAI声称证明了沙努尔猜想[pdf]**
 
-Hacker News · 14 小时前 · ▲86 · [原文](<https://eraofai.org/>)
+OpenAI claims a proof of Schanuel's conjecture [pdf] · Hacker News · 16 小时前 · ▲120 · [原文](<https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf>)
 
-**2. Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning**
+**2. Anthropic员工利用新获得的财富建造庞大的末日避难所**
 
-Hacker News · 22 小时前 · ▲214 · [原文](<https://arxiv.org/abs/2509.24372>)
+Anthropic employees using newfound wealth to build sprawling doomsday compounds · Hacker News · 19 小时前 · ▲69 · [原文](<https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds>)
 
-**3. AI is about to bestow income inequality we've never seen before**
+**3. Show HN：无杂乱的UI**
 
-Hacker News · 17 小时前 · ▲65 · [原文](<https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy>)
+Show HN: No Slop UI · Hacker News · 25 小时前 · ▲183 · [原文](<https://no-slop-ui.dev/>)
 
-**4. I asked my agent for a Kubernetes cluster. It built me Buubernetes**
+_我对自己使用的（大多是）AI代理所做的粗制滥造的UI感到沮丧，但也对自己感到沮丧，因为我绝不是一名出色的UI设计师，这促使我创建了这项技能。您可以在滑块示例中看到它的具体功能。…_
 
-Hacker News · 22 小时前 · ▲60 · [原文](<https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to>)
+**4. 人工智能已破解俄罗斯的末日电台，即最著名的数字电台**
 
-**5. Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)**
+AI has cracked Russia's doomsday radio, the most famous numbers station · Hacker News · 17 小时前 · ▲55 · [原文](<https://100toolkit.com/blog/uvb-76/>)
 
-Simon Willison · 15 小时前 · [原文](<https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/>)
+**5. 使用 Bluesky 登录 Datasette，以及 Datasette 权限简介（圣诞倒数第 12 天）**
 
-_Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in…_
+Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) · Simon Willison · 14 小时前 · [原文](<https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/>)
+
+_使用Bluesky登录Datasette，以及Datasette权限简介（圣诞倒数第12天）本视频介绍了全新的Datasette插件datasette-auth-atproto，该插件增加了“使用……登录”的功能…_
+
+**6. datasette-auth-atproto 0.1**
+
+Simon Willison · 14 小时前 · [原文](<https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/>)
+
+_发布：datasette-auth-atproto 0.1 这是一款适用于Datasette的新身份验证插件，也是今天圣诞倒数视频的主题。它让您可以使用Bluesky账户或其他兼容的AT登录任何Datasette实例…_
 
 ## 💭 观点与深度
 
-**1. How is Westborough Public Schools using - and teaching about - artificial intelligence? - Community Advocate**
+**1. 逐一分析：美国人如何评价特朗普和各政党在移民、物价等问题上的表现-Strength In Numbers | G. Elliott Morris**
 
-Google News · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMihwJBVV95cUxOSFEtdnVyZTFMQkpjam5JN21XT1RHYnlwc29US3dZTl9OUlFBRlNFQlZ6cS16QmdfMkF2bDNtaERTbU1KTEVyTVkyd1JqT1dkMEFIWklUQlA3d05lTDc2aXNscUFjaW1SM1U3ZUpfc2ktbzlDQWU4alpJU1FCUlpKQU9hYkV2cWVGRmpYNzk2TTVZT0gzeVVncFQ1RUxaSC1TS19Ya25HLUNibjE5NjRzTlMtMHd5dzFjeUZxaUtYa2oxNXRyQTdJdGtDZEZGS3VReGo3QmRuLUREb1U5UXotdU5PRzdxLUktcEtPNWhDNWo5akF5UE9fejZWUlItdU1OakF3cGltdw?oc=5>)
+Issue by issue: How Americans rate Trump and the parties on immigration, prices, and more - Strength In Numbers | G. Elliott Morris · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sdzJLeV9QU3ZGSmo2d3JvRFU4dUlsZjNKeDJFNVp4QTBwUXlKZVJ3di1mbmp3QnM5Mm42SUxwU3JiWEdFaG5EaEgyeENGNDBrTmZMcG9rTQ?oc=5>)
 
-_How is Westborough Public Schools using - and teaching about - artificial intelligence? Community Advocate_
+_逐一分析：美国人如何评价特朗普和各政党在移民、物价等问题上的表现“人多力量大” | G. Elliott Morris_
 
-**2. AI is infiltrating IVF. We don’t know if it’s actually helping.**
+**2. 特邀评论：正确使用人工智能对小企业主来说是一大福音-奥兰多哨兵报**
 
-MIT Tech Review · 29 小时前 · [原文](<https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/>)
+Guest Commentary: AI used properly is a boon for small-business owners - Orlando Sentinel · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiswFBVV95cUxPWk5PQk5TeFh1b0RVaGlzTl9iNlZaZGpUTkU3VFdVUmRJeTRnVE5NajE1SHg4UmNoSUE4MHVSRlFFNDduaEktNkZfUGNaSXFzYjZlRGxQMlc2bWhKczB4SnhDZjNvY3BEUWc5bng3d1BTMS1oZEQ1MFM4cmRYMEZVVW9HTGl4M2cydHdpODk1UG03cVZDb1llb2JhSnpsOWtRZXkyamRUYmU1ck5aVEtjTzZJUQ?oc=5>)
 
-_Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the…_
+_特邀评论：正确使用人工智能对小企业主来说是一大福音《奥兰多哨兵报》_
+
+**3. 比尔·盖茨警告称，随着人工智能威胁的加剧，网络攻击将每周发生一次-中国劳工通讯**
+
+Bill Gates warns cyberattacks will be weekly as AI threats grow - China Labour Bulletin · Google News · 6 小时前 · [原文](<https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXZIbEFoY0VJeFA5aWs4QzkwMEhVTGM0bFV3V2cyMnlpV1B4aTA4V0hwcDZEVEIzUnJldGZ5bHdBWnpIMGV1OUVTTjBNdk5xeWwxRVM2X05FeVMtTERiSWlUZ2RMY3hjRE0tTDl3T3RZWXFMMGN0d19Vc0lZOFQ2TmVHVUtEcEpVeHBnZ2xRSXhoUnJ5bGpkMUtlRHlObXMwQzgxT0Y3dEhmMXVycUpkdkUzYw?oc=5>)
+
+_比尔·盖茨警告称，随着人工智能威胁的加剧，网络攻击将成为每周发生的常态中国劳工通讯_
