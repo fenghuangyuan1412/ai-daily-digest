@@ -1,133 +1,127 @@
-# 📰 AI 日报 · 2026-12-14
+# 📰 AI 日报 · 2026-12-16
 
-> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 19 条已译
+> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 22 条已译
 
 ## 🚀 模型与产品发布
 
-**1. DeepSeek-v4.1-闪存-1214**
+**1. GPT-6.3 Astra在视频创作和3D建模方面表现出色**
 
-DeepSeek-v4.1-Flash-1214 · Hacker News · 2 小时前 · ▲658 · [原文](<https://api-docs.deepseek.com/zh-cn/updates/>)
+GPT-6.3 Astra is a beast at video creation and 3D modeling · Hacker News · 19 小时前 · ▲880 · [原文](<https://simonwillison.net/2026/Dec/13/astra-is-a-beast/>)
 
-**2. DeepSeek-v4.1-Flash-1214权重已发布**
+**2. Gemini 4 如何帮助科学家加速研究**
 
-DeepSeek-v4.1-Flash-1214 weights are out · Hacker News · 3 小时前 · ▲61 · [原文](<https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214>)
+How Gemini 4 is helping scientists accelerate their research · Google DeepMind · 2 小时前 · [原文](<https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/>)
 
-**3. 提问HN：有没有人用Claude编写过复杂的软件系统？**
+**3. Lyria 4：将音乐生成演变为共同创作**
 
-Ask HN: Has anyone written a complex software system with Claude? · Hacker News · 25 小时前 · ▲45 · [原文](<https://news.ycombinator.com/item?id=50876719>)
+Lyria 4: Evolving music generation into co-production · Google DeepMind · 2 小时前 · [原文](<https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/>)
 
-_有人用Claude编写过复杂的软件系统吗？它能用吗？你怎么知道输出是正确的？在我看来，自那次IPO以来，Claude已经一落千丈——幻觉正在变得普遍，而且…_
+**4. 判断气泡**
 
-**4. GPT-6.3 Astra在视频创作和3D建模方面表现出色**
+The judgement bubble · OpenAI · 2 小时前 · [原文](<https://openai.com/index/the-judgement-bubble>)
 
-GPT-6.3 Astra is a beast at video creation and 3D modeling · Simon Willison · 17 小时前 · [原文](<https://simonwillison.net/2026/Dec/13/astra-is-a-beast/>)
-
-_虽然这款产品才刚刚公开发售约48小时，但OpenAI的新款GPT-6.3 Astra最令人印象深刻的功能之一——其在2D和3D动画及建模方面的天赋——已经迅速显现出来。…_
+_Hemanth Asirvatham和Elliott Mokski探讨了即使有了超智能人工智能，采纳建议的成本为何仍留有人类判断的余地。_
 
 ## 🔬 研究前沿
 
-**1. 从研究到行动：教师工会加强对人工智能的应对措施-教育国际**
+**1. 是文化还是数字？在LLM数学推理中将文化偏见与数字脆弱性区分开来**
 
-From research to action: Education unions strengthen their response to Artificial Intelligence - Education International · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXRPblVXLUtTZHdFdkhKVnNsV3N3VjBZUWhvRUlfMl9tU2JlcUR5LURVYXRNc0E2b2k3Nk41a2VvSUsydHBWLWZ3dmFXNWZ6VUR6WTBmSVMtdDR6cGRveUxXMkQzT0oxSmxZZWdmQkViNjIxZng5RDJUTWFLMGJzSjdfZ2hrcWJDZXpZbTRpVUdnWUVwOGRQZldMbGhraE5TeElueGJnUmh4bG5GaUVrZFhxYkUydlZuNktmcUx1NjlnY0dOaVJqUw?oc=5>)
+Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning · arXiv cs.AI · 15 小时前 · [原文](<https://arxiv.org/abs/2612.19048>)
 
-_从研究到行动：教育工会加强对人工智能的应对措施教育国际_
+_人们对大型语言模型（LLM）的评估日益不仅关注其数学推理能力，还关注这种能力是否能在不同文化背景下公平地推广。近期研究报告称…_
 
-**2. 科学正在推动人工智能的发展，而期刊仍在沿用打字机-研究信息**
+**2. 模型安全的最后一英里：有针对性的模型修复**
 
-Science is pushing artificial intelligence while journals still use typewriters - Research Information · Google News · 4 小时前 · [原文](<https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaVRyUnloa1gzbVNIei1jUEJVSjVPLUNjSGttRjlla1cwR1lfM1QwS2thREZqWTB0N2loRmg0aTZsbUphRnVBZ01VNFF5RWhvUGJrZWRXeDRPTHpTazdNNU5jWFJ3SEVtMm1ORVNSUXlzQmk2cXBZRWJ5RXNKOE02M0daMm5rR3dkc1F0cm5YRU8zSndWM0JXdHIxSzNUV0FnNHBIdGZxTWRnQW1za25TNkRQM3NHenBjSmJBczJ6YS1iTUpIeXhiRUpVOHY4d01CaWlnVg?oc=5>)
+The Last Mile of Model Safety: Targeted Model Repair · arXiv cs.AI · 15 小时前 · [原文](<https://arxiv.org/abs/2612.19057>)
 
-_科学正在推动人工智能的发展，而期刊仍在沿用打字机研究信息_
+_一个组织可能依赖于一个满足其在能力、延迟、基础设施和工作流集成方面要求的फाउंडेशन模型，但该模型却未能满足一项有界行为要求。然后，它需要纠正…_
 
-**3. 北航系统主义人工智能研究团队在《科技导报》发表人工智能综述文章 - 北航新闻网**
+**3. CloudGym：AI 代理能否管理共享云基础设施？**
 
-Google 新闻中文 · 6 小时前 · [原文](<https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JYzA2VmpYOWFZWmJxQVRaQlV6WTdBTDlYdXg3aXpxNUpBZ2IzWURDZXF2azZKSkNEWGZ3TVhqako2U0YzREZFR25oWWZsYnlEbXdqNTlSMA?oc=5>)
+CloudGym: Can AI Agents Manage Shared Cloud Infrastructure? · arXiv cs.AI · 15 小时前 · [原文](<https://arxiv.org/abs/2612.19067>)
 
-_北航系统主义人工智能研究团队在《科技导报》发表人工智能综述文章 北航新闻网_
+_管理云基础设施需要大量的专业知识和运营工作，因此需要使用 AI 代理来实现自动化。由于云基础设施本质上是共享的，云管理代理必须与其他…_
 
-**4. 在自主形式化中审核语义保真度：来自 Anthropic 对费马大定理的精益机械化的证据**
+**4. ProSGS：通过概率性网格下尺度封闭生成时空湍流**
 
-Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem · arXiv cs.AI · 10 小时前 · [原文](<https://arxiv.org/abs/2612.17398>)
+ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure · arXiv cs.AI · 15 小时前 · [原文](<https://arxiv.org/abs/2612.19157>)
 
-_大规模自主形式化提出了一个超越证明正确性的保证问题：中间形式对象是否代表它们旨在捕捉的数学内容。我们提出了一种语义保真度…_
+_现有的基于扩散的物理建模方法通常会产生过于平滑的湍流场，其精细结构有所退化。已解析的湍流可以容纳许多合理的精细尺度…_
 
 ## 🏢 公司与行业动向
 
-**1. 人工智能“秃鹫”蚕食破产公司的残骸，并以员工数据为食**
+**1. NVIDIA Kumo-Labs 表格语言预测模型将表格上下文学习引入大语言模型**
 
-AI vultures devour remains of bankrupt companies and feast on employee data · Ars Technica AI · 3 小时前 · [原文](<https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/>)
+NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs · Hugging Face · 2 小时前 · [原文](<https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model>)
 
-_在谷歌准备收购Spirit数据之际，联邦贸易委员会敦促停止不规范的破产清算销售。_
+**2. 谷歌宣布推出具有更多“创意控制”的音乐人工智能Lyria 4**
 
-**2. VIDA和Felida Villarreal因将人工智能引入里奥格兰德谷而获得全国关注-德州边境商业**
+Google announces Lyria 4 music AI with more "creative control" · Ars Technica AI · 2 小时前 · [原文](<https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/>)
 
-VIDA and Felida Villarreal Gain National Exposure for Bringing Artificial Intelligence to the Rio Grande Valley - Texas Border Business · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYUktM1o0NHpMT2RiMWlrWVkxOVVkdlkxd0xYMmliekRSdjNIWW9EWVpRNzN1M2R3S0N1dmxrUXFjRTZsREpKakNYYjc1UmtkTjd1S2NTMFVxUkJFNEp6T0pIZGRvMTM5Zko4RFBBQWxiNlpEY0wzZS1rZmlRSkRlb1gzYkkxem9xa2tCejRmb2lBdWVWaXpHa2hDeWZrbm01VGt6T2NRMTBocUNDNmp6Y3dLRkFEWVQ5d25sVFJvRnA5UDc5OTJLLXY2a0U3eFJ6OFQ2eGcxQkxoRnp1?oc=5>)
+_DeepMind团队认为，Lyria 4可以成为您创意表达的元素。_
 
-_VIDA和Felida Villarreal因将人工智能引入德克萨斯州里奥格兰德谷边境地区的企业而获得全国关注_
+**3. 据报道，英伟达暂停向中国出货人工智能芯片**
 
-**3. 海淀区人工智能核心产业规模突破四千亿元，较去年底增长超25% - 新京报**
+Nvidia reportedly pauses AI chip shipments to China · TechCrunch AI · 5 小时前 · [原文](<https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/>)
 
-Google 新闻中文 · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaY2tQY2NCeW1RVlhiXzNpc3gtaFh0bzBoZWJfbm56c3E1eWkyQjc3bVFxS2ttUHNpeE9mM0Q3YnBCUkFnOGxvaTJIYUpFdHdPTFlSOXRmMWF5NlhyMlFJdGxrMjU?oc=5>)
+_尽管根据美国现行出口管制法，Nvidia 在技术上被允许向中国销售多款人工智能芯片，但该公司仍暂停了这些芯片的出口。_
 
-_海淀区人工智能核心产业规模突破四千亿元，较去年底增长超25% 新京报_
+**4. 人工智能代理正面临着无用功的问题**
 
-**4. 2026中国-东盟人工智能艺术国际学术年会在成都举办 - 中国科技网**
+AI agents are running into a busywork problem · TechCrunch AI · 刚刚 · [原文](<https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/>)
 
-Google 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMicEFVX3lxTFBuVHNQRmF0QzQ2b1h4WVdyektsUml5QUl6ZDhoLTd5dG1WR19GTzVmcmlKbXBIOVpYbjR5UzBBWUR5NHRmdV9iRDd2bjRBbFl0dEhsOHpTdWlvSzJJR3pZb1pyTDN1c3daWl9hbmk2clQ?oc=5>)
-
-_2026中国-东盟人工智能艺术国际学术年会在成都举办 中国科技网_
-
-**5. 认识一下这只可能在2027年飙升64%的人工智能（AI）股票-The Motley Fool**
-
-Meet the Artificial Intelligence (AI) Stock That Could Soar 64% in 2027 - The Motley Fool · Google News · 4 小时前 · [原文](<https://news.google.com/rss/articles/CBMisAFBVV95cUxPNU9TY3FxUmstNDNWT3N6Zi1sVkFEU3Vqbm9mRlBHdjZVcGQ5OWlzbHVsNnlBZVllTUstdGFZNnM2M2YtUG5CYThVR3hPdy16UkdaZk5jVkpMaWNtWlhsYmNLSlZieHk2bG5hcWo2R2tiQmM4bEI5bndaTEJpWlRHem9wWG1PeW9TUDhYSUZnRDFhZ04yN01LVzMzNHBsbkhGNmFqYktjV3dENTM1VU12Tw?oc=5>)
-
-_认识一下这只可能在2027年飙升64%的人工智能（AI）股票——The Motley Fool_
+_人工智能代理集群已经取得了令人难以置信的成就，但很难判断它们实际完成了多少工作。_
 
 ## 🛠 工程与开源工具
 
-**1. 年轻观众对人工智能生成的内容失去兴趣**
+**1. Anthropic和OpenAI SDK使我的Go二进制文件大小增加了75 MB**
 
-Young viewers are losing interest in AI-made content · Hacker News · 13 小时前 · ▲545 · [原文](<https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/>)
+The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB · Hacker News · 4 小时前 · ▲100 · [原文](<https://jo3-l.dev/posts/chonky-sdk/>)
 
-**2. 人工智能每15天就会写出相当于公共互联网的内容量**
+**2. OpenAI 解决了比尔猜想 [pdf]**
 
-AI is writing the equivalent of the public internet every 15 days · Hacker News · 20 小时前 · ▲425 · [原文](<https://www.sid.ai/research/llm-output-vs-human-text>)
+Beal's Conjecture has been solved by OpenAI [pdf] · Hacker News · 5 小时前 · ▲49 · [原文](<https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf>)
 
-**3. AI Hulud：针对 AI 代理的实时恶意活动正在蔓延**
+**3. 在 LLM 时代为 Go 做出贡献**
 
-AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading · Hacker News · 20 小时前 · ▲103 · [原文](<https://www.air.security/blog-posts/ai-hulud>)
+Go Contributions in the LLM Era · Hacker News · 5 小时前 · ▲170 · [原文](<https://go.dev/blog/llm-era>)
 
-**4. Kaiser护士因人工智能问题将举行罢工**
+**4. Perplexity：Agent API 中的浏览器**
 
-Kaiser nurses set to strike over AI · Hacker News · 16 小时前 · ▲49 · [原文](<https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/>)
+Perplexity: The Browser in the Agent API · Hacker News · 5 小时前 · ▲70 · [原文](<https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api>)
 
-**5. shot-scraper 视频，帮助代理商制作工作视频（Datasette 圣诞节第 13 天）**
+**5. 《时代》周刊首席执行官在阿莫代被评为“年度人物”之前投资了Anthropic**
 
-shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) · Simon Willison · 15 小时前 · [原文](<https://simonwillison.net/2026/Dec/13/shot-scraper-video/>)
-
-_shot-scraper video，帮助代理制作工作视频（Datasette 圣诞倒数第 13 天）今年早些时候，我向我的 shot-scraper CLI 工具添加了 shot-scraper video 命令，用于截取屏幕截图和与 Web 交互。…_
+TIME's CEO Invested in Anthropic Before Amodei Named "Person of the Year" · Hacker News · 12 小时前 · ▲41 · [原文](<https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant>)
 
 ## 💭 观点与深度
 
-**1. 最新资讯：医生的AI克隆体和并非真正突破的成果**
+**1. 问HN：我该如何停止变蠢？**
 
-The Download: AI clones of doctors and not-quite-breakthroughs · MIT Tech Review · 2 小时前 · [原文](<https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/>)
+Ask HN: How do I stop getting dumber · Hacker News · 4 小时前 · ▲355 （亦见于 Simon Willison） · [原文](<https://news.ycombinator.com/item?id=50906074>)
 
-_这是今日的《The Download》，这是我们的工作日简报，每日为您提供科技界最新动态。医生正以每小时500美元的报酬来创建自己的AI克隆人药物…_
+_我是一名初级开发人员，随着人工智能的不断发展，我的工作效率突飞猛进，但这其实也是意料之中的进步。我如何确保自己不仅仅是代理的人类代理，而是能够真正学习并朝着正确的方向成长？…_
 
-**2. 医生每小时可赚取500美元，用于创建自己的AI克隆体**
+**2. Meesho 如何让 AI 处理低风险的拉取请求**
 
-Doctors are getting paid $500 an hour to create AI clones of themselves · MIT Tech Review · 5 小时前 · [原文](<https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/>)
+How Meesho lets AI clear low-risk pull requests · OpenAI · 12 小时前 · [原文](<https://openai.com/business/customer-stories/meesho-code-review-codex>)
 
-_制药公司每年向医生支付数十亿美元用于市场调研，试图了解他们为何以当前的方式开具处方，但一批初创公司正押注于一种更便宜、更快捷的方法：…_
+_Meesho 的代码审查系统使用 GPT-6.1 Sol 和 Codex SDK 构建，可检查已知的漏洞，并标记高风险变更以供人工审查。_
 
-**3. 人工智能如何揭示与抗议相关的辩论中截然不同的叙事模式-Phys.org**
+**3. 科技快讯：教机器人移动以及人工智能克隆经济**
 
-How artificial intelligence reveals distinct narrative patterns in protest-related debates - Phys.org · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMijgFBVV95cUxNQWhjbm5YTDhVcUlNaEp5TVVYYURvM2RxMTI1WUF4bGNRR0tmQzYzeml0NzlSa0NtQ2VzcC1sbDdObFctZlpiSE9ld3p5aDRtNmxsb05XenZrUncwUnJtZjR1NUpsZXBvdkplQlhjNy1oeWc5S3BidkRpN0REeXlaanRBM0d1WUZIc3R0Ui1B?oc=5>)
+The Download: Teaching robots to move and the AI clone economy · MIT Tech Review · 7 小时前 · [原文](<https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/>)
 
-_人工智能如何揭示与抗议相关的辩论中截然不同的叙事模式 Phys.org_
+_这是今日的《The Download》，这是我们的工作日简讯，每日为您提供科技界最新动态。人工智能教会了机器人思考。现在，它们需要学会移动。-Pulkit Agrawal，…_
 
-**4. 人工智能在男性生殖医学中的应用：精液分析、精子选择和精子提取的应用——结构化综述-Nature**
+**4. 人工智能教会了机器人思考。现在，它们需要学会移动。**
 
-Artificial intelligence in male reproductive medicine: applications in semen analysis, sperm selection, and sperm retrieval-a structured narrative review - Nature · Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FeUxyeXdma19GNmxON0VrS3hIeUV3eUxjeTlBU3N5bEtLTGgtUnM5cVZXWWRBUjZDVEd6WFRrRExxVG5zS1YxeDNGTExHVHJ2dGVMbXplZHhuTmxZZXFR?oc=5>)
+AI taught robots to think. Now they need to learn to move. · MIT Tech Review · 12 小时前 · [原文](<https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/>)
 
-_人工智能在男性生殖医学中的应用：精液分析、精子选择和精子提取的应用——结构化综述《自然》_
+_当今的机器人擅长规划，但它们无法可靠或足够快速地执行这些计划。无论具备多少语义理解能力、互联网数据或人们执行任务的视频，都无法解决这个问题，…_
+
+**5. 克隆我们可能比我们想象的要容易**
+
+We might be easier to clone than we think · MIT Tech Review · 26 小时前 · [原文](<https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/>)
+
+_这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。如需第一时间在您的收件箱中收到此类报道，请在此处订阅。10月份，我与Brian Michel进行了一次愉快但令人不安的通话，他是………_
