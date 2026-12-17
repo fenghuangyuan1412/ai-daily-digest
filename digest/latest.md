@@ -1,131 +1,133 @@
-# 📰 AI 日报 · 2026-12-16
+# 📰 AI 日报 · 2026-12-17
 
 > 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 22 条已译
 
 ## 🚀 模型与产品发布
 
-**1. Gemini 决定 2**
+**1. 我不想听你用Claude写的东西。**
 
-Gemini Decision 2 · Hacker News · 14 小时前 · ▲456 · [原文](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/>)
+I don't want your goddamn Claude output · Hacker News · 7 小时前 · ▲1411 · [原文](<https://news.ycombinator.com/item?id=50927814>)
 
-_https://artificialanalysis.ai/evaluations/artificial-analysi..._
+_天哪，有这么多人用他们自己的Claude生成的长篇大论来轰炸我，我都快被活埋了。不，你能够拼凑出一两句话并将其作为提示发送，这并不意味着………_
 
-**2. 全新DeepSeek Flash在人工智能分析编码代理指数上提升了12分**
+**2. Gemini 火线 1 和 Gemini 火线双工 1**
 
-New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index · Hacker News · 3 小时前 · ▲48 · [原文](<https://twitter.com/ArtificialAnlys/status/2133008110524805444>)
+Gemini Live 1 and Gemini Live Duplex 1 · Hacker News · 11 小时前 · ▲283 · [原文](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/>)
 
-**3. Gemini 4 如何帮助科学家加速研究**
+**3. Alpöge-Anon-Claude 放弃的 41 个定理之外的更多定理**
 
-How Gemini 4 is helping scientists accelerate their research · Google DeepMind · 18 小时前 · [原文](<https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/>)
+Further theorems beyond the 41 dropped by Alpöge-Anon-Claude · Hacker News · 12 小时前 · ▲148 · [原文](<https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html>)
 
-**4. Gemini 决策 2：前沿决策模型**
+**4. 借助Gemini Live 1和Gemini Live Duplex 1，拓展自然对话的边界**
 
-Gemini Decision 2: A frontier decision model · Google DeepMind · 26 小时前 · [原文](<https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/>)
+Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 · Google DeepMind · 11 小时前 · [原文](<https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/>)
 
 ## 🔬 研究前沿
 
-**1. 一种由 LLM 驱动的证据约束多智能体框架，用于具有闭环设计-分析验证的可审计机械设计**
+**1. RSIGraph：一种用于可扩展图推理的递归自改进规划器**
 
-An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification · arXiv cs.AI · 7 小时前 · [原文](<https://arxiv.org/abs/2612.22966>)
+RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.25152>)
 
-_为了解决将大语言模型（LLM）代理应用于长周期机械设计时存在的问题，例如通过检索增强生成（RAG）检索到的知识未被作为计算先决条件强制执行，…_
+_大型语言模型（LLM）已在数学推理方面展现出强大的能力，但图算法任务仍然具有挑战性，特别是在图的规模和拓扑复杂度增加的情况下。一种自然的…_
 
-**2. SkillRefiner：从历史客服代表轨迹中离线精炼技能**
+**2. 校准用于临床预测的智能体大语言模型**
 
-SkillRefiner: Offline Skill Refinement from Historical Agent Traces · arXiv cs.AI · 7 小时前 · [原文](<https://arxiv.org/abs/2612.22969>)
+Calibrating Agentic LLMs for Clinical Prediction · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.25160>)
 
-_技能捕捉程序性知识，帮助代理解决复杂任务。现有的技能优化方法通过使用候选技能生成新的迭代来改进这些指令，这可能成本高昂或…_
+_自主型大型语言模型（LLM）在使用真实世界临床数据进行临床预测方面表现出巨大潜力。虽然最近的研究主要考察了它们的判别性能，但它们的校准性能…_
 
-**3. 超越完成任务：将客服代表的成就与他们的看法和行为方式脱钩**
+**3. 教育任务的表现是否取决于大语言模型的数学能力？**
 
-Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act · arXiv cs.AI · 7 小时前 · [原文](<https://arxiv.org/abs/2612.22981>)
+Does Performance on Educational Tasks Depend on LLMs' Math Ability? · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.25177>)
 
-_对于使用计算机的智能体而言，任务完成和基于视觉的界面控制是相互关联但又截然不同的目标。当代理无法完成计算机任务时，仅凭结果无法揭示困难所在是…_
+_大型语言模型（LLM）日益成为数学教育任务的基础模型，但其数学能力在下游教育任务表现中的作用仍不清楚。我们推出了GradeDescent，它…_
 
-**4. 让求解器进行推理，让模型进行理解：以证明义务为导向的桥接**
+**4. 用于机器学习论文复现的自改进评分细则生成代理**
 
-Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging · arXiv cs.AI · 7 小时前 · [原文](<https://arxiv.org/abs/2612.22994>)
+A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.25198>)
 
-_神经符号方法旨在将神经模型灵活的语言理解能力与符号求解器的严密推理能力相结合。这些方法通常使用大型语言模型（LLM）来翻译…_
+_在长期科学工作流程中评估代理需要详细的、针对具体任务的标准，这些标准要对有意义的中间进展给予认可。PaperBench为机器学习论文的复现提供了此类标准…_
 
 ## 🏢 公司与行业动向
 
-**1. Meta 在迫使 Instinct 退出 WhatsApp 后将 Muse 带入印度市场**
+**1. Meta的Muse现在可以制作图像和视频，所以请做好迎接假期AI垃圾的准备**
 
-Meta brings Muse to India after forcing Instinct off WhatsApp · TechCrunch AI · 8 小时前 · [原文](<https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/>)
+Meta’s Muse can now make images and videos, so brace for holiday AI slop · TechCrunch AI · 6 小时前 · [原文](<https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/>)
 
-_Muse应用程序在印度上线时仅适用于iOS系统_
+_Meta的Muse智能体用户现在可以生成图像和视频，并在社交媒体巨头的各种应用程序中分享。_
 
-**2. NVIDIA Kumo-Labs 表格语言预测模型为大语言模型带来表格上下文学习**
+**2. 前人工智能研究人员指控OpenAI和Anthropic为了保持竞争力而违反安全标准**
 
-NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs · Hugging Face · 18 小时前 · [原文](<https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model>)
+Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive · TechCrunch AI · 6 小时前 · [原文](<https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/>)
 
-**3. 谷歌因将人工智能引入学校而面临诉讼-eatonredink.com**
+_前OpenAI和Anthropic研究人员的宣誓声明提出了一个问题，即商业压力、员工经济激励和激烈竞争是否会损害公司监管其…_
 
-Google faces lawsuit over bringing artificial intelligence into schools - eatonredink.com · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc0ppdjFMMWt5OE96Vm5wZTFESUx2ZjRzOFlCZzRKT19qYlhCQnF6dWpJdHpMdUJYaHh6N2hNNGxjX09jRmVrRkNoQTRnUmtIWk04OUpVd1RmNTBzQzNqWUVZY2pqcHk4RkFfc1M1S1dvaDJaU0JjdkpTd1pwMlBIejdIWXNJRnpSQ1BNdW5JZXVQbzRKVW4tN1ZpYkdybFhPX0xfNUVhQVNyVHc?oc=5>)
+**3. 谷歌推出首款专用前沿网络模型Titanium**
 
-_谷歌因将人工智能引入学校而面临诉讼 eatonredink.com_
+Google launches Titanium, its first dedicated frontier cyber model · TechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/>)
 
-**4. OpenAI的安全审计机构之一Goodfire以21亿美元的估值筹集了2亿美元**
+_该公司表示，谷歌的首个专用前沿网络模型具备强大的功能，曾被用于帮助研究人员发现关键系统的零日漏洞。_
 
-Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation · TechCrunch AI · 12 小时前 · [原文](<https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/>)
+**4. 谷歌对学校使用人工智能搜索的强硬立场刚刚让其损失了10亿美元**
 
-_Goodfire成立于2024年，是OpenAI最近聘请的少数几家公司之一，旨在帮助其更好地了解（和控制）其所创建的强大模型。_
+Google’s hard stance on AI search in schools just cost it $1 billion · Ars Technica AI · 13 小时前 · [原文](<https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/>)
 
-**5. 英伟达是最新一家使用其首个开放权重决策模型向 Jev 发起挑战的公司**
-
-Nvidia is latest to challenge Jev with its first open weight decision model · TechCrunch AI · 14 小时前 · [原文](<https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/>)
-
-_虽然世界上有很多人仍在思考英伟达首席执行官的失宠，但其员工仍在努力工作，发运产品，包括其首个决策模型。_
+_联邦贸易委员会（FTC）迫使谷歌屈服于家长对学校使用人工智能搜索的要求。_
 
 ## 🛠 工程与开源工具
 
-**1. 在“停止培训放射科医生”10年后，人工智能在81%-93%的完整CT报告中表现不佳**
+**1. 谴责Alpöge和Anthropic的反科学行为**
 
-10 years after "stop training radiologists", AI fails 81-93% of full CT reports · Hacker News · 刚刚 · ▲118 · [原文](<https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/>)
+Condemn Alpöge and Anthropic's anti-scientific behavior · Hacker News · 2 小时前 · ▲168 · [原文](<https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/>)
 
-**2. 人工智能攻击工具正在对技术债务提出追加保证金要求**
+**2. 告诉HN：加拿大刚刚通过了破坏隐私的C-22法案，公司正在撤离**
 
-AI attack tools are making margin calls on tech debt · Hacker News · 9 小时前 · ▲258 · [原文](<https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/>)
+Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving · Hacker News · 7 小时前 · ▲1118 · [原文](<https://news.ycombinator.com/item?id=50927980>)
 
-**3. 在我们需要依靠人工智能工作之前，它一直很便宜**
+_据加拿大公民自由协会称，该法案允许政府命令任何数字服务（您的消息应用、智能家居设备、笔记本电脑或手机）在其系统中内置监控工具。…_
 
-AI was cheap until we couldn't work without it · Hacker News · 14 小时前 · ▲278 · [原文](<https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/>)
+**3. Show HN：我80岁了，用人工智能打造了一个智慧游乐场**
 
-**4. 问HN：Hacker News是不是变慢了？**
+Show HN: I'm 80 and built a wisdom playground with AI · Hacker News · 8 小时前 · ▲243 · [原文](<https://wisdomtable.ai/>)
 
-Ask HN: Is Hacker News getting slower? · Hacker News · 15 小时前 · ▲264 · [原文](<https://news.ycombinator.com/item?id=50910683>)
+_嗨，HN。我80岁了。在我漫长的人生中，我曾是一名裁缝，与他人共同创立了田纳西州的The Farm社区和The Book Publishing Company，并花了六十年的时间在铃木俊隆禅师的禅宗传承中修行。我不是程序员。我…_
 
-_Hacker News的快速导航是我最喜欢该网站的特点之一。事实上，多年来，HN 一直是我非正式的互联网连接测试。但在过去几天里，在……期间出现了明显的延迟。…_
+**4. Anthropic经济指数报告：暗流涌动**
 
-**5. 问HN：气氛紧张吗？**
+Anthropic Economic Index report: Undercurrents · Hacker News · 13 小时前 · ▲47 · [原文](<https://www.anthropic.com/research/economic-index-december-2026-report>)
 
-Ask HN: Is the mood tense? · Hacker News · 8 小时前 · ▲59 · [原文](<https://news.ycombinator.com/item?id=50914832>)
+**5. 要想善用人工智能，就必须有不合群的特质**
 
-_Hackernews，大家好！我知道这个问题可能非常模糊，但我只想确认一下，自从人工智能的蓬勃发展以来，我并不是唯一一个有这种感觉的人，即软件开发总体上已经从…_
+You have to be disagreeable to use AI well · Hacker News · 10 小时前 · ▲46 · [原文](<https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/>)
 
 ## 💭 观点与深度
 
-**1. 德国电信如何将对话转化为联系**
+**1. Higgsfield如何围绕AI视频打造快速发展的业务**
 
-How Deutsche Telekom turns conversation into connection · OpenAI · 12 小时前 · [原文](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)
+How Higgsfield built a fast-growing business around AI video · TechCrunch AI · 2 小时前 · [原文](<https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/>)
+
+_Higgsfield的联合创始人解释了是什么推动了这家AI视频初创企业的快速发展，以及它如何力求在竞争中保持领先。_
+
+**2. 德国电信如何将对话转化为联系**
+
+How Deutsche Telekom turns conversation into connection · OpenAI · 31 小时前 · [原文](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)
 
 _了解德国电信如何使用 OpenAI 模型和 Codex 将实时 AI 翻译应用于电话通话，从而打破语言障碍并加速创新。_
 
-**2. 隆重推出 AI @ Work**
+**3. Brex 如何测试 Daybreak 以加快安全审查速度**
 
-Introducing AI @ Work · MIT Tech Review · 2 小时前 · [原文](<https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/>)
+How Brex is testing Daybreak to speed up security reviews · OpenAI · 31 小时前 · [原文](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews>)
 
-_125 年多来，我们一直在撰写关于技术如何改变世界的文章。近年来，这意味着我们的大部分注意力都集中在人工智能上。我们的新闻报道深入探讨了…_
+_Brex 正在测试 Daybreak 在应用程序安全方面的表现。其信任负责人分享了工程师在早期审核中对警报优先级排序的认识。_
 
-**3. 最新资讯：教机器人移动以及人工智能克隆经济**
+**4. 作为教师，人工智能如何改变我的课堂？- 诺特丹德纳穆尔大学**
 
-The Download: Teaching robots to move and the AI clone economy · MIT Tech Review · 23 小时前 · [原文](<https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/>)
+How Is Artificial Intelligence Changing My Classroom as a Teacher? - Notre Dame de Namur University · Google News · 7 小时前 · [原文](<https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWs2cndrSEI1bXR5YlE1aEJXUERKajVtamdYemhqWWM1Y2Q2RXlfM3BaY3JuQVhVN2JkRTJKV2FLWGhZS1hEeGtrXzRQVS1HN3NxWHQtX25zU182d24zZE9GcEg0cHF2VFlhZ0licGF5dUlDS2NDand4bHVrX2JkMTlsbw?oc=5>)
 
-_这是今日份的《The Download》，这是我们的工作日简讯，每日为您提供科技界最新动态。人工智能教会了机器人思考。现在，它们需要学会移动。-Pulkit Agrawal，…_
+_作为教师，人工智能如何改变我的课堂？诺特丹德纳穆尔大学_
 
-**4. 人工智能教会了机器人思考。现在，它们需要学会移动。**
+**5. 最新资讯：互联网的机器人接管和AI@Work的推出**
 
-AI taught robots to think. Now they need to learn to move. · MIT Tech Review · 28 小时前 · [原文](<https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/>)
+The Download: The internet’s bot takeover and introducing AI @ Work · MIT Tech Review · 17 小时前 · [原文](<https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/>)
 
-_当今的机器人擅长规划，但它们无法可靠地或足够快速地执行这些计划。无论有多少语义理解、互联网数据或人们执行任务的视频，都无法解决这个问题，…_
+_这是The Download的今日版，这是我们的工作日简讯，每日为您提供科技界最新动态。机器人已经占领了互联网。数据证实了这一点。互联网从未…_
