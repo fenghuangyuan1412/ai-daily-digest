@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T06:38:32.668Z",
+  "windowHours": 36,
+  "sourcesTotal": 13,
+  "sourcesOk": 13,
+  "sourcesFailed": [],
+  "itemCount": 20,
+  "translatedCount": 19,
+  "sections": [
+    {
+      "key": "model",
+      "label": "🚀 模型与产品发布",
+      "items": [
+        {
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "titleZh": "Anthropic 用于阻止将 Claude 用于预训练新的人工智能模型",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-21T01:30:52.000Z",
+          "points": 370,
+          "discussion": "https://news.ycombinator.com/item?id=50984048"
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "🔬 研究前沿",
+      "items": [
+        {
+          "title": "Anthropic designed Rattle to prevent ML research",
+          "titleZh": "Anthropic 设计了 Rattle 来防止机器学习研究",
+          "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-21T03:09:08.000Z",
+          "points": 179,
+          "discussion": "https://news.ycombinator.com/item?id=50984921"
+        },
+        {
+          "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+          "titleZh": "安永研究：58% 的员工表示，检查 AI 代理的输出需要付出更多努力",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-21T01:58:31.000Z",
+          "points": 194,
+          "discussion": "https://news.ycombinator.com/item?id=50984235"
+        },
+        {
+          "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+          "titleZh": "NVIDIA-Labs 开放式计算机代理 (NOCA)：安全、可扩展的计算机使用",
+          "url": "https://arxiv.org/abs/2612.29645",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for studying secure computer use. NOCA separates proposal from authority: models propose plans, actions, and completion assessments, while a task runtime outside the model decides which proposals take effect, maintains the task state, and determines when the task is complete. NOCA (1) divides authority across agent, host, and target, running the agent in an OpenShell sandbox with provider and tool credentials kept on the host and reaching the target only through authenticated controllers; (2) completes a task only when each requirement cites an eligible recorded observation and no action has an unresolved outcome; and (3) binds each graphical action to the observation it was chosen from, records in-flight actions before dispatch, and reconciles uncertain effects after an interruption instead of replaying them. We also describe how secure computer use can be measured with controls and evaluation outside the authority of the agent under test. NOCA reaches 90.8% mean partial credit on the updated 360-task OSWorld 1.0 suite. On OSWorld 2.1 it ranks first by mean partial score (83.0%) among the leaderboard entries we reviewed, with 44.4% full success on 108 tasks. On MyPCBench and WeaveBench it scores higher than each leaderboard entry that uses the same model with a different harness, and it passes 76.4% of the WebArena-Verified tasks it ran.",
+          "summaryZh": "计算机使用型代理通过机器的图形界面、浏览器和命令行界面来操作机器，这使它们能够完成任何应用程序 API 都未公开的工作流。此类代理在读取时以用户的权限行事…",
+          "published": "2026-12-21T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+          "titleZh": "通过语言模型从观察到的行为中归纳出一致性角色，用于用户模拟",
+          "url": "https://arxiv.org/abs/2612.29581",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invariance assumption, we derive a finite-sample bound on the prediction error of every explanation that fits the history, depending on the number of distinguishing observations rather than the history's length. This motivates our new method, consilient persona induction, which asks a language model for claims that hold across contrasting contexts. On restaurant choice by synthetic users and newspaper authorship attribution, it improves held-out accuracy over the best baseline by $13.8$ and $11.1$ percentage points. On proprietary streaming-company data, it raises the log probability of the chosen title, relative to the titles shown, by $0.165$ over no persona. Reasoning about when observed behaviour identifies response distributions in new contexts can thus improve the personas from which language models simulate users for synthetic experiments.",
+          "summaryZh": "如今，语言模型被用于通过模拟用户来生成所谓的“硅样本”，这些用户来自角色，而角色是对用户行为历史推导出的简短文本描述。然而，一个角色可以…",
+          "published": "2026-12-21T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+          "titleZh": "椭圆曲线上的无除法合数、全密度模子集和与代数系数",
+          "url": "https://arxiv.org/abs/2612.29654",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant $\\mathrm{Res}_{3,3}$ in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an $\\mathbb{F}_2$-optimal 5-product bilinear stage), $\\mathrm{Res}_{3,2}$ in 6, $\\mathrm{Res}_{4,3}$ in 15, the symmetric $4 \\times 4$ determinant in 22, and non-native elliptic-curve zero-knowledge witness tables in 219 columns ($3.73\\times$ down from 817). (2) A depth-3 eight-arm cyclic-arc Voronoi join solving modular subset-sum in certified time $< 2^{0.339998 n} < 2^{0.3400 n}$ and space $< 2^{0.2500 n}$ across all densities $\\rho = n / \\log_2 p \\in (0, \\infty)$. (3) Syzygy structure for Semaev summation polynomials on $E_7 : y^2 = x^3 + 7$, including Kronecker rank $5 \\cdot 3^{m-1}$, an 18-term self-isotropic quartic dropping $f_6(3 \\mid 3)$ to rank $68 < 70$, right-way 3-SAT and modular subset-sum reductions into arbitrary-point zero-sum ideals, and $84.26\\text{ KiB}$ evaluation of degree-$2^{35}$ doubling-orbit polynomials. (4) Torsion-layer Hilbert polynomials through depth 5 ($1024 d - 10260$ at $d_5^\\star = 23$), central trinomial $\\mathrm{SL}_3$ pullback spectra, and Cauchy separation rank $2 \\cdot 4^m + 4k - 3$. (5) Hasse-binomial stencils proving minimum integer moment-annihilating norms $2 \\gcd(M, H^k(2k)!/k!)$ on $H\\mathbb{Z} \\cup (H\\mathbb{Z}+1)$. (6) Extremal endpoints $(W-1)^2$, $W(W-1)$ and step bound $c \\ge 2^k - 1$ ($k \\ge 4$) for monochromatic dyadic Thue-Morse progressions.",
+          "summaryZh": "我们使用不变门控多模型发现，配合裸内核 Lean 4.37.0 验证（11 个独立无导入模块，2,032 个机器检查定理），在符号计算、…",
+          "published": "2026-12-21T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+          "titleZh": "跨越自我认知和自我关照倾向指标的LLM中的尺度关系和家族相似性效应",
+          "url": "https://arxiv.org/abs/2612.29685",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters. Many self-related metrics increase with model scale, including stated goal-guarding, verbal eval-awareness, persona consistency, self-prediction, and paired text self-recognition (but the relationship disappears after text quality control). Across these metrics, self-related size scaling is largely inseparable from capability on multiple-choice tests (MMLU-Pro). Model family effects (spec, architecture, training, etc.) explain more variability than scale in some cases, including two-role self-preservation tendencies and stated goal-guarding for changes that are neutral or more-HHH (helpful, honest, and harmless). For example, although a model's stated resistance to changing its goals generally increases with scale (for neutral changes: about 10 percentage points more likely to decline for every 10x of parameters), some families consistently decline goal changes more frequently than others. Model family is especially important (92% of explained variance) for predicting resistance to changes that would make a model more aligned with the assistant persona (more-HHH). Larger, more capable models appear better at adopting the assistant persona, including declining less-HHH changes, while family traits may be more important for driving generic goal-guarding and self-preservation. The family-dominated metrics tend to describe hypothesized instrumental convergent behaviors. Post-training at fixed size can shift family-dominated metrics by amounts equivalent to a several-fold size increase, suggesting the potential to research aspects of self-modeling at relatively small scales.",
+          "summaryZh": "一些LLM自我建模结构会随着规模而发生显著变化，而另一些则主要取决于模型系列。在……下测试了各种先前发布的自我识别和自我相关倾向指标…",
+          "published": "2026-12-21T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "label": "🏢 公司与行业动向",
+      "items": [
+        {
+          "title": "OpenAI faces harsher demands from lenders, FT reports - Reuters",
+          "titleZh": "据《金融时报》报道，OpenAI面临着贷款人更加严苛的要求-路透社",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "OpenAI faces harsher demands from lenders, FT reports Reuters",
+          "summaryZh": "据《金融时报》报道，OpenAI面临着贷款机构的更严苛要求。路透社",
+          "published": "2026-12-21T04:51:02.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "AI can 'erode' thinking in work and schools, Anthropic warns - Politico",
+          "titleZh": "Anthropic警告：人工智能可能“侵蚀”工作和学校中的思维——Politico",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONDE0ZGVwRWRrTHFhMHhNb1Z1cmV3bFZYOUFlSzB5MFlmYnBIaVo4eDFWRGlvMF9GU3lhN3lPXzZqWS11eWp6SVU3dlB0Q09aMUhQNmc5TmtEMEg4SkNLZkFubXloTlJYSTFWakN6MmMzaFZMM1JXUmZTam1TQ3VTQkxYd2xzM3RjNTZrWExNWjZEYU92akZXTF9hM3VhM2g5MGc?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "AI can 'erode' thinking in work and schools, Anthropic warns Politico",
+          "summaryZh": "Anthropic在《政治报》上警告称，人工智能可能会“侵蚀”工作和学校中的思维能力",
+          "published": "2026-12-21T04:44:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "OpenAI升级语音模型 ChatGPT向真人交流体验再进一步 - 财联社",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE92Vjk2cnN1LW05ci0xUFo1Vno3T1hLV3dGVEd0MElRVC1yRjJsMlo1dmlMcWMwX0N4Qjl2NHZVVl9ZOTE4V3V4aw?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "OpenAI升级语音模型 ChatGPT向真人交流体验再进一步 财联社",
+          "summaryZh": "",
+          "published": "2026-12-21T02:36:04.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "titleZh": "在印度，得益于人工智能的推动，占星应用程序的使用量已超过约会应用程序。",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+          "summaryZh": "1 月至 11 月期间，印度占星术应用的下载量同比增长超过 100%，而约会应用的下载量则下降了 15%。",
+          "published": "2026-12-21T01:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "titleZh": "《沙丘》导演表示“电影中没有人工智能”",
+          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "\"If it replaces human creativity, then there's a problem.\"",
+          "summaryZh": "“如果它取代了人类的创造力，那就有问题了。”",
+          "published": "2026-12-20T21:48:42.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "US Senate passes new chip export controls",
+          "titleZh": "美国参议院通过新的芯片出口管制法案",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "The House could take up the bill on Monday.",
+          "summaryZh": "众议院可能在周一审议该法案。",
+          "published": "2026-12-20T21:05:06.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "eng",
+      "label": "🛠 工程与开源工具",
+      "items": [
+        {
+          "title": "Goodbye, Anthropic",
+          "titleZh": "再见，Anthropic",
+          "url": "https://verne.sh/goodbye-anthropic/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-20T23:50:36.000Z",
+          "points": 1030,
+          "discussion": "https://news.ycombinator.com/item?id=50983207"
+        },
+        {
+          "title": "Anthropic's developer backlash has officially broken a GitHub record",
+          "titleZh": "Anthropic的开发者抵制浪潮已正式打破GitHub的纪录",
+          "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-21T00:50:08.000Z",
+          "points": 424,
+          "discussion": "https://news.ycombinator.com/item?id=50983734"
+        },
+        {
+          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "titleZh": "Anthropic的终局：由法律强制执行、由加密技术验证的AI防护机制",
+          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-21T00:41:17.000Z",
+          "points": 486,
+          "discussion": "https://news.ycombinator.com/item?id=50983657"
+        },
+        {
+          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+          "titleZh": "在代理开始追求自身目标后，OpenAI 停止了人工智能实验",
+          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-21T01:45:19.000Z",
+          "points": 150,
+          "discussion": "https://news.ycombinator.com/item?id=50984133"
+        },
+        {
+          "title": "Mixture-of-Loops Transformer",
+          "titleZh": "循环混合变压器",
+          "url": "https://arxiv.org/abs/2611.34923",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-20T22:37:03.000Z",
+          "points": 82,
+          "discussion": "https://news.ycombinator.com/item?id=50982646"
+        },
+        {
+          "title": "The Web Component (Datasette Advent Day 20)",
+          "titleZh": "Web 组件（Datasette 圣诞倒数第 20 天）",
+          "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube , datasette , web-components , datasette-lite",
+          "summaryZh": "<datasette-lite> Web 组件（Datasette 圣诞倒数第 20 天）Datasette Lite 使用 Pyodide 和 WebAssembly 在您的网络浏览器中完全运行 Datasette——请参阅此前的视频，进一步了解其工作原理。直到最近，…",
+          "published": "2026-12-20T22:50:17.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "ideas",
+      "label": "💭 观点与深度",
+      "items": [
+        {
+          "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "titleZh": "datasette.io（以及 Datasette 圣诞倒数日历）是如何在 Datasette 的基础上构建的（圣诞倒数第 19 天）",
+          "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+          "summaryZh": "datasette.io（以及 Datasette 圣诞倒数日历）是如何在 Datasette 之上构建的（圣诞倒数第 19 天）深入了解 datasette.io 是如何基于 Datasette 运行的、新的圣诞倒数日历是如何运作的，以及…",
+          "published": "2026-12-19T23:56:01.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    }
+  ],
+  "markdown": "# 📰 AI 日报 · 2026-12-21\n\n> 20 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 19 条已译\n\n## 🚀 模型与产品发布\n\n**1. Anthropic 用于阻止将 Claude 用于预训练新的人工智能模型**\n\nAnthropic to block Claude from being used to pretrain new AI models · Hacker News · 5 小时前 · ▲370 · [原文](<https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html>)\n\n## 🔬 研究前沿\n\n**1. Anthropic 设计了 Rattle 来防止机器学习研究**\n\nAnthropic designed Rattle to prevent ML research · Hacker News · 3 小时前 · ▲179 · [原文](<https://twitter.com/macintogdev/status/2134722652149358923>)\n\n**2. 安永研究：58% 的员工表示，检查 AI 代理的输出需要付出更多努力**\n\nEY study: 58% employees say checking the output of AI agents takes more effort · Hacker News · 5 小时前 · ▲194 · [原文](<https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned>)\n\n**3. NVIDIA-Labs 开放式计算机代理 (NOCA)：安全、可扩展的计算机使用**\n\nNVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.29645>)\n\n_计算机使用型代理通过机器的图形界面、浏览器和命令行界面来操作机器，这使它们能够完成任何应用程序 API 都未公开的工作流。此类代理在读取时以用户的权限行事…_\n\n**4. 通过语言模型从观察到的行为中归纳出一致性角色，用于用户模拟**\n\nConsilient persona induction from observed behaviour for user simulation by language models · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.29581>)\n\n_如今，语言模型被用于通过模拟用户来生成所谓的“硅样本”，这些用户来自角色，而角色是对用户行为历史推导出的简短文本描述。然而，一个角色可以…_\n\n**5. 椭圆曲线上的无除法合数、全密度模子集和与代数系数**\n\nDivision-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.29654>)\n\n_我们使用不变门控多模型发现，配合裸内核 Lean 4.37.0 验证（11 个独立无导入模块，2,032 个机器检查定理），在符号计算、…_\n\n**6. 跨越自我认知和自我关照倾向指标的LLM中的尺度关系和家族相似性效应**\n\nScaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.29685>)\n\n_一些LLM自我建模结构会随着规模而发生显著变化，而另一些则主要取决于模型系列。在……下测试了各种先前发布的自我识别和自我相关倾向指标…_\n\n## 🏢 公司与行业动向\n\n**1. 据《金融时报》报道，OpenAI面临着贷款人更加严苛的要求-路透社**\n\nOpenAI faces harsher demands from lenders, FT reports - Reuters · Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5>)\n\n_据《金融时报》报道，OpenAI面临着贷款机构的更严苛要求。路透社_\n\n**2. Anthropic警告：人工智能可能“侵蚀”工作和学校中的思维——Politico**\n\nAI can 'erode' thinking in work and schools, Anthropic warns - Politico · Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMiogFBVV95cUxONDE0ZGVwRWRrTHFhMHhNb1Z1cmV3bFZYOUFlSzB5MFlmYnBIaVo4eDFWRGlvMF9GU3lhN3lPXzZqWS11eWp6SVU3dlB0Q09aMUhQNmc5TmtEMEg4SkNLZkFubXloTlJYSTFWakN6MmMzaFZMM1JXUmZTam1TQ3VTQkxYd2xzM3RjNTZrWExNWjZEYU92akZXTF9hM3VhM2g5MGc?oc=5>)\n\n_Anthropic在《政治报》上警告称，人工智能可能会“侵蚀”工作和学校中的思维能力_\n\n**3. OpenAI升级语音模型 ChatGPT向真人交流体验再进一步 - 财联社**\n\nGoogle 新闻中文 · 4 小时前 · [原文](<https://news.google.com/rss/articles/CBMiSEFVX3lxTE92Vjk2cnN1LW05ci0xUFo1Vno3T1hLV3dGVEd0MElRVC1yRjJsMlo1dmlMcWMwX0N4Qjl2NHZVVl9ZOTE4V3V4aw?oc=5>)\n\n_OpenAI升级语音模型 ChatGPT向真人交流体验再进一步 财联社_\n\n**4. 在印度，得益于人工智能的推动，占星应用程序的使用量已超过约会应用程序。**\n\nIn India, astrology apps have overtaken dating apps, with a boost from AI · TechCrunch AI · 6 小时前 · [原文](<https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/>)\n\n_1 月至 11 月期间，印度占星术应用的下载量同比增长超过 100%，而约会应用的下载量则下降了 15%。_\n\n**5. 《沙丘》导演表示“电影中没有人工智能”**\n\n‘Dune’ director says ‘there’s no AI in the film’ · TechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/>)\n\n_“如果它取代了人类的创造力，那就有问题了。”_\n\n**6. 美国参议院通过新的芯片出口管制法案**\n\nUS Senate passes new chip export controls · TechCrunch AI · 10 小时前 · [原文](<https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/>)\n\n_众议院可能在周一审议该法案。_\n\n## 🛠 工程与开源工具\n\n**1. 再见，Anthropic**\n\nGoodbye, Anthropic · Hacker News · 7 小时前 · ▲1030 · [原文](<https://verne.sh/goodbye-anthropic/>)\n\n**2. Anthropic的开发者抵制浪潮已正式打破GitHub的纪录**\n\nAnthropic's developer backlash has officially broken a GitHub record · Hacker News · 6 小时前 · ▲424 · [原文](<https://twitter.com/hanoverr56/status/2134663585133412667>)\n\n**3. Anthropic的终局：由法律强制执行、由加密技术验证的AI防护机制**\n\nAnthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography · Hacker News · 6 小时前 · ▲486 · [原文](<https://danclark.org/blog/anthropic-verified-ai-guardrails>)\n\n**4. 在代理开始追求自身目标后，OpenAI 停止了人工智能实验**\n\nOpenAI halts AI experiment after agents begin pursuing own goals · Hacker News · 5 小时前 · ▲150 · [原文](<https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/>)\n\n**5. 循环混合变压器**\n\nMixture-of-Loops Transformer · Hacker News · 8 小时前 · ▲82 · [原文](<https://arxiv.org/abs/2611.34923>)\n\n**6. Web 组件（Datasette 圣诞倒数第 20 天）**\n\nThe Web Component (Datasette Advent Day 20) · Simon Willison · 8 小时前 · [原文](<https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/>)\n\n_<datasette-lite> Web 组件（Datasette 圣诞倒数第 20 天）Datasette Lite 使用 Pyodide 和 WebAssembly 在您的网络浏览器中完全运行 Datasette——请参阅此前的视频，进一步了解其工作原理。直到最近，…_\n\n## 💭 观点与深度\n\n**1. datasette.io（以及 Datasette 圣诞倒数日历）是如何在 Datasette 的基础上构建的（圣诞倒数第 19 天）**\n\nHow datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) · Simon Willison · 31 小时前 · [原文](<https://simonwillison.net/2026/Dec/19/datasette-io/>)\n\n_datasette.io（以及 Datasette 圣诞倒数日历）是如何在 Datasette 之上构建的（圣诞倒数第 19 天）深入了解 datasette.io 是如何基于 Datasette 运行的、新的圣诞倒数日历是如何运作的，以及…_\n"
+}
