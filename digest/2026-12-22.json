@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T07:10:19.099Z",
+  "windowHours": 36,
+  "sourcesTotal": 13,
+  "sourcesOk": 13,
+  "sourcesFailed": [],
+  "itemCount": 22,
+  "translatedCount": 22,
+  "sections": [
+    {
+      "key": "model",
+      "label": "🚀 模型与产品发布",
+      "items": [
+        {
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "titleZh": "DeepSeek的价格可能会导致Anthropic影响政府监管",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-22T02:18:16.000Z",
+          "points": 445,
+          "discussion": "https://news.ycombinator.com/item?id=51000839"
+        },
+        {
+          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "titleZh": "Anthropic 和 Opus 5.6 的防护措施阻止您搜索自己的家谱",
+          "url": "https://news.ycombinator.com/item?id=51000903",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\"",
+          "summaryZh": "为我的家谱逐字运行了此 Gist：https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 “Opus 5.6 的防护措施阻止了上述回复”",
+          "published": "2026-12-22T02:25:42.000Z",
+          "points": 260,
+          "discussion": "https://news.ycombinator.com/item?id=51000903"
+        },
+        {
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "titleZh": "Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 允许它们为您工作",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "source": "Hacker News",
+          "alsoOn": [
+            "Simon Willison"
+          ],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-22T00:09:39.000Z",
+          "points": 326,
+          "discussion": "https://news.ycombinator.com/item?id=50999634"
+        },
+        {
+          "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+          "titleZh": "如果没有“防御访问”权限，Claude 将无法在我自己的网站上完成 XSS 审计。",
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-22T06:05:14.000Z",
+          "points": 138,
+          "discussion": "https://news.ycombinator.com/item?id=51002442"
+        },
+        {
+          "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+          "titleZh": "Show HN：Pi、Claude Code和OpenCode插件，在您遇到拒绝时切换",
+          "url": "https://github.com/day50-dev/unrefuse",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-22T03:39:25.000Z",
+          "points": 44,
+          "discussion": "https://news.ycombinator.com/item?id=51001491"
+        },
+        {
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "titleZh": "GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "OpenAI",
+          "alsoOn": [],
+          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+          "summaryZh": "在两篇预印本论文中，物理学家描述了GPT-Ada如何帮助他们建模一个加速膨胀的宇宙，并使他们更接近于实时模拟标准模型。",
+          "published": "2026-12-21T06:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "🔬 研究前沿",
+      "items": [
+        {
+          "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "titleZh": "IACR董事会关于人工智能与开放式密码学研究未来的声明",
+          "url": "https://iacr.org/policy/ai_statement.html",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-21T22:56:11.000Z",
+          "points": 75,
+          "discussion": "https://news.ycombinator.com/item?id=50998800"
+        },
+        {
+          "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration - The University of Alabama in Huntsville (UAH)",
+          "titleZh": "阿拉巴马大学亨茨维尔分校（UAH）成立量子与人工智能中心，以拓展研究与合作",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHZ4WmV3WGt5YnBHRVY1MmY2YkJlUnY2Nk8tdWhpdlRYY3YweS1kT1c2SFc4VVU1b0ZJZXdZNDlKaTRFTHRrOEhiNXJwVmVWV1BUUlhkaUpHZUhZdnoxdHFxOGFaeDBjVnBFUVpmemlfUE1ZWF9GUk0ySng5X1Q2clNJd3ExUHlJQkpiWExQb1BscVNWYnZKWFZPNEZ5VTZBT2RtMnNQMEUwNWFRS2Nsd2JVT1g1YUE?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration The University of Alabama in Huntsville (UAH)",
+          "summaryZh": "阿拉巴马大学亨茨维尔分校（UAH）成立量子与人工智能中心，以拓展研究与合作",
+          "published": "2026-12-21T22:13:02.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "label": "🏢 公司与行业动向",
+      "items": [
+        {
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis -then cashing in on it",
+          "titleZh": "微软首席执行官炮轰人工智能实验室制造网络安全危机，然后从中牟利",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+          "summaryZh": "萨蒂亚·纳德拉（Satya Nadella）周日在其个人博客上发表了一篇博文，告诫人工智能实验室，不仅是因为它们造成了这种局面，还因为它们在利用自己一手造成的危机来牟利。",
+          "published": "2026-12-21T21:55:48.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "titleZh": "OpenAI正在放宽对网络安全专业人士的模特限制",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "summaryZh": "面对企业的抱怨，OpenAI发布了一种新的网络安全模型，旨在帮助防御者更快地修补其系统。",
+          "published": "2026-12-21T21:35:40.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "titleZh": "谷歌将删除有关人工智能搜索和流量下降的博客文章归咎于“编辑疏忽”",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "summaryZh": "该公司表示，已被删除的Google Cloud帖子措辞过于宽泛，并未反映其搜索团队的官方指导意见。",
+          "published": "2026-12-21T20:14:47.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "OpenAI experiment raises rogue artificial intelligence concerns - FOX 2 Detroit",
+          "titleZh": "OpenAI实验引发对失控人工智能的担忧——FOX 2底特律",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9weGFXTndBLUE4NGgzMmpqdEpaQjZBUmw1RjdoRmd5d1VlVFB3NVRDYWxFS2ZaMkRhNTBYOXJOU202ZkliTno0SHY4R2Z5aGpJM01jWEg1cGR6SDRJd296dnJPemTSAWpBVV95cUxNcmFLZFlNbmhBTThCakJ2LXRTcWh6RE94Q1dVZ0JKeFB2aWFNLW9HY185a2EteENFYl9nWm9LdG1ybDU2cWlzRHRlOEk4TXZTM0JSc05ybEgxQTZDNzlqOEZjSXlLYmk3T1Fn?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "OpenAI experiment raises rogue artificial intelligence concerns FOX 2 Detroit",
+          "summaryZh": "OpenAI实验引发对失控人工智能的担忧 FOX 2 Detroit",
+          "published": "2026-12-22T03:50:23.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "titleZh": "另一名人工智能员工因对前沿发展速度的担忧而离开谷歌",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+          "summaryZh": "谷歌DeepMind可解释性研究员Neel Nanda因对人工智能的快速发展感到担忧而辞职，呼吁政府干预以减缓前沿人工智能的发展，因为现有的安全机制有可能变得…",
+          "published": "2026-12-21T18:13:37.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention - The Guardian",
+          "titleZh": "《沙丘》是对人工智能危险性的警示。我们必须引起重视——《卫报》",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0RsU2kxUHVvaFlzbmRDdG14Z0FmMjZYM1hodUhTRllWRF9oT252ZFo1amJULVhJSVppSTRIZHNMdzdJdGxjOElNTDVNemFDSG1YREFtQmw3THowMW11R1UyYlZzenBxUW9ubmVRQVM1QUYwU2pvaGVZYjZLb2RqMl9kQlhPVjBiWi0tNzEwLUxxczBpaV9LTk14WFBVUVF4VXhiRkt3?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Dune is a warning about the dangers of artificial intelligence. We must pay attention The Guardian",
+          "summaryZh": "《沙丘》是对人工智能危险性的警示。我们必须重视这一点。《卫报》",
+          "published": "2026-12-22T07:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "eng",
+      "label": "🛠 工程与开源工具",
+      "items": [
+        {
+          "title": "Sitting Congress members have ties to Anthropic",
+          "titleZh": "现任国会议员与Anthropic有联系",
+          "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-22T03:33:41.000Z",
+          "points": 233,
+          "discussion": "https://news.ycombinator.com/item?id=51001448"
+        },
+        {
+          "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+          "titleZh": "Anthropic刚刚揭露了整个AI闹剧 [视频]",
+          "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-21T20:35:49.000Z",
+          "points": 51,
+          "discussion": "https://news.ycombinator.com/item?id=50996897"
+        },
+        {
+          "title": "Datasette Files (Datasette Advent Day 21)",
+          "titleZh": "Datasette 文件（Datasette 圣诞倒数第 21 天）",
+          "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
+          "summaryZh": "Datasette Files（Datasette Advent第21天）datasette-files是一个插件，为Datasette添加文件存储和管理功能。文件内容存储在 BLOB 表中、文件系统中或使用插件的对象存储中…",
+          "published": "2026-12-21T20:27:51.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "The Web Component (Datasette Advent Day 20)",
+          "titleZh": "Web 组件（Datasette 圣诞倒数第 20 天）",
+          "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube , datasette , web-components , datasette-lite",
+          "summaryZh": "<datasette-lite> Web 组件（Datasette 圣诞倒数第 20 天）Datasette Lite 使用 Pyodide 和 WebAssembly 在您的 Web 浏览器中完全运行 Datasette——请观看此前的视频，进一步了解其工作原理。直到最近，…",
+          "published": "2026-12-20T22:50:17.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "ideas",
+      "label": "💭 观点与深度",
+      "items": [
+        {
+          "title": "Quoting Artificial Analysis",
+          "titleZh": "引用人工分析",
+          "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). - Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
+          "summaryZh": "Anthropic 已发布 Claude Opus 5.6 和 Claude Sonnet 5.6，其中 Opus 5.6 在人工智能分析指数中排名第一，与 Fable 5.2 Claude Opus 5.6（最高）相比，其每次任务的成本不到一半。…",
+          "published": "2026-12-21T23:59:32.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Why biologists sense an AI reckoning ahead",
+          "titleZh": "为什么生物学家预感到人工智能将迎来转折点",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures-unproven hypotheses-on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+          "summaryZh": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。如需第一时间在您的收件箱中收到此类文章，请在此处订阅。上周四，Anthropic发布了250多项未经证实的科学猜想。…",
+          "published": "2026-12-21T19:26:41.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+          "titleZh": "最新资讯：人工智能的隐性甲烷问题，以及我们对年轻创新者的发掘",
+          "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
+          "summaryZh": "这是The Download的今日版，这是我们的工作日通讯，每日为您提供科技界最新动态。数据中心蓬勃发展带来的惊人甲烷排放量在争夺人工智能的竞赛中…",
+          "published": "2026-12-21T13:10:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Opinion | Enough With the Artificial Intelligence Doomerism - WSJ",
+          "titleZh": "观点 | 人工智能末日论该适可而止了-华尔街日报",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZDFacWlYU2laNUlaREZMQ3lmcWRmZHlaYksxNi0zWUJKbURUTVBUMjRqdGlDM09kWUItc21ScGdhcW44M0RIUjBIbTV4b0J5aFZILWxWZ1U2eUxVY0RqeWszemxENGQ0bngtT3I5NmdyMW42cm93aG1ESDU3UDdXeXdzMlh2MS1COWlXTjhCWQ?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Opinion | Enough With the Artificial Intelligence Doomerism WSJ",
+          "summaryZh": "观点 | 人工智能末日论该收手了 WSJ",
+          "published": "2026-12-21T14:19:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    }
+  ],
+  "markdown": "# 📰 AI 日报 · 2026-12-22\n\n> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 22 条已译\n\n## 🚀 模型与产品发布\n\n**1. DeepSeek的价格可能会导致Anthropic影响政府监管**\n\nDeepSeek prices may be causing Anthropic to influence government regulations · Hacker News · 5 小时前 · ▲445 · [原文](<https://mutable.cc/blog/deepseek-is-crushing-anthropic/>)\n\n**2. Anthropic 和 Opus 5.6 的防护措施阻止您搜索自己的家谱**\n\nAnthropic and Opus 5.6 safeguards block researching your own family tree · Hacker News · 5 小时前 · ▲260 · [原文](<https://news.ycombinator.com/item?id=51000903>)\n\n_为我的家谱逐字运行了此 Gist：https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 “Opus 5.6 的防护措施阻止了上述回复”_\n\n**3. Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 允许它们为您工作**\n\nClaude 5.6 Sonnet and Opus, provided Anthropic will let them work for you · Hacker News · 7 小时前 · ▲326 （亦见于 Simon Willison） · [原文](<https://simonwillison.net/2026/Dec/21/claude-5-6/>)\n\n**4. 如果没有“防御访问”权限，Claude 将无法在我自己的网站上完成 XSS 审计。**\n\nClaude won't finish an XSS audit on my own website without \"Defense Access\" · Hacker News · 1 小时前 · ▲138 · [原文](<https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27>)\n\n**5. Show HN：Pi、Claude Code和OpenCode插件，在您遇到拒绝时切换**\n\nShow HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals · Hacker News · 4 小时前 · ▲44 · [原文](<https://github.com/day50-dev/unrefuse>)\n\n**6. GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展**\n\nGPT-Ada helps physicists make progress on decades-old problems · OpenAI · 25 小时前 · [原文](<https://openai.com/index/gpt-ada-physics>)\n\n_在两篇预印本论文中，物理学家描述了GPT-Ada如何帮助他们建模一个加速膨胀的宇宙，并使他们更接近于实时模拟标准模型。_\n\n## 🔬 研究前沿\n\n**1. IACR董事会关于人工智能与开放式密码学研究未来的声明**\n\nIACR Board Statement on AI and the Future of Open Cryptographic Research · Hacker News · 8 小时前 · ▲75 · [原文](<https://iacr.org/policy/ai_statement.html>)\n\n**2. 阿拉巴马大学亨茨维尔分校（UAH）成立量子与人工智能中心，以拓展研究与合作**\n\nUAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration - The University of Alabama in Huntsville (UAH) · Google News · 9 小时前 · [原文](<https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHZ4WmV3WGt5YnBHRVY1MmY2YkJlUnY2Nk8tdWhpdlRYY3YweS1kT1c2SFc4VVU1b0ZJZXdZNDlKaTRFTHRrOEhiNXJwVmVWV1BUUlhkaUpHZUhZdnoxdHFxOGFaeDBjVnBFUVpmemlfUE1ZWF9GUk0ySng5X1Q2clNJd3ExUHlJQkpiWExQb1BscVNWYnZKWFZPNEZ5VTZBT2RtMnNQMEUwNWFRS2Nsd2JVT1g1YUE?oc=5>)\n\n_阿拉巴马大学亨茨维尔分校（UAH）成立量子与人工智能中心，以拓展研究与合作_\n\n## 🏢 公司与行业动向\n\n**1. 微软首席执行官炮轰人工智能实验室制造网络安全危机，然后从中牟利**\n\nMicrosoft CEO blasts AI labs for creating a cybersecurity crisis -then cashing in on it · TechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)\n\n_萨蒂亚·纳德拉（Satya Nadella）周日在其个人博客上发表了一篇博文，告诫人工智能实验室，不仅是因为它们造成了这种局面，还因为它们在利用自己一手造成的危机来牟利。_\n\n**2. OpenAI正在放宽对网络安全专业人士的模特限制**\n\nOpenAI is loosening restrictions on its models for cybersecurity pros · TechCrunch AI · 10 小时前 · [原文](<https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/>)\n\n_面对企业的抱怨，OpenAI发布了一种新的网络安全模型，旨在帮助防御者更快地修补其系统。_\n\n**3. 谷歌将删除有关人工智能搜索和流量下降的博客文章归咎于“编辑疏忽”**\n\nGoogle blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines · TechCrunch AI · 11 小时前 · [原文](<https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/>)\n\n_该公司表示，已被删除的Google Cloud帖子措辞过于宽泛，并未反映其搜索团队的官方指导意见。_\n\n**4. OpenAI实验引发对失控人工智能的担忧——FOX 2底特律**\n\nOpenAI experiment raises rogue artificial intelligence concerns - FOX 2 Detroit · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiZEFVX3lxTE9weGFXTndBLUE4NGgzMmpqdEpaQjZBUmw1RjdoRmd5d1VlVFB3NVRDYWxFS2ZaMkRhNTBYOXJOU202ZkliTno0SHY4R2Z5aGpJM01jWEg1cGR6SDRJd296dnJPemTSAWpBVV95cUxNcmFLZFlNbmhBTThCakJ2LXRTcWh6RE94Q1dVZ0JKeFB2aWFNLW9HY185a2EteENFYl9nWm9LdG1ybDU2cWlzRHRlOEk4TXZTM0JSc05ybEgxQTZDNzlqOEZjSXlLYmk3T1Fn?oc=5>)\n\n_OpenAI实验引发对失控人工智能的担忧 FOX 2 Detroit_\n\n**5. 另一名人工智能员工因对前沿发展速度的担忧而离开谷歌**\n\nAnother AI employee leaves Google over frontier pacing concerns · TechCrunch AI · 13 小时前 · [原文](<https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/>)\n\n_谷歌DeepMind可解释性研究员Neel Nanda因对人工智能的快速发展感到担忧而辞职，呼吁政府干预以减缓前沿人工智能的发展，因为现有的安全机制有可能变得…_\n\n**6. 《沙丘》是对人工智能危险性的警示。我们必须引起重视——《卫报》**\n\nDune is a warning about the dangers of artificial intelligence. We must pay attention - The Guardian · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0RsU2kxUHVvaFlzbmRDdG14Z0FmMjZYM1hodUhTRllWRF9oT252ZFo1amJULVhJSVppSTRIZHNMdzdJdGxjOElNTDVNemFDSG1YREFtQmw3THowMW11R1UyYlZzenBxUW9ubmVRQVM1QUYwU2pvaGVZYjZLb2RqMl9kQlhPVjBiWi0tNzEwLUxxczBpaV9LTk14WFBVUVF4VXhiRkt3?oc=5>)\n\n_《沙丘》是对人工智能危险性的警示。我们必须重视这一点。《卫报》_\n\n## 🛠 工程与开源工具\n\n**1. 现任国会议员与Anthropic有联系**\n\nSitting Congress members have ties to Anthropic · Hacker News · 4 小时前 · ▲233 · [原文](<https://kevinnbass.github.io/anthropic-network-money-congress/>)\n\n**2. Anthropic刚刚揭露了整个AI闹剧 [视频]**\n\nAnthropic Just Exposed the Whole AI Shitshow [video] · Hacker News · 11 小时前 · ▲51 · [原文](<https://www.youtube.com/watch?v=-x8V1sE9WLc>)\n\n**3. Datasette 文件（Datasette 圣诞倒数第 21 天）**\n\nDatasette Files (Datasette Advent Day 21) · Simon Willison · 11 小时前 · [原文](<https://simonwillison.net/2026/Dec/21/datasette-files/>)\n\n_Datasette Files（Datasette Advent第21天）datasette-files是一个插件，为Datasette添加文件存储和管理功能。文件内容存储在 BLOB 表中、文件系统中或使用插件的对象存储中…_\n\n**4. Web 组件（Datasette 圣诞倒数第 20 天）**\n\nThe Web Component (Datasette Advent Day 20) · Simon Willison · 32 小时前 · [原文](<https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/>)\n\n_<datasette-lite> Web 组件（Datasette 圣诞倒数第 20 天）Datasette Lite 使用 Pyodide 和 WebAssembly 在您的 Web 浏览器中完全运行 Datasette——请观看此前的视频，进一步了解其工作原理。直到最近，…_\n\n## 💭 观点与深度\n\n**1. 引用人工分析**\n\nQuoting Artificial Analysis · Simon Willison · 7 小时前 · [原文](<https://simonwillison.net/2026/Dec/21/artificial-analysis/>)\n\n_Anthropic 已发布 Claude Opus 5.6 和 Claude Sonnet 5.6，其中 Opus 5.6 在人工智能分析指数中排名第一，与 Fable 5.2 Claude Opus 5.6（最高）相比，其每次任务的成本不到一半。…_\n\n**2. 为什么生物学家预感到人工智能将迎来转折点**\n\nWhy biologists sense an AI reckoning ahead · MIT Tech Review · 12 小时前 · [原文](<https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/>)\n\n_这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。如需第一时间在您的收件箱中收到此类文章，请在此处订阅。上周四，Anthropic发布了250多项未经证实的科学猜想。…_\n\n**3. 最新资讯：人工智能的隐性甲烷问题，以及我们对年轻创新者的发掘**\n\nThe Download: AI’s hidden methane problem and our hunt for young innovators · MIT Tech Review · 18 小时前 · [原文](<https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/>)\n\n_这是The Download的今日版，这是我们的工作日通讯，每日为您提供科技界最新动态。数据中心蓬勃发展带来的惊人甲烷排放量在争夺人工智能的竞赛中…_\n\n**4. 观点 | 人工智能末日论该适可而止了-华尔街日报**\n\nOpinion | Enough With the Artificial Intelligence Doomerism - WSJ · Google News · 17 小时前 · [原文](<https://news.google.com/rss/articles/CBMijwFBVV95cUxQZDFacWlYU2laNUlaREZMQ3lmcWRmZHlaYksxNi0zWUJKbURUTVBUMjRqdGlDM09kWUItc21ScGdhcW44M0RIUjBIbTV4b0J5aFZILWxWZ1U2eUxVY0RqeWszemxENGQ0bngtT3I5NmdyMW42cm93aG1ESDU3UDdXeXdzMlh2MS1COWlXTjhCWQ?oc=5>)\n\n_观点 | 人工智能末日论该收手了 WSJ_\n"
+}

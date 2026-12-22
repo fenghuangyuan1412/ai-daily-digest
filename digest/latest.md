@@ -1,117 +1,131 @@
-# 📰 AI 日报 · 2026-12-21
+# 📰 AI 日报 · 2026-12-22
 
-> 20 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 19 条已译
+> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 22 条已译
 
 ## 🚀 模型与产品发布
 
-**1. Anthropic 用于阻止将 Claude 用于预训练新的人工智能模型**
+**1. DeepSeek的价格可能会导致Anthropic影响政府监管**
 
-Anthropic to block Claude from being used to pretrain new AI models · Hacker News · 5 小时前 · ▲370 · [原文](<https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html>)
+DeepSeek prices may be causing Anthropic to influence government regulations · Hacker News · 5 小时前 · ▲445 · [原文](<https://mutable.cc/blog/deepseek-is-crushing-anthropic/>)
+
+**2. Anthropic 和 Opus 5.6 的防护措施阻止您搜索自己的家谱**
+
+Anthropic and Opus 5.6 safeguards block researching your own family tree · Hacker News · 5 小时前 · ▲260 · [原文](<https://news.ycombinator.com/item?id=51000903>)
+
+_为我的家谱逐字运行了此 Gist：https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 “Opus 5.6 的防护措施阻止了上述回复”_
+
+**3. Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 允许它们为您工作**
+
+Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you · Hacker News · 7 小时前 · ▲326 （亦见于 Simon Willison） · [原文](<https://simonwillison.net/2026/Dec/21/claude-5-6/>)
+
+**4. 如果没有“防御访问”权限，Claude 将无法在我自己的网站上完成 XSS 审计。**
+
+Claude won't finish an XSS audit on my own website without "Defense Access" · Hacker News · 1 小时前 · ▲138 · [原文](<https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27>)
+
+**5. Show HN：Pi、Claude Code和OpenCode插件，在您遇到拒绝时切换**
+
+Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals · Hacker News · 4 小时前 · ▲44 · [原文](<https://github.com/day50-dev/unrefuse>)
+
+**6. GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展**
+
+GPT-Ada helps physicists make progress on decades-old problems · OpenAI · 25 小时前 · [原文](<https://openai.com/index/gpt-ada-physics>)
+
+_在两篇预印本论文中，物理学家描述了GPT-Ada如何帮助他们建模一个加速膨胀的宇宙，并使他们更接近于实时模拟标准模型。_
 
 ## 🔬 研究前沿
 
-**1. Anthropic 设计了 Rattle 来防止机器学习研究**
+**1. IACR董事会关于人工智能与开放式密码学研究未来的声明**
 
-Anthropic designed Rattle to prevent ML research · Hacker News · 3 小时前 · ▲179 · [原文](<https://twitter.com/macintogdev/status/2134722652149358923>)
+IACR Board Statement on AI and the Future of Open Cryptographic Research · Hacker News · 8 小时前 · ▲75 · [原文](<https://iacr.org/policy/ai_statement.html>)
 
-**2. 安永研究：58% 的员工表示，检查 AI 代理的输出需要付出更多努力**
+**2. 阿拉巴马大学亨茨维尔分校（UAH）成立量子与人工智能中心，以拓展研究与合作**
 
-EY study: 58% employees say checking the output of AI agents takes more effort · Hacker News · 5 小时前 · ▲194 · [原文](<https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned>)
+UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration - The University of Alabama in Huntsville (UAH) · Google News · 9 小时前 · [原文](<https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHZ4WmV3WGt5YnBHRVY1MmY2YkJlUnY2Nk8tdWhpdlRYY3YweS1kT1c2SFc4VVU1b0ZJZXdZNDlKaTRFTHRrOEhiNXJwVmVWV1BUUlhkaUpHZUhZdnoxdHFxOGFaeDBjVnBFUVpmemlfUE1ZWF9GUk0ySng5X1Q2clNJd3ExUHlJQkpiWExQb1BscVNWYnZKWFZPNEZ5VTZBT2RtMnNQMEUwNWFRS2Nsd2JVT1g1YUE?oc=5>)
 
-**3. NVIDIA-Labs 开放式计算机代理 (NOCA)：安全、可扩展的计算机使用**
-
-NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.29645>)
-
-_计算机使用型代理通过机器的图形界面、浏览器和命令行界面来操作机器，这使它们能够完成任何应用程序 API 都未公开的工作流。此类代理在读取时以用户的权限行事…_
-
-**4. 通过语言模型从观察到的行为中归纳出一致性角色，用于用户模拟**
-
-Consilient persona induction from observed behaviour for user simulation by language models · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.29581>)
-
-_如今，语言模型被用于通过模拟用户来生成所谓的“硅样本”，这些用户来自角色，而角色是对用户行为历史推导出的简短文本描述。然而，一个角色可以…_
-
-**5. 椭圆曲线上的无除法合数、全密度模子集和与代数系数**
-
-Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.29654>)
-
-_我们使用不变门控多模型发现，配合裸内核 Lean 4.37.0 验证（11 个独立无导入模块，2,032 个机器检查定理），在符号计算、…_
-
-**6. 跨越自我认知和自我关照倾向指标的LLM中的尺度关系和家族相似性效应**
-
-Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.29685>)
-
-_一些LLM自我建模结构会随着规模而发生显著变化，而另一些则主要取决于模型系列。在……下测试了各种先前发布的自我识别和自我相关倾向指标…_
+_阿拉巴马大学亨茨维尔分校（UAH）成立量子与人工智能中心，以拓展研究与合作_
 
 ## 🏢 公司与行业动向
 
-**1. 据《金融时报》报道，OpenAI面临着贷款人更加严苛的要求-路透社**
+**1. 微软首席执行官炮轰人工智能实验室制造网络安全危机，然后从中牟利**
 
-OpenAI faces harsher demands from lenders, FT reports - Reuters · Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5>)
+Microsoft CEO blasts AI labs for creating a cybersecurity crisis -then cashing in on it · TechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/>)
 
-_据《金融时报》报道，OpenAI面临着贷款机构的更严苛要求。路透社_
+_萨蒂亚·纳德拉（Satya Nadella）周日在其个人博客上发表了一篇博文，告诫人工智能实验室，不仅是因为它们造成了这种局面，还因为它们在利用自己一手造成的危机来牟利。_
 
-**2. Anthropic警告：人工智能可能“侵蚀”工作和学校中的思维——Politico**
+**2. OpenAI正在放宽对网络安全专业人士的模特限制**
 
-AI can 'erode' thinking in work and schools, Anthropic warns - Politico · Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMiogFBVV95cUxONDE0ZGVwRWRrTHFhMHhNb1Z1cmV3bFZYOUFlSzB5MFlmYnBIaVo4eDFWRGlvMF9GU3lhN3lPXzZqWS11eWp6SVU3dlB0Q09aMUhQNmc5TmtEMEg4SkNLZkFubXloTlJYSTFWakN6MmMzaFZMM1JXUmZTam1TQ3VTQkxYd2xzM3RjNTZrWExNWjZEYU92akZXTF9hM3VhM2g5MGc?oc=5>)
+OpenAI is loosening restrictions on its models for cybersecurity pros · TechCrunch AI · 10 小时前 · [原文](<https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/>)
 
-_Anthropic在《政治报》上警告称，人工智能可能会“侵蚀”工作和学校中的思维能力_
+_面对企业的抱怨，OpenAI发布了一种新的网络安全模型，旨在帮助防御者更快地修补其系统。_
 
-**3. OpenAI升级语音模型 ChatGPT向真人交流体验再进一步 - 财联社**
+**3. 谷歌将删除有关人工智能搜索和流量下降的博客文章归咎于“编辑疏忽”**
 
-Google 新闻中文 · 4 小时前 · [原文](<https://news.google.com/rss/articles/CBMiSEFVX3lxTE92Vjk2cnN1LW05ci0xUFo1Vno3T1hLV3dGVEd0MElRVC1yRjJsMlo1dmlMcWMwX0N4Qjl2NHZVVl9ZOTE4V3V4aw?oc=5>)
+Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines · TechCrunch AI · 11 小时前 · [原文](<https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/>)
 
-_OpenAI升级语音模型 ChatGPT向真人交流体验再进一步 财联社_
+_该公司表示，已被删除的Google Cloud帖子措辞过于宽泛，并未反映其搜索团队的官方指导意见。_
 
-**4. 在印度，得益于人工智能的推动，占星应用程序的使用量已超过约会应用程序。**
+**4. OpenAI实验引发对失控人工智能的担忧——FOX 2底特律**
 
-In India, astrology apps have overtaken dating apps, with a boost from AI · TechCrunch AI · 6 小时前 · [原文](<https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/>)
+OpenAI experiment raises rogue artificial intelligence concerns - FOX 2 Detroit · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiZEFVX3lxTE9weGFXTndBLUE4NGgzMmpqdEpaQjZBUmw1RjdoRmd5d1VlVFB3NVRDYWxFS2ZaMkRhNTBYOXJOU202ZkliTno0SHY4R2Z5aGpJM01jWEg1cGR6SDRJd296dnJPemTSAWpBVV95cUxNcmFLZFlNbmhBTThCakJ2LXRTcWh6RE94Q1dVZ0JKeFB2aWFNLW9HY185a2EteENFYl9nWm9LdG1ybDU2cWlzRHRlOEk4TXZTM0JSc05ybEgxQTZDNzlqOEZjSXlLYmk3T1Fn?oc=5>)
 
-_1 月至 11 月期间，印度占星术应用的下载量同比增长超过 100%，而约会应用的下载量则下降了 15%。_
+_OpenAI实验引发对失控人工智能的担忧 FOX 2 Detroit_
 
-**5. 《沙丘》导演表示“电影中没有人工智能”**
+**5. 另一名人工智能员工因对前沿发展速度的担忧而离开谷歌**
 
-‘Dune’ director says ‘there’s no AI in the film’ · TechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/>)
+Another AI employee leaves Google over frontier pacing concerns · TechCrunch AI · 13 小时前 · [原文](<https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/>)
 
-_“如果它取代了人类的创造力，那就有问题了。”_
+_谷歌DeepMind可解释性研究员Neel Nanda因对人工智能的快速发展感到担忧而辞职，呼吁政府干预以减缓前沿人工智能的发展，因为现有的安全机制有可能变得…_
 
-**6. 美国参议院通过新的芯片出口管制法案**
+**6. 《沙丘》是对人工智能危险性的警示。我们必须引起重视——《卫报》**
 
-US Senate passes new chip export controls · TechCrunch AI · 10 小时前 · [原文](<https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/>)
+Dune is a warning about the dangers of artificial intelligence. We must pay attention - The Guardian · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0RsU2kxUHVvaFlzbmRDdG14Z0FmMjZYM1hodUhTRllWRF9oT252ZFo1amJULVhJSVppSTRIZHNMdzdJdGxjOElNTDVNemFDSG1YREFtQmw3THowMW11R1UyYlZzenBxUW9ubmVRQVM1QUYwU2pvaGVZYjZLb2RqMl9kQlhPVjBiWi0tNzEwLUxxczBpaV9LTk14WFBVUVF4VXhiRkt3?oc=5>)
 
-_众议院可能在周一审议该法案。_
+_《沙丘》是对人工智能危险性的警示。我们必须重视这一点。《卫报》_
 
 ## 🛠 工程与开源工具
 
-**1. 再见，Anthropic**
+**1. 现任国会议员与Anthropic有联系**
 
-Goodbye, Anthropic · Hacker News · 7 小时前 · ▲1030 · [原文](<https://verne.sh/goodbye-anthropic/>)
+Sitting Congress members have ties to Anthropic · Hacker News · 4 小时前 · ▲233 · [原文](<https://kevinnbass.github.io/anthropic-network-money-congress/>)
 
-**2. Anthropic的开发者抵制浪潮已正式打破GitHub的纪录**
+**2. Anthropic刚刚揭露了整个AI闹剧 [视频]**
 
-Anthropic's developer backlash has officially broken a GitHub record · Hacker News · 6 小时前 · ▲424 · [原文](<https://twitter.com/hanoverr56/status/2134663585133412667>)
+Anthropic Just Exposed the Whole AI Shitshow [video] · Hacker News · 11 小时前 · ▲51 · [原文](<https://www.youtube.com/watch?v=-x8V1sE9WLc>)
 
-**3. Anthropic的终局：由法律强制执行、由加密技术验证的AI防护机制**
+**3. Datasette 文件（Datasette 圣诞倒数第 21 天）**
 
-Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography · Hacker News · 6 小时前 · ▲486 · [原文](<https://danclark.org/blog/anthropic-verified-ai-guardrails>)
+Datasette Files (Datasette Advent Day 21) · Simon Willison · 11 小时前 · [原文](<https://simonwillison.net/2026/Dec/21/datasette-files/>)
 
-**4. 在代理开始追求自身目标后，OpenAI 停止了人工智能实验**
+_Datasette Files（Datasette Advent第21天）datasette-files是一个插件，为Datasette添加文件存储和管理功能。文件内容存储在 BLOB 表中、文件系统中或使用插件的对象存储中…_
 
-OpenAI halts AI experiment after agents begin pursuing own goals · Hacker News · 5 小时前 · ▲150 · [原文](<https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/>)
+**4. Web 组件（Datasette 圣诞倒数第 20 天）**
 
-**5. 循环混合变压器**
+The Web Component (Datasette Advent Day 20) · Simon Willison · 32 小时前 · [原文](<https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/>)
 
-Mixture-of-Loops Transformer · Hacker News · 8 小时前 · ▲82 · [原文](<https://arxiv.org/abs/2611.34923>)
-
-**6. Web 组件（Datasette 圣诞倒数第 20 天）**
-
-The Web Component (Datasette Advent Day 20) · Simon Willison · 8 小时前 · [原文](<https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/>)
-
-_<datasette-lite> Web 组件（Datasette 圣诞倒数第 20 天）Datasette Lite 使用 Pyodide 和 WebAssembly 在您的网络浏览器中完全运行 Datasette——请参阅此前的视频，进一步了解其工作原理。直到最近，…_
+_<datasette-lite> Web 组件（Datasette 圣诞倒数第 20 天）Datasette Lite 使用 Pyodide 和 WebAssembly 在您的 Web 浏览器中完全运行 Datasette——请观看此前的视频，进一步了解其工作原理。直到最近，…_
 
 ## 💭 观点与深度
 
-**1. datasette.io（以及 Datasette 圣诞倒数日历）是如何在 Datasette 的基础上构建的（圣诞倒数第 19 天）**
+**1. 引用人工分析**
 
-How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) · Simon Willison · 31 小时前 · [原文](<https://simonwillison.net/2026/Dec/19/datasette-io/>)
+Quoting Artificial Analysis · Simon Willison · 7 小时前 · [原文](<https://simonwillison.net/2026/Dec/21/artificial-analysis/>)
 
-_datasette.io（以及 Datasette 圣诞倒数日历）是如何在 Datasette 之上构建的（圣诞倒数第 19 天）深入了解 datasette.io 是如何基于 Datasette 运行的、新的圣诞倒数日历是如何运作的，以及…_
+_Anthropic 已发布 Claude Opus 5.6 和 Claude Sonnet 5.6，其中 Opus 5.6 在人工智能分析指数中排名第一，与 Fable 5.2 Claude Opus 5.6（最高）相比，其每次任务的成本不到一半。…_
+
+**2. 为什么生物学家预感到人工智能将迎来转折点**
+
+Why biologists sense an AI reckoning ahead · MIT Tech Review · 12 小时前 · [原文](<https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/>)
+
+_这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。如需第一时间在您的收件箱中收到此类文章，请在此处订阅。上周四，Anthropic发布了250多项未经证实的科学猜想。…_
+
+**3. 最新资讯：人工智能的隐性甲烷问题，以及我们对年轻创新者的发掘**
+
+The Download: AI’s hidden methane problem and our hunt for young innovators · MIT Tech Review · 18 小时前 · [原文](<https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/>)
+
+_这是The Download的今日版，这是我们的工作日通讯，每日为您提供科技界最新动态。数据中心蓬勃发展带来的惊人甲烷排放量在争夺人工智能的竞赛中…_
+
+**4. 观点 | 人工智能末日论该适可而止了-华尔街日报**
+
+Opinion | Enough With the Artificial Intelligence Doomerism - WSJ · Google News · 17 小时前 · [原文](<https://news.google.com/rss/articles/CBMijwFBVV95cUxQZDFacWlYU2laNUlaREZMQ3lmcWRmZHlaYksxNi0zWUJKbURUTVBUMjRqdGlDM09kWUItc21ScGdhcW44M0RIUjBIbTV4b0J5aFZILWxWZ1U2eUxVY0RqeWszemxENGQ0bngtT3I5NmdyMW42cm93aG1ESDU3UDdXeXdzMlh2MS1COWlXTjhCWQ?oc=5>)
+
+_观点 | 人工智能末日论该收手了 WSJ_
