@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T07:13:06.479Z",
+  "windowHours": 36,
+  "sourcesTotal": 13,
+  "sourcesOk": 13,
+  "sourcesFailed": [],
+  "itemCount": 22,
+  "translatedCount": 18,
+  "sections": [
+    {
+      "key": "model",
+      "label": "🚀 模型与产品发布",
+      "items": [
+        {
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "titleZh": "热门待办事项应用程序 Things 现在可与 ChatGPT 和 Claude 配合使用",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+          "summaryZh": "用户现在可以要求自己喜爱的 AI 助手在 Things 中创建待办事项、组织项目和管理日程安排。",
+          "published": "2026-12-24T15:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "以场景开放牵引技术迭代 四川省人工智能产业应用场景发布对接大会（绵阳）举行 - 每日经济新闻",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPZHRQbHBVZ3g1d01pQ1pXcDhRRXRVV3JuUFRJWkdHNGZaVkdSU19jcGt3OUhGc0dlaWVOak9pTW84S1hvVEMycDVrbkN5SVZlWVdNcURELVNIUjlhdnV0TzlFUXYyZw?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "以场景开放牵引技术迭代 四川省人工智能产业应用场景发布对接大会（绵阳）举行 每日经济新闻",
+          "summaryZh": "",
+          "published": "2026-12-25T06:35:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "🔬 研究前沿",
+      "items": [
+        {
+          "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+          "titleZh": "语言模型代理可以从 DNA 和蛋白质模型的权重中推断出什么",
+          "url": "https://arxiv.org/abs/2612.39780",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied the information available to the agent. From weights alone, Opus 5.5 correctly ordered checkpoints in all 54 attempts and identified the type of edit in 69 of 72. Given eight unlabelled references, Opus 5.5 and Fable 5.2 always found both DNA models from the target's training clade but named the clade correctly in only 13 of 36 and 7 of 12 attempts, respectively. Across the five LLMs, clade accuracy rose from 6-50% with transformer blocks alone to 92-100% with one labelled reference per clade. Fable 5.2 recovered the sequence period of all ten models trained with period 5 or 7, and when provided with attention measurements, Fable 5.2 and Opus 5.5 answered correctly on every attempt under both prompts. Across four ESM-2 model sizes, Opus 5.5 recovered 99.6% of the scrambled amino-acid assignments and identified 85% of the top attention heads for residue contacts in the largest model. In this study, we show how to disentangle the contributions of model weights, reference labels and prior knowledge to an agent's interpretation. By linking features such as residue contacts to individual components of biological foundation models, we can turn observations about what these models have learned into measurable hypotheses about how they make predictions.",
+          "summaryZh": "最近的研究报告称，语言模型代理可以直接从神经网络的权重推断其属性。对于生物序列模型，我们通常关心的是模型从其训练数据中学到了什么，…",
+          "published": "2026-12-25T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Safe Automated Research",
+          "titleZh": "安全的自动化研究",
+          "url": "https://arxiv.org/abs/2612.39815",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards in complex environments. Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge. Finally, we create adaptive monitoring systems for extended deployment, reducing harmful outputs by 80% while maintaining 98% capability through dynamic behavior assessment. These methods are particularly suited to AI research automation, where verification becomes more crucial than specification, temporal robustness prevents gradual drift, and multiplicative safety scales with capability. By focusing on human-level automated researchers rather than abstract superintelligence, this work provides immediate practical value for the critical transition period we now approach. Every improvement in our ability to safely oversee automated researchers directly multiplies our capacity to solve alignment challenges, creating a foundation for bootstrapping our way to more capable systems.",
+          "summaryZh": "随着人工智能系统在推理和解决问题方面接近人类水平的能力，我们面临着一个前所未有的机会：对齐研究的自动化。本论文从……的角度重新阐述了超级对齐问题…",
+          "published": "2026-12-25T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Design and Analysis of Nano Medical Foundation Models",
+          "titleZh": "纳米医学基础模型的设计与分析",
+          "url": "https://arxiv.org/abs/2612.39824",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to the selection of a 51.5-million-parameter architecture. Evaluated on a gold-standard dataset using ChatGPT-5, the proposed model correctly answered 38% of questions, compared to 13% achieved by BioGPT (347M parameters), demonstrating that a tailored small model can outperform a domain-specific model nearly seven times its size. Across all capability levels, English fluency and grammatical correctness consistently exceeded 90%. To demonstrate practical utility for local, low-resource inference, the model was deployed onto a ROBOTIS OP3 humanoid robot for on-device medical QA. Overall, the proposed workflow advances the development of privacy-preserving, edge-deployable nano-scale medical foundation models.",
+          "summaryZh": "本研究提出了一种可重复的工作流程，用于从头开始设计和分析用于医学问答 (QA) 的参数少于 1 亿的纯解码器语言模型 (LM)。该工作流程集成了合成…",
+          "published": "2026-12-25T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+          "titleZh": "针对移动船舶滚动卫星排程的增量观测机会生成",
+          "url": "https://arxiv.org/abs/2612.39826",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes. Pair-specific dependency signatures identify visibility states requiring recomputation, while compatible pairs reuse cached evaluations at shared absolute timestamps. Under consistent deterministic prediction, propagation, sampling, and refinement, DAIM produces the same opportunities as full recomputation within the discrete geometric model. Experiments using AIS-based orbital replay show that the batch observation-opportunity generator (DAIM-G) reduces runtime by 86.03\\%--97.78\\% relative to two adapted interpolation methods. With matched preprocessing, the complete DAIM pipeline reduces update runtime by 4.07\\% while maintaining identical candidate opportunities.",
+          "summaryZh": "针对移动船舶的滚动时域卫星调度需要随着自动识别系统（AIS）报告和成像请求的变化而更新观测机会。…",
+          "published": "2026-12-25T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+          "titleZh": "可扩展性定律能否外推？反向性能曲线的跨域基准",
+          "url": "https://arxiv.org/abs/2612.39836",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to our knowledge, the first cross-disciplinary benchmark of retrograde performance curves and one model-selection pipeline. Remarkably, three functional forms give near-best fits on all curves across ten fields. Yet no form is preferred on most curves. Before the observed optimum, selected fits often remain increasing beyond the fitting window. Letting their recommended sizes extend farther can increase performance loss. On this corpus, a close fit alone does not reliably predict the optimum. We release the corpus, function library, and pipeline as a reproducible foundation for mechanism-based universality classes that explain when, why, and how systems scale.",
+          "summaryZh": "在不同学科中，可扩展性定律以不同的名称出现，从Amdahl定律到群机器人学中的干扰模型。这些传统在很大程度上仍然是相互割裂的，特别是在最优解之后…",
+          "published": "2026-12-25T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+          "titleZh": "MateriAl：用于短纤维增强复合材料的虚拟表征工程师",
+          "url": "https://arxiv.org/abs/2612.39837",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites. MateriAl pairs a locally deployed mixture-of-experts language model with differentiable micromechanics surrogates, a staged physics-constrained inverse solver, and a Fisher Information Matrix-based identifiability analysis. The language model only selects tools and reports results, while all scientific inference is carried out by the physics layer. MateriAl takes in limited experimental data, estimates the missing microstructural and material properties, recommends the next best experiment, and stores every value with provenance metadata in a traceable material card, with no external API calls. Across forward and inverse benchmarks, MateriAl achieved 100 percent tool routing accuracy, with mean absolute percentage errors of 0.18 percent for forward predictions and below 0.42 percent for well-posed inverse problems, and it correctly flagged ambiguous and under-determined inputs. Transferring a material card between two printing systems predicted independently measured thermal expansion coefficients with errors of 12.8 to 22.4 percent. These results show that when the scientific capability of an engineering agent resides in its physics layer, a small, locally deployable language model is sufficient to operate it. We call this automation intelligence: the intelligence is offloaded to decades of physics-based research rather than to the size of frontier models.",
+          "summaryZh": "复合材料界正在日益探索由大型语言模型辅助的知识检索和代理模拟，但其大部分数据都受ITAR/EAR的约束，这限制了基于云的模型的使用。我们…",
+          "published": "2026-12-25T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "label": "🏢 公司与行业动向",
+      "items": [
+        {
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "titleZh": "为OpenAI的反资本主义诗人AI代理辩护",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "summaryZh": "这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于工作和资本之上而感到高兴。",
+          "published": "2026-12-24T22:32:42.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "‘Artificial’ Review: Real Drama With Sam Altman and OpenAI” - WSJ",
+          "titleZh": "《人工智能》影评：由萨姆·阿尔特曼和OpenAI主演的真实戏剧-《华尔街日报》",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6b1hFX2lTeFlDWk9KUXh2dWhPS1p3N3c1RlhfMi1ZLXQ1Wlk2aHJzOHhEYm9lNDZWLUl2VmF6ZHJLTVB5YVNyMVdGTW5zY2JkbWdTYkFmb2FlQmE5UTlTcnFKbFpOc0d1Qm1fRF9RUjJGSjQ?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "‘Artificial’ Review: Real Drama With Sam Altman and OpenAI” WSJ",
+          "summaryZh": "《“人工智能”影评：由萨姆·阿尔特曼和OpenAI主演的真实戏剧》华尔街日报",
+          "published": "2026-12-24T21:35:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "上海试水用AI挖潜服务消费 - 新浪网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QTk5ORWdrX0tLZFlVWlNOUjNSRnlIRFFJWXEwQ1ViNHVKSDlrZlA4eVE3bnpPM1FEVkZGOVdla01hb1NBaGJCeGlvc1JRVFNDV0NuZnpVTzI5QzdWXzhkbUsxUnVvZE82dGlfZ1V1aUlYdWZBYWtibG1uNFI2X00?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "上海试水用AI挖潜服务消费 新浪网",
+          "summaryZh": "",
+          "published": "2026-12-25T05:45:38.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Where Michigan ranks in business AI adoption - The Detroit News",
+          "titleZh": "密歇根州在企业人工智能采用方面的排名——《底特律新闻》",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2tObWFBNUpIalh0Sk9xcWhmNDlwLW10bkwxbW5YX0pscmYxRWRKU1NXNDdmR2VoTlNDbU9KWUxBNTJEQTROWl9DMmMzdEJHU0xoVTAtdVltTmgtaDVOMFhVSlNUT2ZMTHBuZ1M3cWtfT3NxV3dsS1ViS2RqR1d4ZmhIbUU2bWVTQnd4aFRRd3JERFZWOWt2dHNFTnhyUnotU3piZFdWRUJLZlN2bkZvMEdNcU1QcFhqYzBOZ1ZyRVlQa0ZtdldVYm5rY0FRdw?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Where Michigan ranks in business AI adoption The Detroit News",
+          "summaryZh": "密歇根州在企业人工智能采用方面的排名《底特律新闻报》",
+          "published": "2026-12-25T04:17:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "大模型上车，深水区比拼集成力 - 上观",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50WmJKMGlzQUNrdWMtbkcyS3BKc21vcHY3MS0tTFJvU1ZjTjBWY0Q0cUgtNDhjcDFPTkUyRElLTkhBbVo0eDl0UE04X1JZNFJZdHNVTkZjVUtGZw?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "大模型上车，深水区比拼集成力 上观",
+          "summaryZh": "",
+          "published": "2026-12-25T03:58:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "2026年高效使用AI大模型：规避风险与成本控制指南 - Baidu AI Cloud",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nZkpzODdCTGVtbnRfZU4yX3o2cUwtVU9XcTdkU2dyV0dFQnJQaElUWWhpLTZiSDdVb2FNY1NhLUdFdXEySVQ4Zi01Y0NhTkxYaW04a25STVIyZ3c?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "2026年高效使用AI大模型：规避风险与成本控制指南 Baidu AI Cloud",
+          "summaryZh": "",
+          "published": "2026-12-25T03:51:55.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "eng",
+      "label": "🛠 工程与开源工具",
+      "items": [
+        {
+          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "titleZh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-24T20:02:13.000Z",
+          "points": 478,
+          "discussion": "https://news.ycombinator.com/item?id=51042083"
+        },
+        {
+          "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+          "titleZh": "Anthropic 收取了 265.62 美元，48 小时后将我的账户锁定，并拒绝退款 [pdf]",
+          "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-24T22:16:21.000Z",
+          "points": 102,
+          "discussion": "https://news.ycombinator.com/item?id=51043481"
+        },
+        {
+          "title": "OpenAI has banned composing music in Codex",
+          "titleZh": "OpenAI 已禁止在 Codex 中创作音乐",
+          "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-24T12:47:51.000Z",
+          "points": 345,
+          "discussion": "https://news.ycombinator.com/item?id=51036911"
+        },
+        {
+          "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+          "titleZh": "Meta 打造了一个由人工智能广告地狱构成的循环死网",
+          "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-24T17:17:48.000Z",
+          "points": 68,
+          "discussion": "https://news.ycombinator.com/item?id=51040212"
+        },
+        {
+          "title": "Tell HN: Merry Christmas",
+          "titleZh": "告诉HN：圣诞快乐",
+          "url": "https://news.ycombinator.com/item?id=51042923",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "If you're in some parts of the world like me, Christmas is here! If there was ever a time to \"touch grass\" (or perhaps even a real Christmas tree), now is it. What a crazy year it has been. Regardless of our individual stances on AI, I think we've all been caught up quite a bit in the AI news cycle. Now is a great time to step back and think about the things that truly matter. Whatever you are doing this holiday season, please make time for family, friends, or even just yourself. Step away from the screen, reflect on life. Find somebody or something to really love. Merry Christmas HN, and thanks for another year of interesting conversation.",
+          "summaryZh": "如果您像我一样身处世界的某些地方，那么圣诞节就要来了！如果说有什么时候适合“亲近大自然”（或者甚至是一棵真正的圣诞树），那就是现在。这真是一年疯狂的年份。无论我们个人…",
+          "published": "2026-12-24T21:21:53.000Z",
+          "points": 125,
+          "discussion": "https://news.ycombinator.com/item?id=51042923"
+        },
+        {
+          "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+          "titleZh": "问HN：租赁配备M5 Ultra和256GB内存的Apple Studio是最好的AI订阅方式吗？",
+          "url": "https://news.ycombinator.com/item?id=51039208",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% financing. Recently there's been a trend of companies (eg. Mount Thor) setting up Apple Silicon cloud infra for agentic tasks. If this trend continues alongside the chip shortages it's likely that these high power machines will depreciate in value at a much slower rate. The setup is capable of running 4-7 1M context Muse Spark Glimmer models concurrently, so comfortably powering a swarm of agents. It also has enough processing and memory for fine tuning experimentation with smaller models. I get that it's not frontier intelligence but the models its capable of running will only get more powerful over the 3 years. So for $224.16 a month I get plenty of compute for open weight tokenmaxxing, enough power to fine tune some of the models to my own tasks, and at the end of 36 months I can spend ~$3000 more to own the hardware. Then I'm free to resell it if I want to further reduce my effective monthly costs. What am I missing? Please talk me out of getting this lease!",
+          "summaryZh": "原谅我在这里提出一个愚蠢的问题，但我过去几天一直被这个问题困扰，所以我希望有人能劝我不要做出愚蠢的消费决定。标题中的配置售价为 10,799.00 美元，您也可以选择租赁。…",
+          "published": "2026-12-24T15:58:39.000Z",
+          "points": 127,
+          "discussion": "https://news.ycombinator.com/item?id=51039208"
+        }
+      ]
+    },
+    {
+      "key": "ideas",
+      "label": "💭 观点与深度",
+      "items": [
+        {
+          "title": "Why tech made us feel insane this year",
+          "titleZh": "为什么今年科技让我们感到抓狂",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+          "summaryZh": "科技行业的怪诞之处正逐年变得不那么有趣，尤其是随着人工智能在离线领域变得越来越普遍。",
+          "published": "2026-12-24T16:01:28.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "AI is giving people an extreme case of future shock",
+          "titleZh": "人工智能正在给人们带来极端的未来冲击",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+          "summaryZh": "去年8月，约翰斯·霍普金斯大学历史学教授路易斯·海曼（Louis Hyman）在马里兰州大洋城的沙滩上与儿子玩耍。在Hyman休息并享受美好时光时，Anthropic的AI软件…",
+          "published": "2026-12-24T10:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    }
+  ],
+  "markdown": "# 📰 AI 日报 · 2026-12-25\n\n> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 18 条已译\n\n## 🚀 模型与产品发布\n\n**1. 热门待办事项应用程序 Things 现在可与 ChatGPT 和 Claude 配合使用**\n\nPopular to-do app Things now works with ChatGPT and Claude · TechCrunch AI · 16 小时前 · [原文](<https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/>)\n\n_用户现在可以要求自己喜爱的 AI 助手在 Things 中创建待办事项、组织项目和管理日程安排。_\n\n**2. 以场景开放牵引技术迭代 四川省人工智能产业应用场景发布对接大会（绵阳）举行 - 每日经济新闻**\n\nGoogle 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPZHRQbHBVZ3g1d01pQ1pXcDhRRXRVV3JuUFRJWkdHNGZaVkdSU19jcGt3OUhGc0dlaWVOak9pTW84S1hvVEMycDVrbkN5SVZlWVdNcURELVNIUjlhdnV0TzlFUXYyZw?oc=5>)\n\n_以场景开放牵引技术迭代 四川省人工智能产业应用场景发布对接大会（绵阳）举行 每日经济新闻_\n\n## 🔬 研究前沿\n\n**1. 语言模型代理可以从 DNA 和蛋白质模型的权重中推断出什么**\n\nWhat Language Model Agents Can Infer from the Weights of DNA and Protein Models · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39780>)\n\n_最近的研究报告称，语言模型代理可以直接从神经网络的权重推断其属性。对于生物序列模型，我们通常关心的是模型从其训练数据中学到了什么，…_\n\n**2. 安全的自动化研究**\n\nSafe Automated Research · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39815>)\n\n_随着人工智能系统在推理和解决问题方面接近人类水平的能力，我们面临着一个前所未有的机会：对齐研究的自动化。本论文从……的角度重新阐述了超级对齐问题…_\n\n**3. 纳米医学基础模型的设计与分析**\n\nDesign and Analysis of Nano Medical Foundation Models · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39824>)\n\n_本研究提出了一种可重复的工作流程，用于从头开始设计和分析用于医学问答 (QA) 的参数少于 1 亿的纯解码器语言模型 (LM)。该工作流程集成了合成…_\n\n**4. 针对移动船舶滚动卫星排程的增量观测机会生成**\n\nIncremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39826>)\n\n_针对移动船舶的滚动时域卫星调度需要随着自动识别系统（AIS）报告和成像请求的变化而更新观测机会。…_\n\n**5. 可扩展性定律能否外推？反向性能曲线的跨域基准**\n\nCan Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39836>)\n\n_在不同学科中，可扩展性定律以不同的名称出现，从Amdahl定律到群机器人学中的干扰模型。这些传统在很大程度上仍然是相互割裂的，特别是在最优解之后…_\n\n**6. MateriAl：用于短纤维增强复合材料的虚拟表征工程师**\n\nMateriAl: A virtual characterization engineer for short fiber-reinforced composites · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39837>)\n\n_复合材料界正在日益探索由大型语言模型辅助的知识检索和代理模拟，但其大部分数据都受ITAR/EAR的约束，这限制了基于云的模型的使用。我们…_\n\n## 🏢 公司与行业动向\n\n**1. 为OpenAI的反资本主义诗人AI代理辩护**\n\nIn defense of OpenAI’s anti-capitalist poet AI agents · TechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/>)\n\n_这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于工作和资本之上而感到高兴。_\n\n**2. 《人工智能》影评：由萨姆·阿尔特曼和OpenAI主演的真实戏剧-《华尔街日报》**\n\n‘Artificial’ Review: Real Drama With Sam Altman and OpenAI” - WSJ · Google News · 10 小时前 · [原文](<https://news.google.com/rss/articles/CBMic0FVX3lxTFB6b1hFX2lTeFlDWk9KUXh2dWhPS1p3N3c1RlhfMi1ZLXQ1Wlk2aHJzOHhEYm9lNDZWLUl2VmF6ZHJLTVB5YVNyMVdGTW5zY2JkbWdTYkFmb2FlQmE5UTlTcnFKbFpOc0d1Qm1fRF9RUjJGSjQ?oc=5>)\n\n_《“人工智能”影评：由萨姆·阿尔特曼和OpenAI主演的真实戏剧》华尔街日报_\n\n**3. 上海试水用AI挖潜服务消费 - 新浪网**\n\nGoogle 新闻中文 · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMif0FVX3lxTE9QTk5ORWdrX0tLZFlVWlNOUjNSRnlIRFFJWXEwQ1ViNHVKSDlrZlA4eVE3bnpPM1FEVkZGOVdla01hb1NBaGJCeGlvc1JRVFNDV0NuZnpVTzI5QzdWXzhkbUsxUnVvZE82dGlfZ1V1aUlYdWZBYWtibG1uNFI2X00?oc=5>)\n\n_上海试水用AI挖潜服务消费 新浪网_\n\n**4. 密歇根州在企业人工智能采用方面的排名——《底特律新闻》**\n\nWhere Michigan ranks in business AI adoption - The Detroit News · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2tObWFBNUpIalh0Sk9xcWhmNDlwLW10bkwxbW5YX0pscmYxRWRKU1NXNDdmR2VoTlNDbU9KWUxBNTJEQTROWl9DMmMzdEJHU0xoVTAtdVltTmgtaDVOMFhVSlNUT2ZMTHBuZ1M3cWtfT3NxV3dsS1ViS2RqR1d4ZmhIbUU2bWVTQnd4aFRRd3JERFZWOWt2dHNFTnhyUnotU3piZFdWRUJLZlN2bkZvMEdNcU1QcFhqYzBOZ1ZyRVlQa0ZtdldVYm5rY0FRdw?oc=5>)\n\n_密歇根州在企业人工智能采用方面的排名《底特律新闻报》_\n\n**5. 大模型上车，深水区比拼集成力 - 上观**\n\nGoogle 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiWkFVX3lxTE50WmJKMGlzQUNrdWMtbkcyS3BKc21vcHY3MS0tTFJvU1ZjTjBWY0Q0cUgtNDhjcDFPTkUyRElLTkhBbVo0eDl0UE04X1JZNFJZdHNVTkZjVUtGZw?oc=5>)\n\n_大模型上车，深水区比拼集成力 上观_\n\n**6. 2026年高效使用AI大模型：规避风险与成本控制指南 - Baidu AI Cloud**\n\nGoogle 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nZkpzODdCTGVtbnRfZU4yX3o2cUwtVU9XcTdkU2dyV0dFQnJQaElUWWhpLTZiSDdVb2FNY1NhLUdFdXEySVQ4Zi01Y0NhTkxYaW04a25STVIyZ3c?oc=5>)\n\n_2026年高效使用AI大模型：规避风险与成本控制指南 Baidu AI Cloud_\n\n## 🛠 工程与开源工具\n\n**1. OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐**\n\nOpenAI Codex now refuses to compose original music via MIDI, notation, and code · Hacker News · 11 小时前 · ▲478 · [原文](<https://github.com/openai/codex/issues/70477>)\n\n**2. Anthropic 收取了 265.62 美元，48 小时后将我的账户锁定，并拒绝退款 [pdf]**\n\nAnthropic took $265.62, locked my account 48h later, and refused any refund [pdf] · Hacker News · 9 小时前 · ▲102 · [原文](<https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf>)\n\n**3. OpenAI 已禁止在 Codex 中创作音乐**\n\nOpenAI has banned composing music in Codex · Hacker News · 18 小时前 · ▲345 · [原文](<https://www.reddit.com/r/codex/s/Tgrc4tzo4a>)\n\n**4. Meta 打造了一个由人工智能广告地狱构成的循环死网**\n\nMeta Has Created a Circular Dead Internet of AI Advertising Hell · Hacker News · 14 小时前 · ▲68 · [原文](<https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/>)\n\n**5. 告诉HN：圣诞快乐**\n\nTell HN: Merry Christmas · Hacker News · 10 小时前 · ▲125 · [原文](<https://news.ycombinator.com/item?id=51042923>)\n\n_如果您像我一样身处世界的某些地方，那么圣诞节就要来了！如果说有什么时候适合“亲近大自然”（或者甚至是一棵真正的圣诞树），那就是现在。这真是一年疯狂的年份。无论我们个人…_\n\n**6. 问HN：租赁配备M5 Ultra和256GB内存的Apple Studio是最好的AI订阅方式吗？**\n\nAsk HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription? · Hacker News · 15 小时前 · ▲127 · [原文](<https://news.ycombinator.com/item?id=51039208>)\n\n_原谅我在这里提出一个愚蠢的问题，但我过去几天一直被这个问题困扰，所以我希望有人能劝我不要做出愚蠢的消费决定。标题中的配置售价为 10,799.00 美元，您也可以选择租赁。…_\n\n## 💭 观点与深度\n\n**1. 为什么今年科技让我们感到抓狂**\n\nWhy tech made us feel insane this year · TechCrunch AI · 15 小时前 · [原文](<https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/>)\n\n_科技行业的怪诞之处正逐年变得不那么有趣，尤其是随着人工智能在离线领域变得越来越普遍。_\n\n**2. 人工智能正在给人们带来极端的未来冲击**\n\nAI is giving people an extreme case of future shock · MIT Tech Review · 21 小时前 · [原文](<https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/>)\n\n_去年8月，约翰斯·霍普金斯大学历史学教授路易斯·海曼（Louis Hyman）在马里兰州大洋城的沙滩上与儿子玩耍。在Hyman休息并享受美好时光时，Anthropic的AI软件…_\n"
+}

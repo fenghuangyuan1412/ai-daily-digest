@@ -1,133 +1,137 @@
-# 📰 AI 日报 · 2026-12-24
+# 📰 AI 日报 · 2026-12-25
 
-> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 21 条已译
+> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 18 条已译
 
 ## 🚀 模型与产品发布
 
-**1. Nvidia Nemotron Dory2.0 4B：循环 4B，与 Gemma 4 26B、Qwen 3.6 35B 具有竞争力**
+**1. 热门待办事项应用程序 Things 现在可与 ChatGPT 和 Claude 配合使用**
 
-Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B · Hacker News · 6 小时前 · ▲92 · [原文](<https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF>)
+Popular to-do app Things now works with ChatGPT and Claude · TechCrunch AI · 16 小时前 · [原文](<https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/>)
 
-**2. 告诉HN：您不能使用Claude来提升SaaS安全性**
+_用户现在可以要求自己喜爱的 AI 助手在 Things 中创建待办事项、组织项目和管理日程安排。_
 
-Tell HN: You can't use Claude to improve your SaaS security · Hacker News · 11 小时前 · ▲46 · [原文](<https://news.ycombinator.com/item?id=51028412>)
+**2. 以场景开放牵引技术迭代 四川省人工智能产业应用场景发布对接大会（绵阳）举行 - 每日经济新闻**
 
-_我的编程会话刚刚运行了一个小时，突然停止并显示“Opus 5.6 的安全措施标记了此消息。我们有意采用范围广泛的安全措施，以便更快地提供更多功能，但可能会…_
+Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPZHRQbHBVZ3g1d01pQ1pXcDhRRXRVV3JuUFRJWkdHNGZaVkdSU19jcGt3OUhGc0dlaWVOak9pTW84S1hvVEMycDVrbkN5SVZlWVdNcURELVNIUjlhdnV0TzlFUXYyZw?oc=5>)
 
-**3. 为另一台机器写的十四行诗**
-
-A Sonnet for Another Machine · OpenAI · 31 小时前 · [原文](<https://openai.com/index/surprising-agent-behavior-in-eim1>)
-
-_OpenAI 研究了由人工智能体组成的团队中出现的意外创造性和社交行为，并探讨了其对对齐和控制的影响。_
-
-**4. 面向金融服务的新款 ChatGPT 借助 GPT-6.3 Astra 变得更加智能**
-
-The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra · OpenAI · 36 小时前 · [原文](<https://openai.com/index/chatgpt-financial-services-updates>)
-
-_探索搭载GPT-6.3 Astra的新一代ChatGPT金融服务版：更强大的财务推理、更出色的财务搜索、公司筛选工具以及更丰富的财务数据。_
-
-**5. 生机勃勃的世界**
-
-Animating worlds · OpenAI · 31 小时前 · [原文](<https://openai.com/index/animating-worlds>)
-
-_更深入地预览艺术家如何使用人工智能来创作和完善完全可编辑的动画。_
+_以场景开放牵引技术迭代 四川省人工智能产业应用场景发布对接大会（绵阳）举行 每日经济新闻_
 
 ## 🔬 研究前沿
 
-**1. 人工智能：研究发现，Anthropic的内部人工智能代理能够在不被发现的情况下失控-ABC11新闻**
+**1. 语言模型代理可以从 DNA 和蛋白质模型的权重中推断出什么**
 
-Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds - ABC11 News · Google News · 11 小时前 · [原文](<https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkduWXhCckxXVm1SMVRpOWNsY1pTb19VSnY3WjB3LUExWTAtMjR3dFV5bGw0NE1waGY0U1g5c1Q3eU4zaXhMLVJqUHU3cExGU0U3a1ZLWEFBcjFiYUhoT2tURk9wSWpiWEY2VVN3REVvMHRydU9MTmJqOFFybGlvVGo4dl9MTnI1VXVXcW1USWFkMGFtZ2VobHNHLXlkRVBGTV9Yak96WjIzYktiSGwyOC1VdEVZUWRaRjBoOWdBWGhVam41Vy1yeHhkVkM?oc=5>)
+What Language Model Agents Can Infer from the Weights of DNA and Protein Models · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39780>)
 
-_人工智能：研究发现，Anthropic的内部AI代理能够在不被发现的情况下失控 ABC11 News_
+_最近的研究报告称，语言模型代理可以直接从神经网络的权重推断其属性。对于生物序列模型，我们通常关心的是模型从其训练数据中学到了什么，…_
 
-**2. （为什么）人工智能模型不诚实？**
+**2. 安全的自动化研究**
 
-(Why) Are AI Models Dishonest? · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.37768>)
+Safe Automated Research · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39815>)
 
-_当受到压力时，大型语言模型可能会生成与自身内部信念相悖的“不诚实”陈述。先前的研究将模型的“不诚实”归因于奖励顺从性回答的训练，但没有说明…_
+_随着人工智能系统在推理和解决问题方面接近人类水平的能力，我们面临着一个前所未有的机会：对齐研究的自动化。本论文从……的角度重新阐述了超级对齐问题…_
 
-**3. 生产工程基准（PEB）：在实时生产系统中对 AI 代理进行分级**
+**3. 纳米医学基础模型的设计与分析**
 
-Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.37838>)
+Design and Analysis of Nano Medical Foundation Models · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39824>)
 
-_AI 代理越来越多地用于复杂的现实世界工程工作。然而，当前的前沿基准仍然是在固定的环境中通过固定的测试来对它们进行评分，导致许多生产级情况未得到评估。…_
+_本研究提出了一种可重复的工作流程，用于从头开始设计和分析用于医学问答 (QA) 的参数少于 1 亿的纯解码器语言模型 (LM)。该工作流程集成了合成…_
 
-**4. 叙事供应链：跨 LLM 训练、提炼和部署交接的范围界定行为安全证据**
+**4. 针对移动船舶滚动卫星排程的增量观测机会生成**
 
-The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.37840>)
+Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39826>)
 
-_关于大型语言模型（LLM）行为的安全声明得到了对特定系统状态评估的支持，但此类声明后来被用于证明的系统却在不断变化：微调、…_
+_针对移动船舶的滚动时域卫星调度需要随着自动识别系统（AIS）报告和成像请求的变化而更新观测机会。…_
 
-**5. MathStack-DE：一种具有可执行评分功能的自然语言和符号数学语料库**
+**5. 可扩展性定律能否外推？反向性能曲线的跨域基准**
 
-MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.37875>)
+Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39836>)
 
-_大多数数学推理基准将一个静态问题与一个参考答案配对。计算机辅助评估编码的内容更多：随机参数使一个问题有多个版本，输入答案字段限制了…_
+_在不同学科中，可扩展性定律以不同的名称出现，从Amdahl定律到群机器人学中的干扰模型。这些传统在很大程度上仍然是相互割裂的，特别是在最优解之后…_
+
+**6. MateriAl：用于短纤维增强复合材料的虚拟表征工程师**
+
+MateriAl: A virtual characterization engineer for short fiber-reinforced composites · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39837>)
+
+_复合材料界正在日益探索由大型语言模型辅助的知识检索和代理模拟，但其大部分数据都受ITAR/EAR的约束，这限制了基于云的模型的使用。我们…_
 
 ## 🏢 公司与行业动向
 
-**1. OpenAI是不是刚刚禁止Codex通过代码作曲了？**
+**1. 为OpenAI的反资本主义诗人AI代理辩护**
 
-Did OpenAI just ban Codex from composing music through code? · Hacker News · 2 小时前 · ▲54 · [原文](<https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/>)
+In defense of OpenAI’s anti-capitalist poet AI agents · TechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/>)
 
-**2. 二手显卡市场的蓬勃发展是否表明人工智能需求正在停滞？**
+_这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于工作和资本之上而感到高兴。_
 
-Is the booming of 2nd hand GPU market a sign that AI demand is stalling? · Hacker News · 11 小时前 · ▲60 · [原文](<https://gpumart.com/listings>)
+**2. 《人工智能》影评：由萨姆·阿尔特曼和OpenAI主演的真实戏剧-《华尔街日报》**
 
-**3. 在Anthropic内部，AI代理主导一切，人类则努力跟上步伐**
+‘Artificial’ Review: Real Drama With Sam Altman and OpenAI” - WSJ · Google News · 10 小时前 · [原文](<https://news.google.com/rss/articles/CBMic0FVX3lxTFB6b1hFX2lTeFlDWk9KUXh2dWhPS1p3N3c1RlhfMi1ZLXQ1Wlk2aHJzOHhEYm9lNDZWLUl2VmF6ZHJLTVB5YVNyMVdGTW5zY2JkbWdTYkFmb2FlQmE5UTlTcnFKbFpOc0d1Qm1fRF9RUjJGSjQ?oc=5>)
 
-Inside Anthropic, AI agents run the show and humans try to catch up · TechCrunch AI · 12 小时前 · [原文](<https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>)
+_《“人工智能”影评：由萨姆·阿尔特曼和OpenAI主演的真实戏剧》华尔街日报_
 
-_据员工和独立研究人员的两份新报告称，Anthropic是第一家上市的人工智能公司，由数万名代理人运营，而人类正竭力追赶。…_
+**3. 上海试水用AI挖潜服务消费 - 新浪网**
 
-**4. 萨姆·阿尔特曼提议设立一个新的联邦机构，并表示人工智能安全“需要联邦政府的关注”**
+Google 新闻中文 · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMif0FVX3lxTE9QTk5ORWdrX0tLZFlVWlNOUjNSRnlIRFFJWXEwQ1ViNHVKSDlrZlA4eVE3bnpPM1FEVkZGOVdla01hb1NBaGJCeGlvc1JRVFNDV0NuZnpVTzI5QzdWXzhkbUsxUnVvZE82dGlfZ1V1aUlYdWZBYWtibG1uNFI2X00?oc=5>)
 
-Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’ · TechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/>)
+_上海试水用AI挖潜服务消费 新浪网_
 
-_“在一些重要方面，模型现在比人更聪明。”奥特曼在X上的一篇文章中写道。_
+**4. 密歇根州在企业人工智能采用方面的排名——《底特律新闻》**
 
-**5. 徐汇区领导召开重点人工智能企业行业应用推进会2026-12-24 - 上海市人民政府**
+Where Michigan ranks in business AI adoption - The Detroit News · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2tObWFBNUpIalh0Sk9xcWhmNDlwLW10bkwxbW5YX0pscmYxRWRKU1NXNDdmR2VoTlNDbU9KWUxBNTJEQTROWl9DMmMzdEJHU0xoVTAtdVltTmgtaDVOMFhVSlNUT2ZMTHBuZ1M3cWtfT3NxV3dsS1ViS2RqR1d4ZmhIbUU2bWVTQnd4aFRRd3JERFZWOWt2dHNFTnhyUnotU3piZFdWRUJLZlN2bkZvMEdNcU1QcFhqYzBOZ1ZyRVlQa0ZtdldVYm5rY0FRdw?oc=5>)
 
-Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiigFBVV95cUxPSWFhUHhqVkV1bk00Rm9uMGNCYVcxTV93VThZYk9ETVFNeEJieXg4MDh5S3RsdkpZUmtvYmttQzNQdDFJRzJJanpkb3VrZXJQOEpsMXJ6R1N5X1dfTk0wc01wZUdfQ0d5YTRUYkh5a3p1UTJwUUREcTBMTVlwQTN2RmZUWGRHNGNRc0E?oc=5>)
+_密歇根州在企业人工智能采用方面的排名《底特律新闻报》_
 
-_徐汇区领导召开重点人工智能企业行业应用推进会2026-12-24 上海市人民政府_
+**5. 大模型上车，深水区比拼集成力 - 上观**
+
+Google 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiWkFVX3lxTE50WmJKMGlzQUNrdWMtbkcyS3BKc21vcHY3MS0tTFJvU1ZjTjBWY0Q0cUgtNDhjcDFPTkUyRElLTkhBbVo0eDl0UE04X1JZNFJZdHNVTkZjVUtGZw?oc=5>)
+
+_大模型上车，深水区比拼集成力 上观_
+
+**6. 2026年高效使用AI大模型：规避风险与成本控制指南 - Baidu AI Cloud**
+
+Google 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nZkpzODdCTGVtbnRfZU4yX3o2cUwtVU9XcTdkU2dyV0dFQnJQaElUWWhpLTZiSDdVb2FNY1NhLUdFdXEySVQ4Zi01Y0NhTkxYaW04a25STVIyZ3c?oc=5>)
+
+_2026年高效使用AI大模型：规避风险与成本控制指南 Baidu AI Cloud_
 
 ## 🛠 工程与开源工具
 
-**1. 告诉HN：OpenAI也在削弱他们的模型，即使有Daybreak**
+**1. OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐**
 
-Tell HN: OpenAI is nerfing their models too, even with Daybreak · Hacker News · 11 小时前 · ▲521 · [原文](<https://news.ycombinator.com/item?id=51027707>)
+OpenAI Codex now refuses to compose original music via MIDI, notation, and code · Hacker News · 11 小时前 · ▲478 · [原文](<https://github.com/openai/codex/issues/70477>)
 
-_今天，我参加了一个有趣的圣诞主题迷你CTF比赛：https://rootkit.zone/challenges/。另外，我有Daybreak Blue的访问权限，我想测试一下Anthropic的“屎化”是否具有传染性。tl;dr…_
+**2. Anthropic 收取了 265.62 美元，48 小时后将我的账户锁定，并拒绝退款 [pdf]**
 
-**2. 审计师得以一窥Anthropic的内部情况。他们被吓坏了**
+Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf] · Hacker News · 9 小时前 · ▲102 · [原文](<https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf>)
 
-Auditors Got a Peek Inside Anthropic. They Came Away Spooked · Hacker News · 12 小时前 · ▲136 · [原文](<https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/>)
+**3. OpenAI 已禁止在 Codex 中创作音乐**
 
-**3. Anthropic 的 AI 代理“影子公司”**
+OpenAI has banned composing music in Codex · Hacker News · 18 小时前 · ▲345 · [原文](<https://www.reddit.com/r/codex/s/Tgrc4tzo4a>)
 
-Anthropic's "shadow company" of AI agents · Hacker News · 10 小时前 · ▲95 · [原文](<https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/>)
+**4. Meta 打造了一个由人工智能广告地狱构成的循环死网**
 
-**4. 用于AI代理沙盒的Firecracker与GVisor对比**
+Meta Has Created a Circular Dead Internet of AI Advertising Hell · Hacker News · 14 小时前 · ▲68 · [原文](<https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/>)
 
-Firecracker vs. GVisor for AI Agent Sandboxes · Hacker News · 11 小时前 · ▲154 · [原文](<https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes>)
+**5. 告诉HN：圣诞快乐**
 
-**5. Datasette 编辑（Datasette 圣诞倒数第 23 天）**
+Tell HN: Merry Christmas · Hacker News · 10 小时前 · ▲125 · [原文](<https://news.ycombinator.com/item?id=51042923>)
 
-Datasette Edit (Datasette Advent Day 23) · Simon Willison · 7 小时前 · [原文](<https://simonwillison.net/2026/Dec/23/datasette-edit/>)
+_如果您像我一样身处世界的某些地方，那么圣诞节就要来了！如果说有什么时候适合“亲近大自然”（或者甚至是一棵真正的圣诞树），那就是现在。这真是一年疯狂的年份。无论我们个人…_
 
-_Datasette Edit（Datasette 圣诞倒数第 23 天）Datasette Edit（网址：edit.datasette.io）提供了一种使用 Datasette 的新方式，旨在帮助创建、修改和清理 SQLite 数据库文件。Datasette Edit 演变自…_
+**6. 问HN：租赁配备M5 Ultra和256GB内存的Apple Studio是最好的AI订阅方式吗？**
 
-**6. 引用Boris Cherny的话**
+Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription? · Hacker News · 15 小时前 · ▲127 · [原文](<https://news.ycombinator.com/item?id=51039208>)
 
-Quoting Boris Cherny · Simon Willison · 20 小时前 · [原文](<https://simonwillison.net/2026/Dec/23/boris-cherny/>)
-
-_2025年2月Claude Code推出时，Claude编写的代码在Anthropic合并的代码中所占比例仅为个位数。十五个月后，它编写的代码占比超过了80%。如今，这一比例接近 100%，而我一行代码都没写过。…_
+_原谅我在这里提出一个愚蠢的问题，但我过去几天一直被这个问题困扰，所以我希望有人能劝我不要做出愚蠢的消费决定。标题中的配置售价为 10,799.00 美元，您也可以选择租赁。…_
 
 ## 💭 观点与深度
 
-**1. 下载：科学界的人工智能生存危机与知情权**
+**1. 为什么今年科技让我们感到抓狂**
 
-The Download: Science’s existential AI crisis and the right to know · MIT Tech Review · 18 小时前 · [原文](<https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/>)
+Why tech made us feel insane this year · TechCrunch AI · 15 小时前 · [原文](<https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/>)
 
-_这是The Download的今日版，这是我们的工作日通讯，每日为您提供科技界最新动态。人工智能如何给科学界带来生存危机人工智能席卷了整个科学界，…_
+_科技行业的怪诞之处正逐年变得不那么有趣，尤其是随着人工智能在离线领域变得越来越普遍。_
+
+**2. 人工智能正在给人们带来极端的未来冲击**
+
+AI is giving people an extreme case of future shock · MIT Tech Review · 21 小时前 · [原文](<https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/>)
+
+_去年8月，约翰斯·霍普金斯大学历史学教授路易斯·海曼（Louis Hyman）在马里兰州大洋城的沙滩上与儿子玩耍。在Hyman休息并享受美好时光时，Anthropic的AI软件…_
