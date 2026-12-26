@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T06:52:26.940Z",
+  "windowHours": 36,
+  "sourcesTotal": 13,
+  "sourcesOk": 13,
+  "sourcesFailed": [],
+  "itemCount": 18,
+  "translatedCount": 14,
+  "sections": [
+    {
+      "key": "model",
+      "label": "🚀 模型与产品发布",
+      "items": [
+        {
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "titleZh": "Anthropic员工证实了Opus 5.6对规则和防护措施的过度谨慎",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-25T19:58:31.000Z",
+          "points": 313,
+          "discussion": "https://news.ycombinator.com/item?id=51053188"
+        },
+        {
+          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "titleZh": "询问HN：Anthropic是否使用选择退出的Claude跟踪来构建强化学习（RL）环境？",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions.",
+          "summaryZh": "只需通读Anthropic的隐私政策https://www.anthropic.com/legal/privacy第10条说明了我的输入和输出：为了改进服务和开展研究（不包括模型训练）第2条说明：…",
+          "published": "2026-12-25T15:34:21.000Z",
+          "points": 288,
+          "discussion": "https://news.ycombinator.com/item?id=51050528"
+        },
+        {
+          "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "titleZh": "Claude Opus 5.6 在人工智能分析指数中排名第一",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-26T01:55:21.000Z",
+          "points": 80,
+          "discussion": "https://news.ycombinator.com/item?id=51056347"
+        },
+        {
+          "title": "Show HN: Kiri - macOS text editor with SSH, GB files, and live Markdown preview",
+          "titleZh": "Show HN：Kiri-具备SSH、GB文件和实时Markdown预览功能的macOS文本编辑器",
+          "url": "https://github.com/ErikHellman/kiri/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary. I created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my MacBook M1. It is macOS 26+ only, as I wanted an editor with a great native feel. Free and open source. Let me know what you think and if there's a feature you think is missing.",
+          "summaryZh": "我想要一款轻量级的文本编辑器，能够满足我在各种项目中进行小规模编辑的需求。这不是一个替代 IDE 的工具，而是一个让我能够阅读各种文件并进行编辑的编辑器。…",
+          "published": "2026-12-25T17:15:56.000Z",
+          "points": 56,
+          "discussion": "https://news.ycombinator.com/item?id=51051509"
+        },
+        {
+          "title": "美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国 - RFI",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOdkFmQVhYV0hJdUNEMFFBck5pUVV3WXJVMjgzdDRKY1c3U0ktajR0NnJYalNESG84RGJxNGh6Q3JYN0gyZzg5N21zc2xxV254OUQ2a04tTE4yMUlTX3hoY0dKbUpadnBjSldZUlZiZkNIYU9wcHF0TlRGZDBsYmtiMzlMeGJNUi1PWWd1S2lQdVROVVlMSFRCVFBVNUtzVWptOWs1MVVDSlpGWFVwN3JiTUtobTVZWnBuOTJ6TDVhcV9Fdmk0MUtxWVU5clA3WXdxOTZ5eTdjbkF3UUN2NDZwNF8wMTBHNnhlQ1pSaXBKOTRDdWo3TmdFYko0VWE1ZGhKWlNjakhqSmdLTWk5X0RiTC01SUVEcUVfeVNpa1BoTm5hR3ZYT09TdmZDZkVvMUM2b180YWNFcHFGWUFhVlN4N3hvcWx5bTZXcGFLc3VQalNGSkV4U0pCWmJ3Y0lya1V1OFE2UkFjT1VsYlZBU1ItYzduRUQteTFfcWdCOTY4Z2l3am5ZbVR3ZEZsbUpESGtXekVoV1NLbWtUQlpiQTJCWHhqY0ViNXF3NGx1Mk15NzlQVTdUMTdlcloyRWs5Zw?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国 RFI",
+          "summaryZh": "",
+          "published": "2026-12-25T21:35:40.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "label": "🏢 公司与行业动向",
+      "items": [
+        {
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "titleZh": "2026年是人工智能减速成为现实的一年",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Forget rage-quitting - AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+          "summaryZh": "别再谈论愤怒辞职了——人工智能研究人员正在因为担心发展速度超过安全速度而纷纷辞职，这进一步推动了对监管的呼声，而监管可能会在2027年及以后重塑通往超级智能的竞赛。",
+          "published": "2026-12-25T23:25:29.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "'Artificial' makes the OpenAI origin story into a thriller - NPR",
+          "titleZh": "《Artificial》将OpenAI的起源故事变为惊悚片——NPR",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0tWM042cDd5V3RVMHgzay00bVpOVllxQ2M2LTlRaXpHUFJnVUdXei1YeWRZUnJUeHBWQjZ2VDF6OWhINk1abFpZMVNKQVE5OWhJdXJfN3NOSXA4bkczTWU0NklhX0VTaFJsbGpremxDTlIzM0xESlV4LVZkVUZwcWhtdGMxTGdtdmVuY0wzM19FQXpQNDJoV1p2TDZvY0EwVGhz?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "'Artificial' makes the OpenAI origin story into a thriller NPR",
+          "summaryZh": "《人工智能》将OpenAI的起源故事改编成惊悚片 NPR",
+          "published": "2026-12-25T23:11:35.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "广东将推动200个传统本科专业智能化升级 - 新浪网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PYVFmeDNpMEhZcXVDV1Z0aHRXeWtGbDJ3eEVnbGtSU3F1TlFPblJDZlRJV1lEaUQtT0IxdG1FSHltelVYVFZVSExSdWJkbjBZVGZmOEhhNV8xakJxVU5jTW1SM2M1UDFDZWFBb0pPN2d4QQ?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "广东将推动200个传统本科专业智能化升级 新浪网",
+          "summaryZh": "",
+          "published": "2026-12-26T06:16:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urbi et Orbi - WUSA9",
+          "titleZh": "教宗方济各在圣诞致辞《致罗马城与普世》中对人工智能的风险敲响了警钟-WUSA9",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPX2R2MUNvYWU1X3BsSENfQ0ZLNnZfQ0U1NXhjcFJQSzlPZU9jLUdJd0pBUlhoV0FMMkFGeEpMdk8zejJwYWJERWF4LWF2UGJ2Y3dsbnVaWUpENVhVMlBha1JWZTA5M2toamlOWV9CVUdOOVE3QzU3WFJMTzM4UUFOek8wODFOZlpyRUdxdVJ4R0Z0d1RmNzNzQ0l6N3YteVhuNE9pMEsyNW5FNVFXekJnNG5hMWVqU2MzdWlxNHJ0Q3pKS0gweGRFT1VWN1l5NWd4NkJDRy1Fc2ZoMDZDeGxNNHdhZ3VtcDhYVVZPUmxHZnJhZE5RbXp4RHJYSF92SEpPUE1ZcjJ4TGxRVFJaUVZvV2drMWpTdGNGQTlFczhHcFpEYjRpUDBUVXVn?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urbi et Orbi WUSA9",
+          "summaryZh": "教宗利奥十四世在圣诞致辞《致罗马城与普世》中就人工智能的风险敲响了警钟 WUSA9",
+          "published": "2026-12-26T04:20:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "切实加强我省人工智能教育 - 湖南省人民政府",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTlhqeUtSQkl3RG1RYVdqeThTRGtRdXpXUDlxd3BuR2oyZFlvbjNYUkdHVjBmdC0yRm9wc3dnYVlfRHNVRGZSbVV1TWJHeGhNWDhKRXpXZlpOQWlhVmo0TVZubEM2TmVNeFM0Sl9oM2hqYlZUbmpfMWMtbTBLUFFuUGd3?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "切实加强我省人工智能教育 湖南省人民政府",
+          "summaryZh": "",
+          "published": "2026-12-26T04:07:35.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "国家数据局：深化数据要素赋能人工智能创新发展 - 21财经",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYUs0d0NRZHFpZ1VqRFF1TWFxU3ZQdmJRY3JtOV8tWHNmRm91ektEUHFZRjZjc0tmT0QxU1Awam02U1lqandVTjRlSF94RENOdzBMNk5xLTJXeG9UU3FsR1NSVTRNSWNURnR4NVYydE13YVM4Rk9WV0dTakNVQ0NXa0RYU0tMa2RDdVdOTw?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "国家数据局：深化数据要素赋能人工智能创新发展 21财经",
+          "summaryZh": "",
+          "published": "2026-12-26T03:13:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "eng",
+      "label": "🛠 工程与开源工具",
+      "items": [
+        {
+          "title": "Bash is the only tool a coding agent needs",
+          "titleZh": "Bash 是编码代理所需的唯一工具",
+          "url": "https://ytimesy.com/blog/bash-only",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-26T00:25:10.000Z",
+          "points": 93,
+          "discussion": "https://news.ycombinator.com/item?id=51055600"
+        },
+        {
+          "title": "Inference Cooperative",
+          "titleZh": "推理合作",
+          "url": "https://docs.inference.coop/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-25T15:49:54.000Z",
+          "points": 339,
+          "discussion": "https://news.ycombinator.com/item?id=51050669"
+        },
+        {
+          "title": "AI Is an Anti-Tool",
+          "titleZh": "人工智能是一种反工具",
+          "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-25T16:21:01.000Z",
+          "points": 58,
+          "discussion": "https://news.ycombinator.com/item?id=51050975"
+        },
+        {
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "titleZh": "引用肖尔托·道格拉斯的话，Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. - Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" Tags: ai-ethics , anthropic , claude , generative-ai , ai , llms",
+          "summaryZh": "5.6 存在尖锐问题——它是目前最智能的模型，但它对规则、法律和防护措施过于敏感。这种执念是我们内部生产力受阻的最大原因（见图 2）——我们…",
+          "published": "2026-12-26T05:10:47.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Pelican brass band Christmas carols",
+          "titleZh": "鹈鹕铜管乐队圣诞颂歌",
+          "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+          "summaryZh": "为了庆祝圣诞节，我让Claude（Opus 5.6）创作了这个动画场景：一支鹈鹕铜管乐队为一群舔着棒棒糖的海豹观众演奏经典的圣诞颂歌。别错过藏在……里的鹈鹕歌后。…",
+          "published": "2026-12-25T15:45:33.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "titleZh": "我如何构建和发布 Datasette 插件（Datasette 圣诞倒数第 25 天）",
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+          "summaryZh": "我如何构建和发布 Datasette 插件（Datasette 圣诞倒数第 25 天）我使用 datasette-plugin cookiecutter 模板、GitHub Actions 和一点点……来构建和发布新 Datasette 插件的完整流程…",
+          "published": "2026-12-25T11:31:54.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "ideas",
+      "label": "💭 观点与深度",
+      "items": [
+        {
+          "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+          "titleZh": "Google 如何使用 ADK 和 MCP 构建数据中心供应链 AI 平台",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-25T17:35:19.000Z",
+          "points": 64,
+          "discussion": "https://news.ycombinator.com/item?id=51051727"
+        }
+      ]
+    }
+  ],
+  "markdown": "# 📰 AI 日报 · 2026-12-26\n\n> 18 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 14 条已译\n\n## 🚀 模型与产品发布\n\n**1. Anthropic员工证实了Opus 5.6对规则和防护措施的过度谨慎**\n\nAnthropic employee confirms Opus 5.6's paranoia about rules and guardrails · Hacker News · 11 小时前 · ▲313 · [原文](<https://twitter.com/_sholtodouglas/status/2136543791209455758>)\n\n**2. 询问HN：Anthropic是否使用选择退出的Claude跟踪来构建强化学习（RL）环境？**\n\nAsk HN: Does Anthropic use opted-out Claude traces to build RL environments? · Hacker News · 15 小时前 · ▲288 · [原文](<https://news.ycombinator.com/item?id=51050528>)\n\n_只需通读Anthropic的隐私政策https://www.anthropic.com/legal/privacy第10条说明了我的输入和输出：为了改进服务和开展研究（不包括模型训练）第2条说明：…_\n\n**3. Claude Opus 5.6 在人工智能分析指数中排名第一**\n\nClaude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index · Hacker News · 5 小时前 · ▲80 · [原文](<https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6>)\n\n**4. Show HN：Kiri-具备SSH、GB文件和实时Markdown预览功能的macOS文本编辑器**\n\nShow HN: Kiri - macOS text editor with SSH, GB files, and live Markdown preview · Hacker News · 14 小时前 · ▲56 · [原文](<https://github.com/ErikHellman/kiri/>)\n\n_我想要一款轻量级的文本编辑器，能够满足我在各种项目中进行小规模编辑的需求。这不是一个替代 IDE 的工具，而是一个让我能够阅读各种文件并进行编辑的编辑器。…_\n\n**5. 美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国 - RFI**\n\nGoogle 新闻中文 · 9 小时前 · [原文](<https://news.google.com/rss/articles/CBMivgNBVV95cUxOdkFmQVhYV0hJdUNEMFFBck5pUVV3WXJVMjgzdDRKY1c3U0ktajR0NnJYalNESG84RGJxNGh6Q3JYN0gyZzg5N21zc2xxV254OUQ2a04tTE4yMUlTX3hoY0dKbUpadnBjSldZUlZiZkNIYU9wcHF0TlRGZDBsYmtiMzlMeGJNUi1PWWd1S2lQdVROVVlMSFRCVFBVNUtzVWptOWs1MVVDSlpGWFVwN3JiTUtobTVZWnBuOTJ6TDVhcV9Fdmk0MUtxWVU5clA3WXdxOTZ5eTdjbkF3UUN2NDZwNF8wMTBHNnhlQ1pSaXBKOTRDdWo3TmdFYko0VWE1ZGhKWlNjakhqSmdLTWk5X0RiTC01SUVEcUVfeVNpa1BoTm5hR3ZYT09TdmZDZkVvMUM2b180YWNFcHFGWUFhVlN4N3hvcWx5bTZXcGFLc3VQalNGSkV4U0pCWmJ3Y0lya1V1OFE2UkFjT1VsYlZBU1ItYzduRUQteTFfcWdCOTY4Z2l3am5ZbVR3ZEZsbUpESGtXekVoV1NLbWtUQlpiQTJCWHhqY0ViNXF3NGx1Mk15NzlQVTdUMTdlcloyRWs5Zw?oc=5>)\n\n_美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国 RFI_\n\n## 🏢 公司与行业动向\n\n**1. 2026年是人工智能减速成为现实的一年**\n\n2026 was the year AI pace-quitting became a thing · TechCrunch AI · 7 小时前 · [原文](<https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/>)\n\n_别再谈论愤怒辞职了——人工智能研究人员正在因为担心发展速度超过安全速度而纷纷辞职，这进一步推动了对监管的呼声，而监管可能会在2027年及以后重塑通往超级智能的竞赛。_\n\n**2. 《Artificial》将OpenAI的起源故事变为惊悚片——NPR**\n\n'Artificial' makes the OpenAI origin story into a thriller - NPR · Google News · 8 小时前 · [原文](<https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0tWM042cDd5V3RVMHgzay00bVpOVllxQ2M2LTlRaXpHUFJnVUdXei1YeWRZUnJUeHBWQjZ2VDF6OWhINk1abFpZMVNKQVE5OWhJdXJfN3NOSXA4bkczTWU0NklhX0VTaFJsbGpremxDTlIzM0xESlV4LVZkVUZwcWhtdGMxTGdtdmVuY0wzM19FQXpQNDJoV1p2TDZvY0EwVGhz?oc=5>)\n\n_《人工智能》将OpenAI的起源故事改编成惊悚片 NPR_\n\n**3. 广东将推动200个传统本科专业智能化升级 - 新浪网**\n\nGoogle 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMickFVX3lxTE5PYVFmeDNpMEhZcXVDV1Z0aHRXeWtGbDJ3eEVnbGtSU3F1TlFPblJDZlRJV1lEaUQtT0IxdG1FSHltelVYVFZVSExSdWJkbjBZVGZmOEhhNV8xakJxVU5jTW1SM2M1UDFDZWFBb0pPN2d4QQ?oc=5>)\n\n_广东将推动200个传统本科专业智能化升级 新浪网_\n\n**4. 教宗方济各在圣诞致辞《致罗马城与普世》中对人工智能的风险敲响了警钟-WUSA9**\n\nPope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urbi et Orbi - WUSA9 · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiqgJBVV95cUxPX2R2MUNvYWU1X3BsSENfQ0ZLNnZfQ0U1NXhjcFJQSzlPZU9jLUdJd0pBUlhoV0FMMkFGeEpMdk8zejJwYWJERWF4LWF2UGJ2Y3dsbnVaWUpENVhVMlBha1JWZTA5M2toamlOWV9CVUdOOVE3QzU3WFJMTzM4UUFOek8wODFOZlpyRUdxdVJ4R0Z0d1RmNzNzQ0l6N3YteVhuNE9pMEsyNW5FNVFXekJnNG5hMWVqU2MzdWlxNHJ0Q3pKS0gweGRFT1VWN1l5NWd4NkJDRy1Fc2ZoMDZDeGxNNHdhZ3VtcDhYVVZPUmxHZnJhZE5RbXp4RHJYSF92SEpPUE1ZcjJ4TGxRVFJaUVZvV2drMWpTdGNGQTlFczhHcFpEYjRpUDBUVXVn?oc=5>)\n\n_教宗利奥十四世在圣诞致辞《致罗马城与普世》中就人工智能的风险敲响了警钟 WUSA9_\n\n**5. 切实加强我省人工智能教育 - 湖南省人民政府**\n\nGoogle 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiggFBVV95cUxNTlhqeUtSQkl3RG1RYVdqeThTRGtRdXpXUDlxd3BuR2oyZFlvbjNYUkdHVjBmdC0yRm9wc3dnYVlfRHNVRGZSbVV1TWJHeGhNWDhKRXpXZlpOQWlhVmo0TVZubEM2TmVNeFM0Sl9oM2hqYlZUbmpfMWMtbTBLUFFuUGd3?oc=5>)\n\n_切实加强我省人工智能教育 湖南省人民政府_\n\n**6. 国家数据局：深化数据要素赋能人工智能创新发展 - 21财经**\n\nGoogle 新闻中文 · 4 小时前 · [原文](<https://news.google.com/rss/articles/CBMijAFBVV95cUxQYUs0d0NRZHFpZ1VqRFF1TWFxU3ZQdmJRY3JtOV8tWHNmRm91ektEUHFZRjZjc0tmT0QxU1Awam02U1lqandVTjRlSF94RENOdzBMNk5xLTJXeG9UU3FsR1NSVTRNSWNURnR4NVYydE13YVM4Rk9WV0dTakNVQ0NXa0RYU0tMa2RDdVdOTw?oc=5>)\n\n_国家数据局：深化数据要素赋能人工智能创新发展 21财经_\n\n## 🛠 工程与开源工具\n\n**1. Bash 是编码代理所需的唯一工具**\n\nBash is the only tool a coding agent needs · Hacker News · 6 小时前 · ▲93 · [原文](<https://ytimesy.com/blog/bash-only>)\n\n**2. 推理合作**\n\nInference Cooperative · Hacker News · 15 小时前 · ▲339 · [原文](<https://docs.inference.coop/>)\n\n**3. 人工智能是一种反工具**\n\nAI Is an Anti-Tool · Hacker News · 15 小时前 · ▲58 · [原文](<https://jairajdevadiga.com/ai-is-an-anti-tool/>)\n\n**4. 引用肖尔托·道格拉斯的话，Anthropic**\n\nQuoting Sholto Douglas, Anthropic · Simon Willison · 2 小时前 · [原文](<https://simonwillison.net/2026/Dec/26/sholto-douglas/>)\n\n_5.6 存在尖锐问题——它是目前最智能的模型，但它对规则、法律和防护措施过于敏感。这种执念是我们内部生产力受阻的最大原因（见图 2）——我们…_\n\n**5. 鹈鹕铜管乐队圣诞颂歌**\n\nPelican brass band Christmas carols · Simon Willison · 15 小时前 · [原文](<https://simonwillison.net/2026/Dec/25/pelican-brass-band/>)\n\n_为了庆祝圣诞节，我让Claude（Opus 5.6）创作了这个动画场景：一支鹈鹕铜管乐队为一群舔着棒棒糖的海豹观众演奏经典的圣诞颂歌。别错过藏在……里的鹈鹕歌后。…_\n\n**6. 我如何构建和发布 Datasette 插件（Datasette 圣诞倒数第 25 天）**\n\nHow I build and release Datasette plugins (Datasette Advent Day 25) · Simon Willison · 19 小时前 · [原文](<https://simonwillison.net/2026/Dec/25/building-datasette-plugins/>)\n\n_我如何构建和发布 Datasette 插件（Datasette 圣诞倒数第 25 天）我使用 datasette-plugin cookiecutter 模板、GitHub Actions 和一点点……来构建和发布新 Datasette 插件的完整流程…_\n\n## 💭 观点与深度\n\n**1. Google 如何使用 ADK 和 MCP 构建数据中心供应链 AI 平台**\n\nHow Google builds a data center supply chain AI platform with ADK and MCP · Hacker News · 13 小时前 · ▲64 · [原文](<https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/>)\n"
+}

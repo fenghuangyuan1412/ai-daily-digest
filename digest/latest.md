@@ -1,137 +1,107 @@
-# 📰 AI 日报 · 2026-12-25
+# 📰 AI 日报 · 2026-12-26
 
-> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 18 条已译
+> 18 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 14 条已译
 
 ## 🚀 模型与产品发布
 
-**1. 热门待办事项应用程序 Things 现在可与 ChatGPT 和 Claude 配合使用**
+**1. Anthropic员工证实了Opus 5.6对规则和防护措施的过度谨慎**
 
-Popular to-do app Things now works with ChatGPT and Claude · TechCrunch AI · 16 小时前 · [原文](<https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/>)
+Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails · Hacker News · 11 小时前 · ▲313 · [原文](<https://twitter.com/_sholtodouglas/status/2136543791209455758>)
 
-_用户现在可以要求自己喜爱的 AI 助手在 Things 中创建待办事项、组织项目和管理日程安排。_
+**2. 询问HN：Anthropic是否使用选择退出的Claude跟踪来构建强化学习（RL）环境？**
 
-**2. 以场景开放牵引技术迭代 四川省人工智能产业应用场景发布对接大会（绵阳）举行 - 每日经济新闻**
+Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? · Hacker News · 15 小时前 · ▲288 · [原文](<https://news.ycombinator.com/item?id=51050528>)
 
-Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPZHRQbHBVZ3g1d01pQ1pXcDhRRXRVV3JuUFRJWkdHNGZaVkdSU19jcGt3OUhGc0dlaWVOak9pTW84S1hvVEMycDVrbkN5SVZlWVdNcURELVNIUjlhdnV0TzlFUXYyZw?oc=5>)
+_只需通读Anthropic的隐私政策https://www.anthropic.com/legal/privacy第10条说明了我的输入和输出：为了改进服务和开展研究（不包括模型训练）第2条说明：…_
 
-_以场景开放牵引技术迭代 四川省人工智能产业应用场景发布对接大会（绵阳）举行 每日经济新闻_
+**3. Claude Opus 5.6 在人工智能分析指数中排名第一**
 
-## 🔬 研究前沿
+Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index · Hacker News · 5 小时前 · ▲80 · [原文](<https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6>)
 
-**1. 语言模型代理可以从 DNA 和蛋白质模型的权重中推断出什么**
+**4. Show HN：Kiri-具备SSH、GB文件和实时Markdown预览功能的macOS文本编辑器**
 
-What Language Model Agents Can Infer from the Weights of DNA and Protein Models · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39780>)
+Show HN: Kiri - macOS text editor with SSH, GB files, and live Markdown preview · Hacker News · 14 小时前 · ▲56 · [原文](<https://github.com/ErikHellman/kiri/>)
 
-_最近的研究报告称，语言模型代理可以直接从神经网络的权重推断其属性。对于生物序列模型，我们通常关心的是模型从其训练数据中学到了什么，…_
+_我想要一款轻量级的文本编辑器，能够满足我在各种项目中进行小规模编辑的需求。这不是一个替代 IDE 的工具，而是一个让我能够阅读各种文件并进行编辑的编辑器。…_
 
-**2. 安全的自动化研究**
+**5. 美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国 - RFI**
 
-Safe Automated Research · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39815>)
+Google 新闻中文 · 9 小时前 · [原文](<https://news.google.com/rss/articles/CBMivgNBVV95cUxOdkFmQVhYV0hJdUNEMFFBck5pUVV3WXJVMjgzdDRKY1c3U0ktajR0NnJYalNESG84RGJxNGh6Q3JYN0gyZzg5N21zc2xxV254OUQ2a04tTE4yMUlTX3hoY0dKbUpadnBjSldZUlZiZkNIYU9wcHF0TlRGZDBsYmtiMzlMeGJNUi1PWWd1S2lQdVROVVlMSFRCVFBVNUtzVWptOWs1MVVDSlpGWFVwN3JiTUtobTVZWnBuOTJ6TDVhcV9Fdmk0MUtxWVU5clA3WXdxOTZ5eTdjbkF3UUN2NDZwNF8wMTBHNnhlQ1pSaXBKOTRDdWo3TmdFYko0VWE1ZGhKWlNjakhqSmdLTWk5X0RiTC01SUVEcUVfeVNpa1BoTm5hR3ZYT09TdmZDZkVvMUM2b180YWNFcHFGWUFhVlN4N3hvcWx5bTZXcGFLc3VQalNGSkV4U0pCWmJ3Y0lya1V1OFE2UkFjT1VsYlZBU1ItYzduRUQteTFfcWdCOTY4Z2l3am5ZbVR3ZEZsbUpESGtXekVoV1NLbWtUQlpiQTJCWHhqY0ViNXF3NGx1Mk15NzlQVTdUMTdlcloyRWs5Zw?oc=5>)
 
-_随着人工智能系统在推理和解决问题方面接近人类水平的能力，我们面临着一个前所未有的机会：对齐研究的自动化。本论文从……的角度重新阐述了超级对齐问题…_
-
-**3. 纳米医学基础模型的设计与分析**
-
-Design and Analysis of Nano Medical Foundation Models · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39824>)
-
-_本研究提出了一种可重复的工作流程，用于从头开始设计和分析用于医学问答 (QA) 的参数少于 1 亿的纯解码器语言模型 (LM)。该工作流程集成了合成…_
-
-**4. 针对移动船舶滚动卫星排程的增量观测机会生成**
-
-Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39826>)
-
-_针对移动船舶的滚动时域卫星调度需要随着自动识别系统（AIS）报告和成像请求的变化而更新观测机会。…_
-
-**5. 可扩展性定律能否外推？反向性能曲线的跨域基准**
-
-Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39836>)
-
-_在不同学科中，可扩展性定律以不同的名称出现，从Amdahl定律到群机器人学中的干扰模型。这些传统在很大程度上仍然是相互割裂的，特别是在最优解之后…_
-
-**6. MateriAl：用于短纤维增强复合材料的虚拟表征工程师**
-
-MateriAl: A virtual characterization engineer for short fiber-reinforced composites · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.39837>)
-
-_复合材料界正在日益探索由大型语言模型辅助的知识检索和代理模拟，但其大部分数据都受ITAR/EAR的约束，这限制了基于云的模型的使用。我们…_
+_美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国 RFI_
 
 ## 🏢 公司与行业动向
 
-**1. 为OpenAI的反资本主义诗人AI代理辩护**
+**1. 2026年是人工智能减速成为现实的一年**
 
-In defense of OpenAI’s anti-capitalist poet AI agents · TechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/>)
+2026 was the year AI pace-quitting became a thing · TechCrunch AI · 7 小时前 · [原文](<https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/>)
 
-_这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于工作和资本之上而感到高兴。_
+_别再谈论愤怒辞职了——人工智能研究人员正在因为担心发展速度超过安全速度而纷纷辞职，这进一步推动了对监管的呼声，而监管可能会在2027年及以后重塑通往超级智能的竞赛。_
 
-**2. 《人工智能》影评：由萨姆·阿尔特曼和OpenAI主演的真实戏剧-《华尔街日报》**
+**2. 《Artificial》将OpenAI的起源故事变为惊悚片——NPR**
 
-‘Artificial’ Review: Real Drama With Sam Altman and OpenAI” - WSJ · Google News · 10 小时前 · [原文](<https://news.google.com/rss/articles/CBMic0FVX3lxTFB6b1hFX2lTeFlDWk9KUXh2dWhPS1p3N3c1RlhfMi1ZLXQ1Wlk2aHJzOHhEYm9lNDZWLUl2VmF6ZHJLTVB5YVNyMVdGTW5zY2JkbWdTYkFmb2FlQmE5UTlTcnFKbFpOc0d1Qm1fRF9RUjJGSjQ?oc=5>)
+'Artificial' makes the OpenAI origin story into a thriller - NPR · Google News · 8 小时前 · [原文](<https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0tWM042cDd5V3RVMHgzay00bVpOVllxQ2M2LTlRaXpHUFJnVUdXei1YeWRZUnJUeHBWQjZ2VDF6OWhINk1abFpZMVNKQVE5OWhJdXJfN3NOSXA4bkczTWU0NklhX0VTaFJsbGpremxDTlIzM0xESlV4LVZkVUZwcWhtdGMxTGdtdmVuY0wzM19FQXpQNDJoV1p2TDZvY0EwVGhz?oc=5>)
 
-_《“人工智能”影评：由萨姆·阿尔特曼和OpenAI主演的真实戏剧》华尔街日报_
+_《人工智能》将OpenAI的起源故事改编成惊悚片 NPR_
 
-**3. 上海试水用AI挖潜服务消费 - 新浪网**
+**3. 广东将推动200个传统本科专业智能化升级 - 新浪网**
 
-Google 新闻中文 · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMif0FVX3lxTE9QTk5ORWdrX0tLZFlVWlNOUjNSRnlIRFFJWXEwQ1ViNHVKSDlrZlA4eVE3bnpPM1FEVkZGOVdla01hb1NBaGJCeGlvc1JRVFNDV0NuZnpVTzI5QzdWXzhkbUsxUnVvZE82dGlfZ1V1aUlYdWZBYWtibG1uNFI2X00?oc=5>)
+Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMickFVX3lxTE5PYVFmeDNpMEhZcXVDV1Z0aHRXeWtGbDJ3eEVnbGtSU3F1TlFPblJDZlRJV1lEaUQtT0IxdG1FSHltelVYVFZVSExSdWJkbjBZVGZmOEhhNV8xakJxVU5jTW1SM2M1UDFDZWFBb0pPN2d4QQ?oc=5>)
 
-_上海试水用AI挖潜服务消费 新浪网_
+_广东将推动200个传统本科专业智能化升级 新浪网_
 
-**4. 密歇根州在企业人工智能采用方面的排名——《底特律新闻》**
+**4. 教宗方济各在圣诞致辞《致罗马城与普世》中对人工智能的风险敲响了警钟-WUSA9**
 
-Where Michigan ranks in business AI adoption - The Detroit News · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2tObWFBNUpIalh0Sk9xcWhmNDlwLW10bkwxbW5YX0pscmYxRWRKU1NXNDdmR2VoTlNDbU9KWUxBNTJEQTROWl9DMmMzdEJHU0xoVTAtdVltTmgtaDVOMFhVSlNUT2ZMTHBuZ1M3cWtfT3NxV3dsS1ViS2RqR1d4ZmhIbUU2bWVTQnd4aFRRd3JERFZWOWt2dHNFTnhyUnotU3piZFdWRUJLZlN2bkZvMEdNcU1QcFhqYzBOZ1ZyRVlQa0ZtdldVYm5rY0FRdw?oc=5>)
+Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urbi et Orbi - WUSA9 · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiqgJBVV95cUxPX2R2MUNvYWU1X3BsSENfQ0ZLNnZfQ0U1NXhjcFJQSzlPZU9jLUdJd0pBUlhoV0FMMkFGeEpMdk8zejJwYWJERWF4LWF2UGJ2Y3dsbnVaWUpENVhVMlBha1JWZTA5M2toamlOWV9CVUdOOVE3QzU3WFJMTzM4UUFOek8wODFOZlpyRUdxdVJ4R0Z0d1RmNzNzQ0l6N3YteVhuNE9pMEsyNW5FNVFXekJnNG5hMWVqU2MzdWlxNHJ0Q3pKS0gweGRFT1VWN1l5NWd4NkJDRy1Fc2ZoMDZDeGxNNHdhZ3VtcDhYVVZPUmxHZnJhZE5RbXp4RHJYSF92SEpPUE1ZcjJ4TGxRVFJaUVZvV2drMWpTdGNGQTlFczhHcFpEYjRpUDBUVXVn?oc=5>)
 
-_密歇根州在企业人工智能采用方面的排名《底特律新闻报》_
+_教宗利奥十四世在圣诞致辞《致罗马城与普世》中就人工智能的风险敲响了警钟 WUSA9_
 
-**5. 大模型上车，深水区比拼集成力 - 上观**
+**5. 切实加强我省人工智能教育 - 湖南省人民政府**
 
-Google 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiWkFVX3lxTE50WmJKMGlzQUNrdWMtbkcyS3BKc21vcHY3MS0tTFJvU1ZjTjBWY0Q0cUgtNDhjcDFPTkUyRElLTkhBbVo0eDl0UE04X1JZNFJZdHNVTkZjVUtGZw?oc=5>)
+Google 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiggFBVV95cUxNTlhqeUtSQkl3RG1RYVdqeThTRGtRdXpXUDlxd3BuR2oyZFlvbjNYUkdHVjBmdC0yRm9wc3dnYVlfRHNVRGZSbVV1TWJHeGhNWDhKRXpXZlpOQWlhVmo0TVZubEM2TmVNeFM0Sl9oM2hqYlZUbmpfMWMtbTBLUFFuUGd3?oc=5>)
 
-_大模型上车，深水区比拼集成力 上观_
+_切实加强我省人工智能教育 湖南省人民政府_
 
-**6. 2026年高效使用AI大模型：规避风险与成本控制指南 - Baidu AI Cloud**
+**6. 国家数据局：深化数据要素赋能人工智能创新发展 - 21财经**
 
-Google 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nZkpzODdCTGVtbnRfZU4yX3o2cUwtVU9XcTdkU2dyV0dFQnJQaElUWWhpLTZiSDdVb2FNY1NhLUdFdXEySVQ4Zi01Y0NhTkxYaW04a25STVIyZ3c?oc=5>)
+Google 新闻中文 · 4 小时前 · [原文](<https://news.google.com/rss/articles/CBMijAFBVV95cUxQYUs0d0NRZHFpZ1VqRFF1TWFxU3ZQdmJRY3JtOV8tWHNmRm91ektEUHFZRjZjc0tmT0QxU1Awam02U1lqandVTjRlSF94RENOdzBMNk5xLTJXeG9UU3FsR1NSVTRNSWNURnR4NVYydE13YVM4Rk9WV0dTakNVQ0NXa0RYU0tMa2RDdVdOTw?oc=5>)
 
-_2026年高效使用AI大模型：规避风险与成本控制指南 Baidu AI Cloud_
+_国家数据局：深化数据要素赋能人工智能创新发展 21财经_
 
 ## 🛠 工程与开源工具
 
-**1. OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐**
+**1. Bash 是编码代理所需的唯一工具**
 
-OpenAI Codex now refuses to compose original music via MIDI, notation, and code · Hacker News · 11 小时前 · ▲478 · [原文](<https://github.com/openai/codex/issues/70477>)
+Bash is the only tool a coding agent needs · Hacker News · 6 小时前 · ▲93 · [原文](<https://ytimesy.com/blog/bash-only>)
 
-**2. Anthropic 收取了 265.62 美元，48 小时后将我的账户锁定，并拒绝退款 [pdf]**
+**2. 推理合作**
 
-Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf] · Hacker News · 9 小时前 · ▲102 · [原文](<https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf>)
+Inference Cooperative · Hacker News · 15 小时前 · ▲339 · [原文](<https://docs.inference.coop/>)
 
-**3. OpenAI 已禁止在 Codex 中创作音乐**
+**3. 人工智能是一种反工具**
 
-OpenAI has banned composing music in Codex · Hacker News · 18 小时前 · ▲345 · [原文](<https://www.reddit.com/r/codex/s/Tgrc4tzo4a>)
+AI Is an Anti-Tool · Hacker News · 15 小时前 · ▲58 · [原文](<https://jairajdevadiga.com/ai-is-an-anti-tool/>)
 
-**4. Meta 打造了一个由人工智能广告地狱构成的循环死网**
+**4. 引用肖尔托·道格拉斯的话，Anthropic**
 
-Meta Has Created a Circular Dead Internet of AI Advertising Hell · Hacker News · 14 小时前 · ▲68 · [原文](<https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/>)
+Quoting Sholto Douglas, Anthropic · Simon Willison · 2 小时前 · [原文](<https://simonwillison.net/2026/Dec/26/sholto-douglas/>)
 
-**5. 告诉HN：圣诞快乐**
+_5.6 存在尖锐问题——它是目前最智能的模型，但它对规则、法律和防护措施过于敏感。这种执念是我们内部生产力受阻的最大原因（见图 2）——我们…_
 
-Tell HN: Merry Christmas · Hacker News · 10 小时前 · ▲125 · [原文](<https://news.ycombinator.com/item?id=51042923>)
+**5. 鹈鹕铜管乐队圣诞颂歌**
 
-_如果您像我一样身处世界的某些地方，那么圣诞节就要来了！如果说有什么时候适合“亲近大自然”（或者甚至是一棵真正的圣诞树），那就是现在。这真是一年疯狂的年份。无论我们个人…_
+Pelican brass band Christmas carols · Simon Willison · 15 小时前 · [原文](<https://simonwillison.net/2026/Dec/25/pelican-brass-band/>)
 
-**6. 问HN：租赁配备M5 Ultra和256GB内存的Apple Studio是最好的AI订阅方式吗？**
+_为了庆祝圣诞节，我让Claude（Opus 5.6）创作了这个动画场景：一支鹈鹕铜管乐队为一群舔着棒棒糖的海豹观众演奏经典的圣诞颂歌。别错过藏在……里的鹈鹕歌后。…_
 
-Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription? · Hacker News · 15 小时前 · ▲127 · [原文](<https://news.ycombinator.com/item?id=51039208>)
+**6. 我如何构建和发布 Datasette 插件（Datasette 圣诞倒数第 25 天）**
 
-_原谅我在这里提出一个愚蠢的问题，但我过去几天一直被这个问题困扰，所以我希望有人能劝我不要做出愚蠢的消费决定。标题中的配置售价为 10,799.00 美元，您也可以选择租赁。…_
+How I build and release Datasette plugins (Datasette Advent Day 25) · Simon Willison · 19 小时前 · [原文](<https://simonwillison.net/2026/Dec/25/building-datasette-plugins/>)
+
+_我如何构建和发布 Datasette 插件（Datasette 圣诞倒数第 25 天）我使用 datasette-plugin cookiecutter 模板、GitHub Actions 和一点点……来构建和发布新 Datasette 插件的完整流程…_
 
 ## 💭 观点与深度
 
-**1. 为什么今年科技让我们感到抓狂**
+**1. Google 如何使用 ADK 和 MCP 构建数据中心供应链 AI 平台**
 
-Why tech made us feel insane this year · TechCrunch AI · 15 小时前 · [原文](<https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/>)
-
-_科技行业的怪诞之处正逐年变得不那么有趣，尤其是随着人工智能在离线领域变得越来越普遍。_
-
-**2. 人工智能正在给人们带来极端的未来冲击**
-
-AI is giving people an extreme case of future shock · MIT Tech Review · 21 小时前 · [原文](<https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/>)
-
-_去年8月，约翰斯·霍普金斯大学历史学教授路易斯·海曼（Louis Hyman）在马里兰州大洋城的沙滩上与儿子玩耍。在Hyman休息并享受美好时光时，Anthropic的AI软件…_
+How Google builds a data center supply chain AI platform with ADK and MCP · Hacker News · 13 小时前 · ▲64 · [原文](<https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/>)
