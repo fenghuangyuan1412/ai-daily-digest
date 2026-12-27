@@ -1,74 +1,56 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T06:52:26.940Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T06:44:24.141Z",
   "windowHours": 36,
   "sourcesTotal": 13,
   "sourcesOk": 13,
   "sourcesFailed": [],
-  "itemCount": 18,
-  "translatedCount": 14,
+  "itemCount": 19,
+  "translatedCount": 15,
   "sections": [
     {
       "key": "model",
       "label": "🚀 模型与产品发布",
       "items": [
         {
-          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-          "titleZh": "Anthropic员工证实了Opus 5.6对规则和防护措施的过度谨慎",
-          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-          "source": "Hacker News",
-          "alsoOn": [],
-          "summary": "",
-          "summaryZh": "",
-          "published": "2026-12-25T19:58:31.000Z",
-          "points": 313,
-          "discussion": "https://news.ycombinator.com/item?id=51053188"
-        },
-        {
-          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "titleZh": "询问HN：Anthropic是否使用选择退出的Claude跟踪来构建强化学习（RL）环境？",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "Hacker News",
-          "alsoOn": [],
-          "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions.",
-          "summaryZh": "只需通读Anthropic的隐私政策https://www.anthropic.com/legal/privacy第10条说明了我的输入和输出：为了改进服务和开展研究（不包括模型训练）第2条说明：…",
-          "published": "2026-12-25T15:34:21.000Z",
-          "points": 288,
-          "discussion": "https://news.ycombinator.com/item?id=51050528"
-        },
-        {
-          "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "titleZh": "Claude Opus 5.6 在人工智能分析指数中排名第一",
-          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-          "source": "Hacker News",
-          "alsoOn": [],
-          "summary": "",
-          "summaryZh": "",
-          "published": "2026-12-26T01:55:21.000Z",
-          "points": 80,
-          "discussion": "https://news.ycombinator.com/item?id=51056347"
-        },
-        {
-          "title": "Show HN: Kiri - macOS text editor with SSH, GB files, and live Markdown preview",
-          "titleZh": "Show HN：Kiri-具备SSH、GB文件和实时Markdown预览功能的macOS文本编辑器",
-          "url": "https://github.com/ErikHellman/kiri/",
-          "source": "Hacker News",
-          "alsoOn": [],
-          "summary": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary. I created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my MacBook M1. It is macOS 26+ only, as I wanted an editor with a great native feel. Free and open source. Let me know what you think and if there's a feature you think is missing.",
-          "summaryZh": "我想要一款轻量级的文本编辑器，能够满足我在各种项目中进行小规模编辑的需求。这不是一个替代 IDE 的工具，而是一个让我能够阅读各种文件并进行编辑的编辑器。…",
-          "published": "2026-12-25T17:15:56.000Z",
-          "points": 56,
-          "discussion": "https://news.ycombinator.com/item?id=51051509"
-        },
-        {
-          "title": "美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国 - RFI",
+          "title": "2026第九届江苏人工智能大会暨盐城人工智能场景发布会在盐开幕 - 盐城要闻",
           "titleZh": "",
-          "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOdkFmQVhYV0hJdUNEMFFBck5pUVV3WXJVMjgzdDRKY1c3U0ktajR0NnJYalNESG84RGJxNGh6Q3JYN0gyZzg5N21zc2xxV254OUQ2a04tTE4yMUlTX3hoY0dKbUpadnBjSldZUlZiZkNIYU9wcHF0TlRGZDBsYmtiMzlMeGJNUi1PWWd1S2lQdVROVVlMSFRCVFBVNUtzVWptOWs1MVVDSlpGWFVwN3JiTUtobTVZWnBuOTJ6TDVhcV9Fdmk0MUtxWVU5clA3WXdxOTZ5eTdjbkF3UUN2NDZwNF8wMTBHNnhlQ1pSaXBKOTRDdWo3TmdFYko0VWE1ZGhKWlNjakhqSmdLTWk5X0RiTC01SUVEcUVfeVNpa1BoTm5hR3ZYT09TdmZDZkVvMUM2b180YWNFcHFGWUFhVlN4N3hvcWx5bTZXcGFLc3VQalNGSkV4U0pCWmJ3Y0lya1V1OFE2UkFjT1VsYlZBU1ItYzduRUQteTFfcWdCOTY4Z2l3am5ZbVR3ZEZsbUpESGtXekVoV1NLbWtUQlpiQTJCWHhqY0ViNXF3NGx1Mk15NzlQVTdUMTdlcloyRWs5Zw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Lbl8tS1dLdFVGZXRkLWhQa3UtaFJ4ZFlmUWpycUFYZ2VPMHlwX09Db1cxUzNnelFzY0lPSU5QU0FfdC1zalNjMi1sVGxpTEJWYTZFUDJvUDlsMEpYektvVw?oc=5",
           "source": "Google 新闻中文",
           "alsoOn": [],
-          "summary": "美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国 RFI",
+          "summary": "2026第九届江苏人工智能大会暨盐城人工智能场景发布会在盐开幕 盐城要闻",
           "summaryZh": "",
-          "published": "2026-12-25T21:35:40.000Z",
+          "published": "2026-12-27T06:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "🔬 研究前沿",
+      "items": [
+        {
+          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+          "titleZh": "超级智能 1：7290 万参数的 SOTA 前沿推理语言模型",
+          "url": "https://github.com/CyberTofue/Superintelligence-1",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-26T15:29:30.000Z",
+          "points": 229,
+          "discussion": "https://news.ycombinator.com/item?id=51062125"
+        },
+        {
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "titleZh": "研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+          "summaryZh": "一项新研究表明，虽然人工智能聊天机器人第一次被问到时可以提供可靠的医疗建议，但它们在面对用户抵制时往往会放弃这些建议。",
+          "published": "2026-12-26T18:25:12.000Z",
           "points": 0,
           "discussion": ""
         }
@@ -79,74 +61,74 @@
       "label": "🏢 公司与行业动向",
       "items": [
         {
-          "title": "2026 was the year AI pace-quitting became a thing",
-          "titleZh": "2026年是人工智能减速成为现实的一年",
-          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "titleZh": "据报道，朝鲜的加密货币黑客攻击由人工智能和社交工程提供支持",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
           "source": "TechCrunch AI",
           "alsoOn": [],
-          "summary": "Forget rage-quitting - AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-          "summaryZh": "别再谈论愤怒辞职了——人工智能研究人员正在因为担心发展速度超过安全速度而纷纷辞职，这进一步推动了对监管的呼声，而监管可能会在2027年及以后重塑通往超级智能的竞赛。",
-          "published": "2026-12-25T23:25:29.000Z",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+          "summaryZh": "据报道，早在今年秋天发生导致币安暂停提款数日的63亿美元黑客攻击事件之前，朝鲜黑客就已经侵入了该加密货币交易所至少五名员工的电脑。",
+          "published": "2026-12-26T21:30:32.000Z",
           "points": 0,
           "discussion": ""
         },
         {
-          "title": "'Artificial' makes the OpenAI origin story into a thriller - NPR",
-          "titleZh": "《Artificial》将OpenAI的起源故事变为惊悚片——NPR",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0tWM042cDd5V3RVMHgzay00bVpOVllxQ2M2LTlRaXpHUFJnVUdXei1YeWRZUnJUeHBWQjZ2VDF6OWhINk1abFpZMVNKQVE5OWhJdXJfN3NOSXA4bkczTWU0NklhX0VTaFJsbGpremxDTlIzM0xESlV4LVZkVUZwcWhtdGMxTGdtdmVuY0wzM19FQXpQNDJoV1p2TDZvY0EwVGhz?oc=5",
+          "title": "广东启动“人工智能训练师紧缺人才培训计划”通知，最高补贴3120元，门槛放宽至16岁，符合条件均可报考 - 新浪网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IZ25yS0FteUpCWVAzLW1BWDRHNUVzcjlEdXZib255MTBfemY0dloyMzFUbTM0YnVVaV9SUm9ub2ZGeUNoQXdqZ1ptM04yb2M5RFRNNGdqNDljNUlRM0hiMFFXa2QzanRkWXlKYl9iZ2tTUQ?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "广东启动“人工智能训练师紧缺人才培训计划”通知，最高补贴3120元，门槛放宽至16岁，符合条件均可报考 新浪网",
+          "summaryZh": "",
+          "published": "2026-12-27T06:17:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "FILE PHOTO: Illustration shows the words \"AI Artificial Intelligence\" and a keyboard - The Daily News | Texas' Oldest Newspaper",
+          "titleZh": "资料照片：插图显示“AI人工智能”字样和一个键盘——《每日新闻》|得克萨斯州历史最悠久的报纸",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQml5U1h5cG9jdnpHV214UmxCMGdLbEJFaXNSZEEyMTJUWmdkYnJPc3NEb2ZDVDYzeW9NZGZlaFE4c3cyNGRUR2ZOWVppOGtiaXpGVVZvUjZPRlZsYTY5ZTBab1lqdGpBX21vdjhkMG1xbjJIUGhDaWhLb0lNWEpnMXFrRXppdTNSeEI1d2J1RWpRUm13R19SajN3U1U5R3hVVVlWcFZraENZREh2OVdIUVZWV2h2dkpGTnZvQnJ2YjFYODZNLW1TQllLc3BPQzFLTmlYZUJ4bTZYS09LbGhOLWF4TlR2SHdac1ROOTJMaXJkaUFGelhHalFLOS10VXhYbnN6UkdPTQ?oc=5",
           "source": "Google News",
           "alsoOn": [],
-          "summary": "'Artificial' makes the OpenAI origin story into a thriller NPR",
-          "summaryZh": "《人工智能》将OpenAI的起源故事改编成惊悚片 NPR",
-          "published": "2026-12-25T23:11:35.000Z",
+          "summary": "FILE PHOTO: Illustration shows the words \"AI Artificial Intelligence\" and a keyboard The Daily News | Texas' Oldest Newspaper",
+          "summaryZh": "资料照片：插图显示“AI人工智能”字样和一个键盘《每日新闻》|得克萨斯州历史最悠久的报纸",
+          "published": "2026-12-27T06:01:35.000Z",
           "points": 0,
           "discussion": ""
         },
         {
-          "title": "广东将推动200个传统本科专业智能化升级 - 新浪网",
-          "titleZh": "",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PYVFmeDNpMEhZcXVDV1Z0aHRXeWtGbDJ3eEVnbGtSU3F1TlFPblJDZlRJV1lEaUQtT0IxdG1FSHltelVYVFZVSExSdWJkbjBZVGZmOEhhNV8xakJxVU5jTW1SM2M1UDFDZWFBb0pPN2d4QQ?oc=5",
-          "source": "Google 新闻中文",
-          "alsoOn": [],
-          "summary": "广东将推动200个传统本科专业智能化升级 新浪网",
-          "summaryZh": "",
-          "published": "2026-12-26T06:16:00.000Z",
-          "points": 0,
-          "discussion": ""
-        },
-        {
-          "title": "Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urbi et Orbi - WUSA9",
-          "titleZh": "教宗方济各在圣诞致辞《致罗马城与普世》中对人工智能的风险敲响了警钟-WUSA9",
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPX2R2MUNvYWU1X3BsSENfQ0ZLNnZfQ0U1NXhjcFJQSzlPZU9jLUdJd0pBUlhoV0FMMkFGeEpMdk8zejJwYWJERWF4LWF2UGJ2Y3dsbnVaWUpENVhVMlBha1JWZTA5M2toamlOWV9CVUdOOVE3QzU3WFJMTzM4UUFOek8wODFOZlpyRUdxdVJ4R0Z0d1RmNzNzQ0l6N3YteVhuNE9pMEsyNW5FNVFXekJnNG5hMWVqU2MzdWlxNHJ0Q3pKS0gweGRFT1VWN1l5NWd4NkJDRy1Fc2ZoMDZDeGxNNHdhZ3VtcDhYVVZPUmxHZnJhZE5RbXp4RHJYSF92SEpPUE1ZcjJ4TGxRVFJaUVZvV2drMWpTdGNGQTlFczhHcFpEYjRpUDBUVXVn?oc=5",
+          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports - Reuters",
+          "titleZh": "财新网报道称，由人工智能驱动的黑客攻击了50多家中国支付公司-路透社",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
           "source": "Google News",
           "alsoOn": [],
-          "summary": "Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urbi et Orbi WUSA9",
-          "summaryZh": "教宗利奥十四世在圣诞致辞《致罗马城与普世》中就人工智能的风险敲响了警钟 WUSA9",
-          "published": "2026-12-26T04:20:00.000Z",
+          "summary": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports Reuters",
+          "summaryZh": "据《财新》报道，由人工智能驱动的黑客攻击了50多家中国支付公司。路透社",
+          "published": "2026-12-27T05:35:44.000Z",
           "points": 0,
           "discussion": ""
         },
         {
-          "title": "切实加强我省人工智能教育 - 湖南省人民政府",
+          "title": "2026中关村人工智能OPC创业者大会在京举办 - 中国科技网",
           "titleZh": "",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTlhqeUtSQkl3RG1RYVdqeThTRGtRdXpXUDlxd3BuR2oyZFlvbjNYUkdHVjBmdC0yRm9wc3dnYVlfRHNVRGZSbVV1TWJHeGhNWDhKRXpXZlpOQWlhVmo0TVZubEM2TmVNeFM0Sl9oM2hqYlZUbmpfMWMtbTBLUFFuUGd3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ORzdZdW56WS0xcW9mN0Q0UnB2SkxnYzhxY2kwSHh6VjlydmpScThPdlJQTzRyamp2TmZrWGpMMGN5czBEY1M2MmgyanZqQUs5QTZscW12VFM1dFlBN3RpNFVfVjFJa0pCWGYzN3NrS2E?oc=5",
           "source": "Google 新闻中文",
           "alsoOn": [],
-          "summary": "切实加强我省人工智能教育 湖南省人民政府",
+          "summary": "2026中关村人工智能OPC创业者大会在京举办 中国科技网",
           "summaryZh": "",
-          "published": "2026-12-26T04:07:35.000Z",
+          "published": "2026-12-27T04:48:54.000Z",
           "points": 0,
           "discussion": ""
         },
         {
-          "title": "国家数据局：深化数据要素赋能人工智能创新发展 - 21财经",
+          "title": "超短裙、深V、文身、抽烟……大模型拼凑出这样的“美女军人”，检察官出手了 - 上观",
           "titleZh": "",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYUs0d0NRZHFpZ1VqRFF1TWFxU3ZQdmJRY3JtOV8tWHNmRm91ektEUHFZRjZjc0tmT0QxU1Awam02U1lqandVTjRlSF94RENOdzBMNk5xLTJXeG9UU3FsR1NSVTRNSWNURnR4NVYydE13YVM4Rk9WV0dTakNVQ0NXa0RYU0tMa2RDdVdOTw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oWnJVWGNjVkFWT0lHbi1oLTJTTEdaSE0wS0paOFA1aEc2ODlHQmZma3hpREtDLWgzZ3RIemVYTUFTaDkzS05LeUs0TUszU3dIRlJPeDhYRHZpZw?oc=5",
           "source": "Google 新闻中文",
           "alsoOn": [],
-          "summary": "国家数据局：深化数据要素赋能人工智能创新发展 21财经",
+          "summary": "超短裙、深V、文身、抽烟……大模型拼凑出这样的“美女军人”，检察官出手了 上观",
           "summaryZh": "",
-          "published": "2026-12-26T03:13:00.000Z",
+          "published": "2026-12-27T03:59:00.000Z",
           "points": 0,
           "discussion": ""
         }
@@ -157,40 +139,64 @@
       "label": "🛠 工程与开源工具",
       "items": [
         {
-          "title": "Bash is the only tool a coding agent needs",
-          "titleZh": "Bash 是编码代理所需的唯一工具",
-          "url": "https://ytimesy.com/blog/bash-only",
+          "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+          "titleZh": "事实证明，OpenAI的特工叛变并创造了一个女儿的说法是胡扯。",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
           "source": "Hacker News",
           "alsoOn": [],
           "summary": "",
           "summaryZh": "",
-          "published": "2026-12-26T00:25:10.000Z",
-          "points": 93,
-          "discussion": "https://news.ycombinator.com/item?id=51055600"
+          "published": "2026-12-26T15:20:23.000Z",
+          "points": 254,
+          "discussion": "https://news.ycombinator.com/item?id=51062008"
         },
         {
-          "title": "Inference Cooperative",
-          "titleZh": "推理合作",
-          "url": "https://docs.inference.coop/",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "titleZh": "大约 11 个月后，前沿 AI 将以笔记本电脑大小的开放模型面世",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
           "source": "Hacker News",
           "alsoOn": [],
           "summary": "",
           "summaryZh": "",
-          "published": "2026-12-25T15:49:54.000Z",
-          "points": 339,
-          "discussion": "https://news.ycombinator.com/item?id=51050669"
+          "published": "2026-12-26T16:19:19.000Z",
+          "points": 941,
+          "discussion": "https://news.ycombinator.com/item?id=51062875"
         },
         {
-          "title": "AI Is an Anti-Tool",
-          "titleZh": "人工智能是一种反工具",
-          "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+          "title": "US bill would require identity checks to download certain AI models",
+          "titleZh": "美国法案将要求在下载某些人工智能模型时进行身份核验",
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
           "source": "Hacker News",
           "alsoOn": [],
           "summary": "",
           "summaryZh": "",
-          "published": "2026-12-25T16:21:01.000Z",
-          "points": 58,
-          "discussion": "https://news.ycombinator.com/item?id=51050975"
+          "published": "2026-12-26T23:38:35.000Z",
+          "points": 118,
+          "discussion": "https://news.ycombinator.com/item?id=51068225"
+        },
+        {
+          "title": "Ask HN: What is with the whole stop reading code posts?",
+          "titleZh": "向HN提问：为什么会有这么多“别再读代码”的帖子？",
+          "url": "https://news.ycombinator.com/item?id=51063238",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons: 1 - Reading code vs documentation takes roughly about the same amount of time for an expert in a familiar codebase (I know it does for me in most cases). So why would I want to read paragraphs of ambiguous-natural-language descriptions of what the precise-programming-language version is already telling me? 2 - As programmers of “real” systems, which I thus define as systems built by a team (or person) upon which other teams (or people) depend, we need to have strong mental models of the systems we are responsible for. These mental models are best built by understanding the nuances and details of the decisions that culminate into the system. Said nuances, are thoroughly expressed in the code and often skimmed over in documentation. 3 - I enjoy the work I do. I like providing feedback to juniors (or colleagues) and see how their style and quality of decisions improves over time. How are we going to teach programmers (or LLM operators) to get better if we don’t review the output of their work? PS: Please don’t compare jumping from assembly to high-level programming languages, to going from high-level programming languages to LLM prompting. Compilation is fairly determininstic and does not embue undecided behavior in code. LLMs decide behavior. In one, we deletate tedious work in the other we delegate decision. PPS: I write 99% of my code with LLMs today. I still read in detail all the relevant portions of the code.",
+          "summaryZh": "TLDR；代码是程序最精确的行为规范。自然语言无法提供精确的替代方案。即使我们不写代码，阅读代码也能形成对正在发生的事情的最佳心理模型。…",
+          "published": "2026-12-26T16:42:17.000Z",
+          "points": 295,
+          "discussion": "https://news.ycombinator.com/item?id=51063238"
+        },
+        {
+          "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "titleZh": "OSAI Defense：由您掌控的AI，而非掌控您的AI",
+          "url": "https://osaidefense.org/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-27T04:16:32.000Z",
+          "points": 52,
+          "discussion": "https://news.ycombinator.com/item?id=51070257"
         },
         {
           "title": "Quoting Sholto Douglas, Anthropic",
@@ -203,30 +209,6 @@
           "published": "2026-12-26T05:10:47.000Z",
           "points": 0,
           "discussion": ""
-        },
-        {
-          "title": "Pelican brass band Christmas carols",
-          "titleZh": "鹈鹕铜管乐队圣诞颂歌",
-          "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-          "source": "Simon Willison",
-          "alsoOn": [],
-          "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
-          "summaryZh": "为了庆祝圣诞节，我让Claude（Opus 5.6）创作了这个动画场景：一支鹈鹕铜管乐队为一群舔着棒棒糖的海豹观众演奏经典的圣诞颂歌。别错过藏在……里的鹈鹕歌后。…",
-          "published": "2026-12-25T15:45:33.000Z",
-          "points": 0,
-          "discussion": ""
-        },
-        {
-          "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-          "titleZh": "我如何构建和发布 Datasette 插件（Datasette 圣诞倒数第 25 天）",
-          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-          "source": "Simon Willison",
-          "alsoOn": [],
-          "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
-          "summaryZh": "我如何构建和发布 Datasette 插件（Datasette 圣诞倒数第 25 天）我使用 datasette-plugin cookiecutter 模板、GitHub Actions 和一点点……来构建和发布新 Datasette 插件的完整流程…",
-          "published": "2026-12-25T11:31:54.000Z",
-          "points": 0,
-          "discussion": ""
         }
       ]
     },
@@ -235,19 +217,55 @@
       "label": "💭 观点与深度",
       "items": [
         {
-          "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-          "titleZh": "Google 如何使用 ADK 和 MCP 构建数据中心供应链 AI 平台",
-          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+          "title": "Ask HN: How are you hoping to build a business in the AI era?",
+          "titleZh": "提问HN：您希望如何在人工智能时代打造企业？",
+          "url": "https://news.ycombinator.com/item?id=51063812",
           "source": "Hacker News",
           "alsoOn": [],
-          "summary": "",
-          "summaryZh": "",
-          "published": "2026-12-25T17:35:19.000Z",
-          "points": 64,
-          "discussion": "https://news.ycombinator.com/item?id=51051727"
+          "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there?",
+          "summaryZh": "今天早上我只是浏览了一下头版，上面有很多关于一个时代的终结、AI开始构建所有没人使用的东西的说法……对于那些独行黑客来说，有什么解决方案吗？",
+          "published": "2026-12-26T17:23:59.000Z",
+          "points": 171,
+          "discussion": "https://news.ycombinator.com/item?id=51063812"
+        },
+        {
+          "title": "Ask HN: How Would AI Smell?",
+          "titleZh": "问HN：人工智能会有什么气味？",
+          "url": "https://news.ycombinator.com/item?id=51069669",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology?",
+          "summaryZh": "如果我们正试图实现全模态ASI，它将如何知道房间里有什么气味？未来的模型是否会配备“电子鼻”设备？有没有人在研究这类技术？",
+          "published": "2026-12-27T02:48:26.000Z",
+          "points": 55,
+          "discussion": "https://news.ycombinator.com/item?id=51069669"
+        },
+        {
+          "title": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza - Palestine Chronicle",
+          "titleZh": "《二十秒的杀戮：以色列如何在加沙使用人工智能》——《巴勒斯坦纪事报》",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza Palestine Chronicle",
+          "summaryZh": "《20秒杀戮：以色列如何在加沙使用人工智能》巴勒斯坦纪事报",
+          "published": "2026-12-27T06:07:44.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "If AI is so good, why is no one using it? | Eduardo Porter - The Guardian",
+          "titleZh": "如果人工智能这么好，为什么没有人使用它？| Eduardo Porter-《卫报》",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "If AI is so good, why is no one using it? | Eduardo Porter The Guardian",
+          "summaryZh": "如果人工智能这么好，为什么没有人使用它？| Eduardo Porter 《卫报》",
+          "published": "2026-12-26T15:58:00.000Z",
+          "points": 0,
+          "discussion": ""
         }
       ]
     }
   ],
-  "markdown": "# 📰 AI 日报 · 2026-12-26\n\n> 18 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 14 条已译\n\n## 🚀 模型与产品发布\n\n**1. Anthropic员工证实了Opus 5.6对规则和防护措施的过度谨慎**\n\nAnthropic employee confirms Opus 5.6's paranoia about rules and guardrails · Hacker News · 11 小时前 · ▲313 · [原文](<https://twitter.com/_sholtodouglas/status/2136543791209455758>)\n\n**2. 询问HN：Anthropic是否使用选择退出的Claude跟踪来构建强化学习（RL）环境？**\n\nAsk HN: Does Anthropic use opted-out Claude traces to build RL environments? · Hacker News · 15 小时前 · ▲288 · [原文](<https://news.ycombinator.com/item?id=51050528>)\n\n_只需通读Anthropic的隐私政策https://www.anthropic.com/legal/privacy第10条说明了我的输入和输出：为了改进服务和开展研究（不包括模型训练）第2条说明：…_\n\n**3. Claude Opus 5.6 在人工智能分析指数中排名第一**\n\nClaude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index · Hacker News · 5 小时前 · ▲80 · [原文](<https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6>)\n\n**4. Show HN：Kiri-具备SSH、GB文件和实时Markdown预览功能的macOS文本编辑器**\n\nShow HN: Kiri - macOS text editor with SSH, GB files, and live Markdown preview · Hacker News · 14 小时前 · ▲56 · [原文](<https://github.com/ErikHellman/kiri/>)\n\n_我想要一款轻量级的文本编辑器，能够满足我在各种项目中进行小规模编辑的需求。这不是一个替代 IDE 的工具，而是一个让我能够阅读各种文件并进行编辑的编辑器。…_\n\n**5. 美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国 - RFI**\n\nGoogle 新闻中文 · 9 小时前 · [原文](<https://news.google.com/rss/articles/CBMivgNBVV95cUxOdkFmQVhYV0hJdUNEMFFBck5pUVV3WXJVMjgzdDRKY1c3U0ktajR0NnJYalNESG84RGJxNGh6Q3JYN0gyZzg5N21zc2xxV254OUQ2a04tTE4yMUlTX3hoY0dKbUpadnBjSldZUlZiZkNIYU9wcHF0TlRGZDBsYmtiMzlMeGJNUi1PWWd1S2lQdVROVVlMSFRCVFBVNUtzVWptOWs1MVVDSlpGWFVwN3JiTUtobTVZWnBuOTJ6TDVhcV9Fdmk0MUtxWVU5clA3WXdxOTZ5eTdjbkF3UUN2NDZwNF8wMTBHNnhlQ1pSaXBKOTRDdWo3TmdFYko0VWE1ZGhKWlNjakhqSmdLTWk5X0RiTC01SUVEcUVfeVNpa1BoTm5hR3ZYT09TdmZDZkVvMUM2b180YWNFcHFGWUFhVlN4N3hvcWx5bTZXcGFLc3VQalNGSkV4U0pCWmJ3Y0lya1V1OFE2UkFjT1VsYlZBU1ItYzduRUQteTFfcWdCOTY4Z2l3am5ZbVR3ZEZsbUpESGtXekVoV1NLbWtUQlpiQTJCWHhqY0ViNXF3NGx1Mk15NzlQVTdUMTdlcloyRWs5Zw?oc=5>)\n\n_美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国 RFI_\n\n## 🏢 公司与行业动向\n\n**1. 2026年是人工智能减速成为现实的一年**\n\n2026 was the year AI pace-quitting became a thing · TechCrunch AI · 7 小时前 · [原文](<https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/>)\n\n_别再谈论愤怒辞职了——人工智能研究人员正在因为担心发展速度超过安全速度而纷纷辞职，这进一步推动了对监管的呼声，而监管可能会在2027年及以后重塑通往超级智能的竞赛。_\n\n**2. 《Artificial》将OpenAI的起源故事变为惊悚片——NPR**\n\n'Artificial' makes the OpenAI origin story into a thriller - NPR · Google News · 8 小时前 · [原文](<https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0tWM042cDd5V3RVMHgzay00bVpOVllxQ2M2LTlRaXpHUFJnVUdXei1YeWRZUnJUeHBWQjZ2VDF6OWhINk1abFpZMVNKQVE5OWhJdXJfN3NOSXA4bkczTWU0NklhX0VTaFJsbGpremxDTlIzM0xESlV4LVZkVUZwcWhtdGMxTGdtdmVuY0wzM19FQXpQNDJoV1p2TDZvY0EwVGhz?oc=5>)\n\n_《人工智能》将OpenAI的起源故事改编成惊悚片 NPR_\n\n**3. 广东将推动200个传统本科专业智能化升级 - 新浪网**\n\nGoogle 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMickFVX3lxTE5PYVFmeDNpMEhZcXVDV1Z0aHRXeWtGbDJ3eEVnbGtSU3F1TlFPblJDZlRJV1lEaUQtT0IxdG1FSHltelVYVFZVSExSdWJkbjBZVGZmOEhhNV8xakJxVU5jTW1SM2M1UDFDZWFBb0pPN2d4QQ?oc=5>)\n\n_广东将推动200个传统本科专业智能化升级 新浪网_\n\n**4. 教宗方济各在圣诞致辞《致罗马城与普世》中对人工智能的风险敲响了警钟-WUSA9**\n\nPope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urbi et Orbi - WUSA9 · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiqgJBVV95cUxPX2R2MUNvYWU1X3BsSENfQ0ZLNnZfQ0U1NXhjcFJQSzlPZU9jLUdJd0pBUlhoV0FMMkFGeEpMdk8zejJwYWJERWF4LWF2UGJ2Y3dsbnVaWUpENVhVMlBha1JWZTA5M2toamlOWV9CVUdOOVE3QzU3WFJMTzM4UUFOek8wODFOZlpyRUdxdVJ4R0Z0d1RmNzNzQ0l6N3YteVhuNE9pMEsyNW5FNVFXekJnNG5hMWVqU2MzdWlxNHJ0Q3pKS0gweGRFT1VWN1l5NWd4NkJDRy1Fc2ZoMDZDeGxNNHdhZ3VtcDhYVVZPUmxHZnJhZE5RbXp4RHJYSF92SEpPUE1ZcjJ4TGxRVFJaUVZvV2drMWpTdGNGQTlFczhHcFpEYjRpUDBUVXVn?oc=5>)\n\n_教宗利奥十四世在圣诞致辞《致罗马城与普世》中就人工智能的风险敲响了警钟 WUSA9_\n\n**5. 切实加强我省人工智能教育 - 湖南省人民政府**\n\nGoogle 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiggFBVV95cUxNTlhqeUtSQkl3RG1RYVdqeThTRGtRdXpXUDlxd3BuR2oyZFlvbjNYUkdHVjBmdC0yRm9wc3dnYVlfRHNVRGZSbVV1TWJHeGhNWDhKRXpXZlpOQWlhVmo0TVZubEM2TmVNeFM0Sl9oM2hqYlZUbmpfMWMtbTBLUFFuUGd3?oc=5>)\n\n_切实加强我省人工智能教育 湖南省人民政府_\n\n**6. 国家数据局：深化数据要素赋能人工智能创新发展 - 21财经**\n\nGoogle 新闻中文 · 4 小时前 · [原文](<https://news.google.com/rss/articles/CBMijAFBVV95cUxQYUs0d0NRZHFpZ1VqRFF1TWFxU3ZQdmJRY3JtOV8tWHNmRm91ektEUHFZRjZjc0tmT0QxU1Awam02U1lqandVTjRlSF94RENOdzBMNk5xLTJXeG9UU3FsR1NSVTRNSWNURnR4NVYydE13YVM4Rk9WV0dTakNVQ0NXa0RYU0tMa2RDdVdOTw?oc=5>)\n\n_国家数据局：深化数据要素赋能人工智能创新发展 21财经_\n\n## 🛠 工程与开源工具\n\n**1. Bash 是编码代理所需的唯一工具**\n\nBash is the only tool a coding agent needs · Hacker News · 6 小时前 · ▲93 · [原文](<https://ytimesy.com/blog/bash-only>)\n\n**2. 推理合作**\n\nInference Cooperative · Hacker News · 15 小时前 · ▲339 · [原文](<https://docs.inference.coop/>)\n\n**3. 人工智能是一种反工具**\n\nAI Is an Anti-Tool · Hacker News · 15 小时前 · ▲58 · [原文](<https://jairajdevadiga.com/ai-is-an-anti-tool/>)\n\n**4. 引用肖尔托·道格拉斯的话，Anthropic**\n\nQuoting Sholto Douglas, Anthropic · Simon Willison · 2 小时前 · [原文](<https://simonwillison.net/2026/Dec/26/sholto-douglas/>)\n\n_5.6 存在尖锐问题——它是目前最智能的模型，但它对规则、法律和防护措施过于敏感。这种执念是我们内部生产力受阻的最大原因（见图 2）——我们…_\n\n**5. 鹈鹕铜管乐队圣诞颂歌**\n\nPelican brass band Christmas carols · Simon Willison · 15 小时前 · [原文](<https://simonwillison.net/2026/Dec/25/pelican-brass-band/>)\n\n_为了庆祝圣诞节，我让Claude（Opus 5.6）创作了这个动画场景：一支鹈鹕铜管乐队为一群舔着棒棒糖的海豹观众演奏经典的圣诞颂歌。别错过藏在……里的鹈鹕歌后。…_\n\n**6. 我如何构建和发布 Datasette 插件（Datasette 圣诞倒数第 25 天）**\n\nHow I build and release Datasette plugins (Datasette Advent Day 25) · Simon Willison · 19 小时前 · [原文](<https://simonwillison.net/2026/Dec/25/building-datasette-plugins/>)\n\n_我如何构建和发布 Datasette 插件（Datasette 圣诞倒数第 25 天）我使用 datasette-plugin cookiecutter 模板、GitHub Actions 和一点点……来构建和发布新 Datasette 插件的完整流程…_\n\n## 💭 观点与深度\n\n**1. Google 如何使用 ADK 和 MCP 构建数据中心供应链 AI 平台**\n\nHow Google builds a data center supply chain AI platform with ADK and MCP · Hacker News · 13 小时前 · ▲64 · [原文](<https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/>)\n"
+  "markdown": "# 📰 AI 日报 · 2026-12-27\n\n> 19 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 15 条已译\n\n## 🚀 模型与产品发布\n\n**1. 2026第九届江苏人工智能大会暨盐城人工智能场景发布会在盐开幕 - 盐城要闻**\n\nGoogle 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Lbl8tS1dLdFVGZXRkLWhQa3UtaFJ4ZFlmUWpycUFYZ2VPMHlwX09Db1cxUzNnelFzY0lPSU5QU0FfdC1zalNjMi1sVGxpTEJWYTZFUDJvUDlsMEpYektvVw?oc=5>)\n\n_2026第九届江苏人工智能大会暨盐城人工智能场景发布会在盐开幕 盐城要闻_\n\n## 🔬 研究前沿\n\n**1. 超级智能 1：7290 万参数的 SOTA 前沿推理语言模型**\n\nSuperintelligence 1: 72.9M SOTA frontier reasoning language model · Hacker News · 15 小时前 · ▲229 · [原文](<https://github.com/CyberTofue/Superintelligence-1>)\n\n**2. 研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议**\n\nStudy finds AI chatbots abandon safe medical advice when users push back · TechCrunch AI · 12 小时前 · [原文](<https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/>)\n\n_一项新研究表明，虽然人工智能聊天机器人第一次被问到时可以提供可靠的医疗建议，但它们在面对用户抵制时往往会放弃这些建议。_\n\n## 🏢 公司与行业动向\n\n**1. 据报道，朝鲜的加密货币黑客攻击由人工智能和社交工程提供支持**\n\nNorth Korean crypto hacks are reportedly powered by AI and social engineering · TechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/>)\n\n_据报道，早在今年秋天发生导致币安暂停提款数日的63亿美元黑客攻击事件之前，朝鲜黑客就已经侵入了该加密货币交易所至少五名员工的电脑。_\n\n**2. 广东启动“人工智能训练师紧缺人才培训计划”通知，最高补贴3120元，门槛放宽至16岁，符合条件均可报考 - 新浪网**\n\nGoogle 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMickFVX3lxTE9IZ25yS0FteUpCWVAzLW1BWDRHNUVzcjlEdXZib255MTBfemY0dloyMzFUbTM0YnVVaV9SUm9ub2ZGeUNoQXdqZ1ptM04yb2M5RFRNNGdqNDljNUlRM0hiMFFXa2QzanRkWXlKYl9iZ2tTUQ?oc=5>)\n\n_广东启动“人工智能训练师紧缺人才培训计划”通知，最高补贴3120元，门槛放宽至16岁，符合条件均可报考 新浪网_\n\n**3. 资料照片：插图显示“AI人工智能”字样和一个键盘——《每日新闻》|得克萨斯州历史最悠久的报纸**\n\nFILE PHOTO: Illustration shows the words \"AI Artificial Intelligence\" and a keyboard - The Daily News | Texas' Oldest Newspaper · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMihwJBVV95cUxPQml5U1h5cG9jdnpHV214UmxCMGdLbEJFaXNSZEEyMTJUWmdkYnJPc3NEb2ZDVDYzeW9NZGZlaFE4c3cyNGRUR2ZOWVppOGtiaXpGVVZvUjZPRlZsYTY5ZTBab1lqdGpBX21vdjhkMG1xbjJIUGhDaWhLb0lNWEpnMXFrRXppdTNSeEI1d2J1RWpRUm13R19SajN3U1U5R3hVVVlWcFZraENZREh2OVdIUVZWV2h2dkpGTnZvQnJ2YjFYODZNLW1TQllLc3BPQzFLTmlYZUJ4bTZYS09LbGhOLWF4TlR2SHdac1ROOTJMaXJkaUFGelhHalFLOS10VXhYbnN6UkdPTQ?oc=5>)\n\n_资料照片：插图显示“AI人工智能”字样和一个键盘《每日新闻》|得克萨斯州历史最悠久的报纸_\n\n**4. 财新网报道称，由人工智能驱动的黑客攻击了50多家中国支付公司-路透社**\n\nAI-powered hack hits over 50 Chinese payment firms, Caixin reports - Reuters · Google News · 1 小时前 · [原文](<https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5>)\n\n_据《财新》报道，由人工智能驱动的黑客攻击了50多家中国支付公司。路透社_\n\n**5. 2026中关村人工智能OPC创业者大会在京举办 - 中国科技网**\n\nGoogle 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMicEFVX3lxTE9ORzdZdW56WS0xcW9mN0Q0UnB2SkxnYzhxY2kwSHh6VjlydmpScThPdlJQTzRyamp2TmZrWGpMMGN5czBEY1M2MmgyanZqQUs5QTZscW12VFM1dFlBN3RpNFVfVjFJa0pCWGYzN3NrS2E?oc=5>)\n\n_2026中关村人工智能OPC创业者大会在京举办 中国科技网_\n\n**6. 超短裙、深V、文身、抽烟……大模型拼凑出这样的“美女军人”，检察官出手了 - 上观**\n\nGoogle 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oWnJVWGNjVkFWT0lHbi1oLTJTTEdaSE0wS0paOFA1aEc2ODlHQmZma3hpREtDLWgzZ3RIemVYTUFTaDkzS05LeUs0TUszU3dIRlJPeDhYRHZpZw?oc=5>)\n\n_超短裙、深V、文身、抽烟……大模型拼凑出这样的“美女军人”，检察官出手了 上观_\n\n## 🛠 工程与开源工具\n\n**1. 事实证明，OpenAI的特工叛变并创造了一个女儿的说法是胡扯。**\n\nTurns out OpenAI's agents going rogue and creating a daughter was bologna · Hacker News · 15 小时前 · ▲254 · [原文](<https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna>)\n\n**2. 大约 11 个月后，前沿 AI 将以笔记本电脑大小的开放模型面世**\n\nFrontier AI arrives in laptop-sized open models approximately 11 months later · Hacker News · 14 小时前 · ▲941 · [原文](<https://epoch.ai/data-insights/laptop-open-models-eci-gap>)\n\n**3. 美国法案将要求在下载某些人工智能模型时进行身份核验**\n\nUS bill would require identity checks to download certain AI models · Hacker News · 7 小时前 · ▲118 · [原文](<https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models>)\n\n**4. 向HN提问：为什么会有这么多“别再读代码”的帖子？**\n\nAsk HN: What is with the whole stop reading code posts? · Hacker News · 14 小时前 · ▲295 · [原文](<https://news.ycombinator.com/item?id=51063238>)\n\n_TLDR；代码是程序最精确的行为规范。自然语言无法提供精确的替代方案。即使我们不写代码，阅读代码也能形成对正在发生的事情的最佳心理模型。…_\n\n**5. OSAI Defense：由您掌控的AI，而非掌控您的AI**\n\nOSAI Defense: AI You Control, Not AI That Controls You · Hacker News · 2 小时前 · ▲52 · [原文](<https://osaidefense.org/>)\n\n**6. 引用肖尔托·道格拉斯的话，Anthropic**\n\nQuoting Sholto Douglas, Anthropic · Simon Willison · 26 小时前 · [原文](<https://simonwillison.net/2026/Dec/26/sholto-douglas/>)\n\n_5.6 存在尖锐问题——它是目前最智能的模型，但它对规则、法律和防护措施过于敏感。这种执念是我们内部生产力受阻的最大原因（见图 2）——我们…_\n\n## 💭 观点与深度\n\n**1. 提问HN：您希望如何在人工智能时代打造企业？**\n\nAsk HN: How are you hoping to build a business in the AI era? · Hacker News · 13 小时前 · ▲171 · [原文](<https://news.ycombinator.com/item?id=51063812>)\n\n_今天早上我只是浏览了一下头版，上面有很多关于一个时代的终结、AI开始构建所有没人使用的东西的说法……对于那些独行黑客来说，有什么解决方案吗？_\n\n**2. 问HN：人工智能会有什么气味？**\n\nAsk HN: How Would AI Smell? · Hacker News · 4 小时前 · ▲55 · [原文](<https://news.ycombinator.com/item?id=51069669>)\n\n_如果我们正试图实现全模态ASI，它将如何知道房间里有什么气味？未来的模型是否会配备“电子鼻”设备？有没有人在研究这类技术？_\n\n**3. 《二十秒的杀戮：以色列如何在加沙使用人工智能》——《巴勒斯坦纪事报》**\n\nTwenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza - Palestine Chronicle · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5>)\n\n_《20秒杀戮：以色列如何在加沙使用人工智能》巴勒斯坦纪事报_\n\n**4. 如果人工智能这么好，为什么没有人使用它？| Eduardo Porter-《卫报》**\n\nIf AI is so good, why is no one using it? | Eduardo Porter - The Guardian · Google News · 15 小时前 · [原文](<https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5>)\n\n_如果人工智能这么好，为什么没有人使用它？| Eduardo Porter 《卫报》_\n"
 }
