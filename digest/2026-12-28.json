@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T07:35:49.102Z",
+  "windowHours": 36,
+  "sourcesTotal": 13,
+  "sourcesOk": 13,
+  "sourcesFailed": [],
+  "itemCount": 18,
+  "translatedCount": 0,
+  "sections": [
+    {
+      "key": "model",
+      "label": "🚀 模型与产品发布",
+      "items": [
+        {
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "titleZh": "",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-28T02:32:15.000Z",
+          "points": 1010,
+          "discussion": "https://news.ycombinator.com/item?id=51080837"
+        },
+        {
+          "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+          "titleZh": "",
+          "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-27T23:05:55.000Z",
+          "points": 279,
+          "discussion": "https://news.ycombinator.com/item?id=51079241"
+        },
+        {
+          "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+          "titleZh": "",
+          "url": "https://news.ycombinator.com/item?id=51080871",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
+          "summaryZh": "",
+          "published": "2026-12-28T02:37:09.000Z",
+          "points": 291,
+          "discussion": "https://news.ycombinator.com/item?id=51080871"
+        },
+        {
+          "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+          "titleZh": "",
+          "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-28T01:04:18.000Z",
+          "points": 152,
+          "discussion": "https://news.ycombinator.com/item?id=51080089"
+        },
+        {
+          "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "titleZh": "",
+          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-28T00:07:54.000Z",
+          "points": 151,
+          "discussion": "https://news.ycombinator.com/item?id=51079731"
+        },
+        {
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "titleZh": "",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "source": "Google DeepMind",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-27T14:50:31.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "label": "🏢 公司与行业动向",
+      "items": [
+        {
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "titleZh": "",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+          "summaryZh": "",
+          "published": "2026-12-27T22:15:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "新华社消息丨人工智能法草案等一批法律案提请全国人大常委会会议审议 - 新华网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yOWlDWjhwb2NfRF9WU1BnYjVJbDItcHVMZEZJbjY3NWJPNWZNcGhLZUF4di1DelpRSWpZbWRvdDlma3ZOVGY1M3g5eXZsUTJjV29vZzl6YktyOFY0Sk53cU44NTdfOGxRRzhMTUxFcmZaTUltWHVB?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "新华社消息丨人工智能法草案等一批法律案提请全国人大常委会会议审议 新华网",
+          "summaryZh": "",
+          "published": "2026-12-28T06:04:26.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "2026中关村人工智能OPC创业者大会在海淀成功举办 - 国际科技创新中心",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHJSSXl4djBFZ2hIY3Iyd3J1eWxaZzVXcVpEZE1oYjlhZm9KRHFJOVlBRU1uUTdEZDVybkJORUFmWFR6SFBNLUtEZTFKZEMtVHBNOG4yQjc3U3c1UEgxQzJqWk9UbThiWWVvU3FwYVJ6b1BMM0FaM01GZVkxOXdNODlB?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "2026中关村人工智能OPC创业者大会在海淀成功举办 国际科技创新中心",
+          "summaryZh": "",
+          "published": "2026-12-28T05:23:02.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Prime Video’s 24-Part Dystopian Sci-Fi Thriller Delivers A Masterclass In Artificial Intelligence - ScreenRant",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGRLWU9uMGF6d1NWSjQ0NVV3OElZcnMtUXRxU0V1c3FCSncyRVNVR3Vpd0JtTTBBSE1tUFZXdUJaN0UtREN6Y3FadHplcGN6em0wRkFFdWpfM2FURm9uX3JJbk03dEJEQWdsXzgzY3BkM2k4OHZpQVRQaW1KTGpwTTdORThYbTVGOFlmRllfNEVMc1oxRk5kRQ?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Prime Video’s 24-Part Dystopian Sci-Fi Thriller Delivers A Masterclass In Artificial Intelligence ScreenRant",
+          "summaryZh": "",
+          "published": "2026-12-28T04:52:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "FEATURE -EARLY BIRD TICKET DEADLINE closing soon for Savannah’s Artificial Intelligence Event - Savannah Business Journal",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWXFmcWswekxQVGZEODlkdkVUT2t1MWlFZXNHU0VRcHltM2lXbVVPckRmRHk5X0FLdTd4anRuYVp2RUJKbFQxU0wtM2E2TkxuU1NBZ19wTTZ5NC0wNTEyanBXVTJBZTk4Z2hUa01NWU10U19nRGxzM2paSmVSU25VY2JKLUpjT0EzUkhvOUNLcW1zU2dqSU9xOWlKMHpkelB1aTgtTGl4UTdYVm1MNS1VVm8tWUEyYWVzNkduZVhON1dFQ3NuLXVwUWVLdXA1NHVVOW5ocHhDUkVUdDZsaUhURmpqU2xOZ1pwVXM1eHk1UmpqRjZjVkpCRE5qbWVYd0Jfbm1QWVo1MWdHUWNfX0VDYThndE5YV2dEYVBzT3dGUXpLWTFQTUpHQ3VzdWQ?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "FEATURE -EARLY BIRD TICKET DEADLINE closing soon for Savannah’s Artificial Intelligence Event Savannah Business Journal",
+          "summaryZh": "",
+          "published": "2026-12-28T04:45:27.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "保定校区举办“人工智能赋能工作效率提升”组织员专题培训 - 华北电力大学",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmVUhCcW5WVzRvVGVTcTBxYzNkcDZQRHcxb0RRa0lBYXpYTkREQTIxWHl5UHBWSkxseTIwc0hOWEE3RVNtdnk0eHpyelRrQTJPNVgzNjZXSUtCOHlHQnNuNjVQR2xWUFhKRlVCb1UzcnBFT1BKVWc?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "保定校区举办“人工智能赋能工作效率提升”组织员专题培训 华北电力大学",
+          "summaryZh": "",
+          "published": "2026-12-28T03:30:07.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "eng",
+      "label": "🛠 工程与开源工具",
+      "items": [
+        {
+          "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
+          "titleZh": "",
+          "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "https://xxcancel.com/mgrczyk/status/2136614860826067238",
+          "summaryZh": "",
+          "published": "2026-12-28T03:56:36.000Z",
+          "points": 46,
+          "discussion": "https://news.ycombinator.com/item?id=51081563"
+        },
+        {
+          "title": "AI in 2050: Three obsessions and a utopia",
+          "titleZh": "",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-28T00:19:36.000Z",
+          "points": 113,
+          "discussion": "https://news.ycombinator.com/item?id=51079804"
+        },
+        {
+          "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+          "titleZh": "",
+          "url": "https://echo.ls/smb1-ace/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-28T00:21:13.000Z",
+          "points": 72,
+          "discussion": "https://news.ycombinator.com/item?id=51079811"
+        },
+        {
+          "title": "Publishing Git repos with a static site generator",
+          "titleZh": "",
+          "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+          "summaryZh": "",
+          "published": "2026-12-27T12:25:25.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Endings and Beginnings",
+          "titleZh": "",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first. Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place. And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it. Tags: armin-ronacher , open-source , ai , generative-ai , llms , coding-agents",
+          "summaryZh": "",
+          "published": "2026-12-27T11:54:04.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+          "titleZh": "",
+          "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival - Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents",
+          "summaryZh": "",
+          "published": "2026-12-27T10:05:56.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    }
+  ],
+  "markdown": "# 📰 AI 日报 · 2026-12-28\n\n> 18 条 · 13/13 个源正常 · 覆盖最近 36 小时\n\n## 🚀 模型与产品发布\n\n**1. Anthropic engineer confirms putting a trojan in Claude Desktop**\n\nHacker News · 5 小时前 · ▲1010 · [原文](<https://twitter.com/addyosmani/status/2137276318526148657>)\n\n**2. Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"**\n\nHacker News · 8 小时前 · ▲279 · [原文](<https://twitter.com/nicodalporto/status/2137242152950452287>)\n\n**3. Anthropic trying to hide submissions on HN wrt kill authority for Claude**\n\nHacker News · 5 小时前 · ▲291 · [原文](<https://news.ycombinator.com/item?id=51080871>)\n\n_Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15…_\n\n**4. Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'**\n\nHacker News · 7 小时前 · ▲152 · [原文](<https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934>)\n\n**5. Anthropic engineer argues Claude should have conditional lethal authority**\n\nHacker News · 7 小时前 · ▲151 · [原文](<https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes>)\n\n**6. Dedicated cryptanalysis safeguards for Gemini**\n\nGoogle DeepMind · 17 小时前 · [原文](<https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/>)\n\n## 🏢 公司与行业动向\n\n**1. Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’**\n\nTechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/>)\n\n_A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"_\n\n**2. 新华社消息丨人工智能法草案等一批法律案提请全国人大常委会会议审议 - 新华网**\n\nGoogle 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMid0FVX3lxTE1yOWlDWjhwb2NfRF9WU1BnYjVJbDItcHVMZEZJbjY3NWJPNWZNcGhLZUF4di1DelpRSWpZbWRvdDlma3ZOVGY1M3g5eXZsUTJjV29vZzl6YktyOFY0Sk53cU44NTdfOGxRRzhMTUxFcmZaTUltWHVB?oc=5>)\n\n_新华社消息丨人工智能法草案等一批法律案提请全国人大常委会会议审议 新华网_\n\n**3. 2026中关村人工智能OPC创业者大会在海淀成功举办 - 国际科技创新中心**\n\nGoogle 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHJSSXl4djBFZ2hIY3Iyd3J1eWxaZzVXcVpEZE1oYjlhZm9KRHFJOVlBRU1uUTdEZDVybkJORUFmWFR6SFBNLUtEZTFKZEMtVHBNOG4yQjc3U3c1UEgxQzJqWk9UbThiWWVvU3FwYVJ6b1BMM0FaM01GZVkxOXdNODlB?oc=5>)\n\n_2026中关村人工智能OPC创业者大会在海淀成功举办 国际科技创新中心_\n\n**4. Prime Video’s 24-Part Dystopian Sci-Fi Thriller Delivers A Masterclass In Artificial Intelligence - ScreenRant**\n\nGoogle News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGRLWU9uMGF6d1NWSjQ0NVV3OElZcnMtUXRxU0V1c3FCSncyRVNVR3Vpd0JtTTBBSE1tUFZXdUJaN0UtREN6Y3FadHplcGN6em0wRkFFdWpfM2FURm9uX3JJbk03dEJEQWdsXzgzY3BkM2k4OHZpQVRQaW1KTGpwTTdORThYbTVGOFlmRllfNEVMc1oxRk5kRQ?oc=5>)\n\n_Prime Video’s 24-Part Dystopian Sci-Fi Thriller Delivers A Masterclass In Artificial Intelligence ScreenRant_\n\n**5. FEATURE -EARLY BIRD TICKET DEADLINE closing soon for Savannah’s Artificial Intelligence Event - Savannah Business Journal**\n\nGoogle News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMirAJBVV95cUxPWXFmcWswekxQVGZEODlkdkVUT2t1MWlFZXNHU0VRcHltM2lXbVVPckRmRHk5X0FLdTd4anRuYVp2RUJKbFQxU0wtM2E2TkxuU1NBZ19wTTZ5NC0wNTEyanBXVTJBZTk4Z2hUa01NWU10U19nRGxzM2paSmVSU25VY2JKLUpjT0EzUkhvOUNLcW1zU2dqSU9xOWlKMHpkelB1aTgtTGl4UTdYVm1MNS1VVm8tWUEyYWVzNkduZVhON1dFQ3NuLXVwUWVLdXA1NHVVOW5ocHhDUkVUdDZsaUhURmpqU2xOZ1pwVXM1eHk1UmpqRjZjVkpCRE5qbWVYd0Jfbm1QWVo1MWdHUWNfX0VDYThndE5YV2dEYVBzT3dGUXpLWTFQTUpHQ3VzdWQ?oc=5>)\n\n_FEATURE -EARLY BIRD TICKET DEADLINE closing soon for Savannah’s Artificial Intelligence Event Savannah Business Journal_\n\n**6. 保定校区举办“人工智能赋能工作效率提升”组织员专题培训 - 华北电力大学**\n\nGoogle 新闻中文 · 4 小时前 · [原文](<https://news.google.com/rss/articles/CBMidkFVX3lxTFBmVUhCcW5WVzRvVGVTcTBxYzNkcDZQRHcxb0RRa0lBYXpYTkREQTIxWHl5UHBWSkxseTIwc0hOWEE3RVNtdnk0eHpyelRrQTJPNVgzNjZXSUtCOHlHQnNuNjVQR2xWUFhKRlVCb1UzcnBFT1BKVWc?oc=5>)\n\n_保定校区举办“人工智能赋能工作效率提升”组织员专题培训 华北电力大学_\n\n## 🛠 工程与开源工具\n\n**1. ‘The elite who are in control do not need to be human,’ says Anthropic engineer**\n\nHacker News · 4 小时前 · ▲46 · [原文](<https://twitter.com/mgrczyk/status/2136614860826067238>)\n\n_https://xxcancel.com/mgrczyk/status/2136614860826067238_\n\n**2. AI in 2050: Three obsessions and a utopia**\n\nHacker News · 7 小时前 · ▲113 · [原文](<https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/>)\n\n**3. Running neural nets in Super Mario Bros. via arbitrary code execution**\n\nHacker News · 7 小时前 · ▲72 · [原文](<https://echo.ls/smb1-ace/>)\n\n**4. Publishing Git repos with a static site generator**\n\nSimon Willison · 19 小时前 · [原文](<https://simonwillison.net/2026/Dec/27/git-repos-static/>)\n\n_Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which…_\n\n**5. Endings and Beginnings**\n\nSimon Willison · 20 小时前 · [原文](<https://simonwillison.net/2026/Dec/27/endings-and-beginnings/>)\n\n_Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who…_\n\n**6. You Can't Force People to Fix Things: An Interview with Colin Percival**\n\nSimon Willison · 21 小时前 · [原文](<https://simonwillison.net/2026/Dec/27/hn-51072289/>)\n\n_My comment on You Can't Force People to Fix Things: An Interview with Colin Percival - Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.…_\n"
+}
