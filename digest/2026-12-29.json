@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T07:48:34.316Z",
+  "windowHours": 36,
+  "sourcesTotal": 13,
+  "sourcesOk": 13,
+  "sourcesFailed": [],
+  "itemCount": 18,
+  "translatedCount": 14,
+  "sections": [
+    {
+      "key": "model",
+      "label": "🚀 模型与产品发布",
+      "items": [
+        {
+          "title": "Removing a fraud prevention test from Claude",
+          "titleZh": "从 Claude 中移除欺诈防范测试",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-29T01:18:53.000Z",
+          "points": 435,
+          "discussion": "https://news.ycombinator.com/item?id=51097445"
+        },
+        {
+          "title": "Check if Claude Desktop's hidden device check ran on your computer",
+          "titleZh": "检查是否在您的计算机上运行了 Claude Desktop 的隐藏设备检查",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-28T20:36:56.000Z",
+          "points": 902,
+          "discussion": "https://news.ycombinator.com/item?id=51093851"
+        },
+        {
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "titleZh": "谷歌表示，它正在添加防护措施，以防止 Gemini 削弱加密技术",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+          "summaryZh": "对于科技公司来说，以安全为名限制人工智能模型的能力可能是一个艰难的决定。",
+          "published": "2026-12-27T19:32:22.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "为人工智能立标尺，2026年人工智能“标准周”发布多项成果 - 京报网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LNjNkMlZQdUFGTEU5dDVUaVp0WmRNblVyTGs4aG56VGtJM2JIWEJTMm1namZPd3NXdHMyZ3JhaWdVSjdodDk1ZEFlY1hXZ0xSU2JIZ3d0V0QyRmVWODRCbV9OckFQSGg0NXlrZG9hLUhjZw?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "为人工智能立标尺，2026年人工智能“标准周”发布多项成果 京报网",
+          "summaryZh": "",
+          "published": "2026-12-29T04:58:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "《迈向“更好人工智能”的未来--前沿人工智能国际治理十大问题》报告发布会（2026年12月29日 星期二 - 清华大学公共管理学院",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qaGQ5ZW41ZXZLckNNM3lDb0hHbHo1SVEwRkxJeDlpUTVvTm9GRV9Jamx5LWtkbVZkRzdrTHNpd0tOU0psMDNneXdPVkhvZFpHckI0MWZIWWQyZFY1Wk9sZg?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "《迈向“更好人工智能”的未来--前沿人工智能国际治理十大问题》报告发布会（2026年12月29日 星期二 清华大学公共管理学院",
+          "summaryZh": "",
+          "published": "2026-12-29T03:23:18.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "🔬 研究前沿",
+      "items": [
+        {
+          "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor",
+          "titleZh": "国会研究处审议人工智能和人工智能监管的当前问题，包括对金融服务的影响-消费者金融观察",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services Consumer Finance Monitor",
+          "summaryZh": "美国国会研究处审视人工智能和人工智能监管的当前问题，包括对金融服务的影响《消费者金融观察》",
+          "published": "2026-12-28T21:46:05.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "label": "🏢 公司与行业动向",
+      "items": [
+        {
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "titleZh": "当 OpenAI 为您提供路线图时：2027 年人工智能创始人的 5 大经验教训",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+          "summaryZh": "随着OpenAI和Anthropic拓展新市场，一位风险投资家和两位科技公司高管分享了五条经验，供希望在2027年保持竞争力并取得成功的AI初创公司创始人借鉴。",
+          "published": "2026-12-28T20:33:01.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "titleZh": "2027年，人工智能可能为员工带来的“礼物”是更多需要修补的安全漏洞",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+          "summaryZh": "人工智能尚未带来就业灾难，但它正在挤压初级程序员的生存空间，同时创造了建筑工作岗位，并可能增加对网络威胁防御人才的需求。",
+          "published": "2026-12-28T22:30:28.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Got $5,000 to Invest? 1 Dirt Cheap Artificial Intelligence (AI) Memory Stock to Buy in 2027. - The Motley Fool",
+          "titleZh": "有5000美元可以投资吗？2027年值得买入的1只超低价人工智能（AI）内存股。- The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXJHOExXbE96U3NYMXBGUUY0VWdWRTVKQWhucTFPQTFmQThiY2lEaFRuckotS1pUTkQ3RDZfcFQ3UWpDVExjTGt5NlRTWkVaOXdfd3h1a0xOXzZ0aUo5aG5EYUIwaDNBY2labndBSnRVaFdoelY0MzJ4MjItTGRfeUJ2RjdqMkRLN1pLTk81eG4xV28tTFJmRVhRUHlGOWJYektUSEY3YXdERzJnR08tRnpzLWcwQ0tLb2NMT1dxcjFlamZzcktwOF9CZWxaUQ?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Got $5,000 to Invest? 1 Dirt Cheap Artificial Intelligence (AI) Memory Stock to Buy in 2027. The Motley Fool",
+          "summaryZh": "有 5000 美元可以投资吗？2027年值得买入的1只超低价人工智能（AI）内存股。The Motley Fool",
+          "published": "2026-12-29T07:06:02.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "理解国内首部人工智能法的四个“时间” - 21财经",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenpKZmd5ZXd0dGl6cjRTZjlwWEgwbThBXzhqUXlEX1RETXJ5MTEwVlNkZzBCNWpIVUkwVDVWa29HMjlNV3UxTWxmTWpzUi1IYXMwdmlmcmFWZldxdkJoc2ZvUFh1bi1ld3ZiSEVHTlFTS3lwdl9qVTJqZmwtekdVTW8xNlJaNHFvUkhXRg?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "理解国内首部人工智能法的四个“时间” 21财经",
+          "summaryZh": "",
+          "published": "2026-12-29T06:58:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Can a word-guessing game keep AI under control?",
+          "titleZh": "猜词游戏能让人工智能乖乖听话吗？",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models - but it's not as simple as it sounds.",
+          "summaryZh": "困惑度提供了一种准确衡量尖端人工智能模型能力的方法，但这并不像听起来那么简单。",
+          "published": "2026-12-28T21:27:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "大模型进入芯片设计，国产EDA机会来了？ - 财新",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OZjZweEc1SHlva1EybU9UVjEtcmxRZ1hJeFgwZktiNXJvMVhfQ3hEbGRLZVFHYlgzZjFBWmdOblBzZndJYnVGVmxOVnl3dWZNZkRaRVgtcFlqenRqR2xOakZR?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "大模型进入芯片设计，国产EDA机会来了？ 财新",
+          "summaryZh": "",
+          "published": "2026-12-29T04:45:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "eng",
+      "label": "🛠 工程与开源工具",
+      "items": [
+        {
+          "title": "Fraude - Anthropic Wall of Shame",
+          "titleZh": "欺诈-Anthropic耻辱墙",
+          "url": "https://edison-land.github.io/fraude/?lang=en",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-28T20:39:57.000Z",
+          "points": 484,
+          "discussion": "https://news.ycombinator.com/item?id=51093899"
+        },
+        {
+          "title": "Every \"rogue AI\" incident was prompted to go rogue",
+          "titleZh": "每起“失控人工智能”事件都被诱导失控",
+          "url": "https://emeraldbook.org/news/dec-2526-2/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-29T04:13:21.000Z",
+          "points": 269,
+          "discussion": "https://news.ycombinator.com/item?id=51098769"
+        },
+        {
+          "title": "AI Is Making Everything Sound the Same",
+          "titleZh": "人工智能让一切听起来都一样",
+          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-29T05:47:47.000Z",
+          "points": 100,
+          "discussion": "https://news.ycombinator.com/item?id=51099528"
+        },
+        {
+          "title": "Show HN: Stem Fission, a new music source separation model",
+          "titleZh": "Show HN：Stem Fission，一种新型音乐源分离模型",
+          "url": "https://github.com/facebookresearch/stem-fission",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since that was published, and we worked hard to see how far we could push the quality boundary now. Stem Fission achieves a new state-of-the-art result on the MUSDB18-HQ benchmark. But the result I'm personally most excited about is from our blind listening test. We collected hundreds of ratings from human listeners on the quality of vocal stems, and people rated the outputs of our model just as highly as the ground truth stems (and much higher than prior models). We recently published a research paper on this, and now we’re extremely happy to be open sourcing the weights + inference code under the MIT license! I'd love to hear what you think, what you end up using it for, and if it falls short of other models for anything. Happy to answer questions! Paper: https://arxiv.org/abs/2612.27694 GitHub: https://github.com/facebookresearch/stem-fission Hugging Face: https://huggingface.co/facebook/stem-fission",
+          "summaryZh": "大家好！我是Reuben，我带领的团队打造了Stem Fission，这是一种全新的音乐源分离模型。它会将一首歌曲中的人声/鼓/贝斯/其他乐器分离出来。你们当中有些人可能还记得…",
+          "published": "2026-12-28T21:28:47.000Z",
+          "points": 104,
+          "discussion": "https://news.ycombinator.com/item?id=51094636"
+        },
+        {
+          "title": "Inference Cooperative",
+          "titleZh": "推理合作",
+          "url": "https://inference.coop/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-29T00:18:46.000Z",
+          "points": 75,
+          "discussion": "https://news.ycombinator.com/item?id=51096845"
+        },
+        {
+          "title": "American companies must protect 'open-weight' AI from regulatory capture",
+          "titleZh": "美国公司必须保护“开放权重”人工智能免受监管俘获",
+          "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-28T23:38:45.000Z",
+          "points": 71,
+          "discussion": "https://news.ycombinator.com/item?id=51096430"
+        }
+      ]
+    }
+  ],
+  "markdown": "# 📰 AI 日报 · 2026-12-29\n\n> 18 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 14 条已译\n\n## 🚀 模型与产品发布\n\n**1. 从 Claude 中移除欺诈防范测试**\n\nRemoving a fraud prevention test from Claude · Hacker News · 6 小时前 · ▲435 · [原文](<https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude>)\n\n**2. 检查是否在您的计算机上运行了 Claude Desktop 的隐藏设备检查**\n\nCheck if Claude Desktop's hidden device check ran on your computer · Hacker News · 11 小时前 · ▲902 · [原文](<https://github.com/LayoutXML/Umber-Finch-check>)\n\n**3. 谷歌表示，它正在添加防护措施，以防止 Gemini 削弱加密技术**\n\nGoogle says it’s adding guardrails to prevent Gemini from weakening cryptography · TechCrunch AI · 2 天前 · [原文](<https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/>)\n\n_对于科技公司来说，以安全为名限制人工智能模型的能力可能是一个艰难的决定。_\n\n**4. 为人工智能立标尺，2026年人工智能“标准周”发布多项成果 - 京报网**\n\nGoogle 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMickFVX3lxTE5LNjNkMlZQdUFGTEU5dDVUaVp0WmRNblVyTGs4aG56VGtJM2JIWEJTMm1namZPd3NXdHMyZ3JhaWdVSjdodDk1ZEFlY1hXZ0xSU2JIZ3d0V0QyRmVWODRCbV9OckFQSGg0NXlrZG9hLUhjZw?oc=5>)\n\n_为人工智能立标尺，2026年人工智能“标准周”发布多项成果 京报网_\n\n**5. 《迈向“更好人工智能”的未来--前沿人工智能国际治理十大问题》报告发布会（2026年12月29日 星期二 - 清华大学公共管理学院**\n\nGoogle 新闻中文 · 4 小时前 · [原文](<https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qaGQ5ZW41ZXZLckNNM3lDb0hHbHo1SVEwRkxJeDlpUTVvTm9GRV9Jamx5LWtkbVZkRzdrTHNpd0tOU0psMDNneXdPVkhvZFpHckI0MWZIWWQyZFY1Wk9sZg?oc=5>)\n\n_《迈向“更好人工智能”的未来--前沿人工智能国际治理十大问题》报告发布会（2026年12月29日 星期二 清华大学公共管理学院_\n\n## 🔬 研究前沿\n\n**1. 国会研究处审议人工智能和人工智能监管的当前问题，包括对金融服务的影响-消费者金融观察**\n\nCongressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor · Google News · 10 小时前 · [原文](<https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5>)\n\n_美国国会研究处审视人工智能和人工智能监管的当前问题，包括对金融服务的影响《消费者金融观察》_\n\n## 🏢 公司与行业动向\n\n**1. 当 OpenAI 为您提供路线图时：2027 年人工智能创始人的 5 大经验教训**\n\nWhen OpenAI ships your roadmap: 5 lessons for AI founders in 2027 · TechCrunch AI · 11 小时前 · [原文](<https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/>)\n\n_随着OpenAI和Anthropic拓展新市场，一位风险投资家和两位科技公司高管分享了五条经验，供希望在2027年保持竞争力并取得成功的AI初创公司创始人借鉴。_\n\n**2. 2027年，人工智能可能为员工带来的“礼物”是更多需要修补的安全漏洞**\n\nAI’s gift to workers in 2027 could be more security holes to patch · TechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>)\n\n_人工智能尚未带来就业灾难，但它正在挤压初级程序员的生存空间，同时创造了建筑工作岗位，并可能增加对网络威胁防御人才的需求。_\n\n**3. 有5000美元可以投资吗？2027年值得买入的1只超低价人工智能（AI）内存股。- The Motley Fool**\n\nGot $5,000 to Invest? 1 Dirt Cheap Artificial Intelligence (AI) Memory Stock to Buy in 2027. - The Motley Fool · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXJHOExXbE96U3NYMXBGUUY0VWdWRTVKQWhucTFPQTFmQThiY2lEaFRuckotS1pUTkQ3RDZfcFQ3UWpDVExjTGt5NlRTWkVaOXdfd3h1a0xOXzZ0aUo5aG5EYUIwaDNBY2labndBSnRVaFdoelY0MzJ4MjItTGRfeUJ2RjdqMkRLN1pLTk81eG4xV28tTFJmRVhRUHlGOWJYektUSEY3YXdERzJnR08tRnpzLWcwQ0tLb2NMT1dxcjFlamZzcktwOF9CZWxaUQ?oc=5>)\n\n_有 5000 美元可以投资吗？2027年值得买入的1只超低价人工智能（AI）内存股。The Motley Fool_\n\n**4. 理解国内首部人工智能法的四个“时间” - 21财经**\n\nGoogle 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMijAFBVV95cUxPenpKZmd5ZXd0dGl6cjRTZjlwWEgwbThBXzhqUXlEX1RETXJ5MTEwVlNkZzBCNWpIVUkwVDVWa29HMjlNV3UxTWxmTWpzUi1IYXMwdmlmcmFWZldxdkJoc2ZvUFh1bi1ld3ZiSEVHTlFTS3lwdl9qVTJqZmwtekdVTW8xNlJaNHFvUkhXRg?oc=5>)\n\n_理解国内首部人工智能法的四个“时间” 21财经_\n\n**5. 猜词游戏能让人工智能乖乖听话吗？**\n\nCan a word-guessing game keep AI under control? · TechCrunch AI · 10 小时前 · [原文](<https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>)\n\n_困惑度提供了一种准确衡量尖端人工智能模型能力的方法，但这并不像听起来那么简单。_\n\n**6. 大模型进入芯片设计，国产EDA机会来了？ - 财新**\n\nGoogle 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OZjZweEc1SHlva1EybU9UVjEtcmxRZ1hJeFgwZktiNXJvMVhfQ3hEbGRLZVFHYlgzZjFBWmdOblBzZndJYnVGVmxOVnl3dWZNZkRaRVgtcFlqenRqR2xOakZR?oc=5>)\n\n_大模型进入芯片设计，国产EDA机会来了？ 财新_\n\n## 🛠 工程与开源工具\n\n**1. 欺诈-Anthropic耻辱墙**\n\nFraude - Anthropic Wall of Shame · Hacker News · 11 小时前 · ▲484 · [原文](<https://edison-land.github.io/fraude/?lang=en>)\n\n**2. 每起“失控人工智能”事件都被诱导失控**\n\nEvery \"rogue AI\" incident was prompted to go rogue · Hacker News · 4 小时前 · ▲269 · [原文](<https://emeraldbook.org/news/dec-2526-2/>)\n\n**3. 人工智能让一切听起来都一样**\n\nAI Is Making Everything Sound the Same · Hacker News · 2 小时前 · ▲100 · [原文](<https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/>)\n\n**4. Show HN：Stem Fission，一种新型音乐源分离模型**\n\nShow HN: Stem Fission, a new music source separation model · Hacker News · 10 小时前 · ▲104 · [原文](<https://github.com/facebookresearch/stem-fission>)\n\n_大家好！我是Reuben，我带领的团队打造了Stem Fission，这是一种全新的音乐源分离模型。它会将一首歌曲中的人声/鼓/贝斯/其他乐器分离出来。你们当中有些人可能还记得…_\n\n**5. 推理合作**\n\nInference Cooperative · Hacker News · 7 小时前 · ▲75 · [原文](<https://inference.coop/>)\n\n**6. 美国公司必须保护“开放权重”人工智能免受监管俘获**\n\nAmerican companies must protect 'open-weight' AI from regulatory capture · Hacker News · 8 小时前 · ▲71 · [原文](<https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/>)\n"
+}

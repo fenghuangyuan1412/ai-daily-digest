@@ -1,103 +1,105 @@
-# 📰 AI 日报 · 2026-12-28
+# 📰 AI 日报 · 2026-12-29
 
-> 18 条 · 13/13 个源正常 · 覆盖最近 36 小时
+> 18 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 14 条已译
 
 ## 🚀 模型与产品发布
 
-**1. Anthropic engineer confirms putting a trojan in Claude Desktop**
+**1. 从 Claude 中移除欺诈防范测试**
 
-Hacker News · 5 小时前 · ▲1010 · [原文](<https://twitter.com/addyosmani/status/2137276318526148657>)
+Removing a fraud prevention test from Claude · Hacker News · 6 小时前 · ▲435 · [原文](<https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude>)
 
-**2. Anthropic engineer: "Claude should be allowed to kill in some circumstances"**
+**2. 检查是否在您的计算机上运行了 Claude Desktop 的隐藏设备检查**
 
-Hacker News · 8 小时前 · ▲279 · [原文](<https://twitter.com/nicodalporto/status/2137242152950452287>)
+Check if Claude Desktop's hidden device check ran on your computer · Hacker News · 11 小时前 · ▲902 · [原文](<https://github.com/LayoutXML/Umber-Finch-check>)
 
-**3. Anthropic trying to hide submissions on HN wrt kill authority for Claude**
+**3. 谷歌表示，它正在添加防护措施，以防止 Gemini 削弱加密技术**
 
-Hacker News · 5 小时前 · ▲291 · [原文](<https://news.ycombinator.com/item?id=51080871>)
+Google says it’s adding guardrails to prevent Gemini from weakening cryptography · TechCrunch AI · 2 天前 · [原文](<https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/>)
 
-_Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15…_
+_对于科技公司来说，以安全为名限制人工智能模型的能力可能是一个艰难的决定。_
 
-**4. Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'**
+**4. 为人工智能立标尺，2026年人工智能“标准周”发布多项成果 - 京报网**
 
-Hacker News · 7 小时前 · ▲152 · [原文](<https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934>)
+Google 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMickFVX3lxTE5LNjNkMlZQdUFGTEU5dDVUaVp0WmRNblVyTGs4aG56VGtJM2JIWEJTMm1namZPd3NXdHMyZ3JhaWdVSjdodDk1ZEFlY1hXZ0xSU2JIZ3d0V0QyRmVWODRCbV9OckFQSGg0NXlrZG9hLUhjZw?oc=5>)
 
-**5. Anthropic engineer argues Claude should have conditional lethal authority**
+_为人工智能立标尺，2026年人工智能“标准周”发布多项成果 京报网_
 
-Hacker News · 7 小时前 · ▲151 · [原文](<https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes>)
+**5. 《迈向“更好人工智能”的未来--前沿人工智能国际治理十大问题》报告发布会（2026年12月29日 星期二 - 清华大学公共管理学院**
 
-**6. Dedicated cryptanalysis safeguards for Gemini**
+Google 新闻中文 · 4 小时前 · [原文](<https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qaGQ5ZW41ZXZLckNNM3lDb0hHbHo1SVEwRkxJeDlpUTVvTm9GRV9Jamx5LWtkbVZkRzdrTHNpd0tOU0psMDNneXdPVkhvZFpHckI0MWZIWWQyZFY1Wk9sZg?oc=5>)
 
-Google DeepMind · 17 小时前 · [原文](<https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/>)
+_《迈向“更好人工智能”的未来--前沿人工智能国际治理十大问题》报告发布会（2026年12月29日 星期二 清华大学公共管理学院_
+
+## 🔬 研究前沿
+
+**1. 国会研究处审议人工智能和人工智能监管的当前问题，包括对金融服务的影响-消费者金融观察**
+
+Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor · Google News · 10 小时前 · [原文](<https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5>)
+
+_美国国会研究处审视人工智能和人工智能监管的当前问题，包括对金融服务的影响《消费者金融观察》_
 
 ## 🏢 公司与行业动向
 
-**1. Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’**
+**1. 当 OpenAI 为您提供路线图时：2027 年人工智能创始人的 5 大经验教训**
 
-TechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/>)
+When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 · TechCrunch AI · 11 小时前 · [原文](<https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/>)
 
-_A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."_
+_随着OpenAI和Anthropic拓展新市场，一位风险投资家和两位科技公司高管分享了五条经验，供希望在2027年保持竞争力并取得成功的AI初创公司创始人借鉴。_
 
-**2. 新华社消息丨人工智能法草案等一批法律案提请全国人大常委会会议审议 - 新华网**
+**2. 2027年，人工智能可能为员工带来的“礼物”是更多需要修补的安全漏洞**
 
-Google 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMid0FVX3lxTE1yOWlDWjhwb2NfRF9WU1BnYjVJbDItcHVMZEZJbjY3NWJPNWZNcGhLZUF4di1DelpRSWpZbWRvdDlma3ZOVGY1M3g5eXZsUTJjV29vZzl6YktyOFY0Sk53cU44NTdfOGxRRzhMTUxFcmZaTUltWHVB?oc=5>)
+AI’s gift to workers in 2027 could be more security holes to patch · TechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>)
 
-_新华社消息丨人工智能法草案等一批法律案提请全国人大常委会会议审议 新华网_
+_人工智能尚未带来就业灾难，但它正在挤压初级程序员的生存空间，同时创造了建筑工作岗位，并可能增加对网络威胁防御人才的需求。_
 
-**3. 2026中关村人工智能OPC创业者大会在海淀成功举办 - 国际科技创新中心**
+**3. 有5000美元可以投资吗？2027年值得买入的1只超低价人工智能（AI）内存股。- The Motley Fool**
 
-Google 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHJSSXl4djBFZ2hIY3Iyd3J1eWxaZzVXcVpEZE1oYjlhZm9KRHFJOVlBRU1uUTdEZDVybkJORUFmWFR6SFBNLUtEZTFKZEMtVHBNOG4yQjc3U3c1UEgxQzJqWk9UbThiWWVvU3FwYVJ6b1BMM0FaM01GZVkxOXdNODlB?oc=5>)
+Got $5,000 to Invest? 1 Dirt Cheap Artificial Intelligence (AI) Memory Stock to Buy in 2027. - The Motley Fool · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXJHOExXbE96U3NYMXBGUUY0VWdWRTVKQWhucTFPQTFmQThiY2lEaFRuckotS1pUTkQ3RDZfcFQ3UWpDVExjTGt5NlRTWkVaOXdfd3h1a0xOXzZ0aUo5aG5EYUIwaDNBY2labndBSnRVaFdoelY0MzJ4MjItTGRfeUJ2RjdqMkRLN1pLTk81eG4xV28tTFJmRVhRUHlGOWJYektUSEY3YXdERzJnR08tRnpzLWcwQ0tLb2NMT1dxcjFlamZzcktwOF9CZWxaUQ?oc=5>)
 
-_2026中关村人工智能OPC创业者大会在海淀成功举办 国际科技创新中心_
+_有 5000 美元可以投资吗？2027年值得买入的1只超低价人工智能（AI）内存股。The Motley Fool_
 
-**4. Prime Video’s 24-Part Dystopian Sci-Fi Thriller Delivers A Masterclass In Artificial Intelligence - ScreenRant**
+**4. 理解国内首部人工智能法的四个“时间” - 21财经**
 
-Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGRLWU9uMGF6d1NWSjQ0NVV3OElZcnMtUXRxU0V1c3FCSncyRVNVR3Vpd0JtTTBBSE1tUFZXdUJaN0UtREN6Y3FadHplcGN6em0wRkFFdWpfM2FURm9uX3JJbk03dEJEQWdsXzgzY3BkM2k4OHZpQVRQaW1KTGpwTTdORThYbTVGOFlmRllfNEVMc1oxRk5kRQ?oc=5>)
+Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMijAFBVV95cUxPenpKZmd5ZXd0dGl6cjRTZjlwWEgwbThBXzhqUXlEX1RETXJ5MTEwVlNkZzBCNWpIVUkwVDVWa29HMjlNV3UxTWxmTWpzUi1IYXMwdmlmcmFWZldxdkJoc2ZvUFh1bi1ld3ZiSEVHTlFTS3lwdl9qVTJqZmwtekdVTW8xNlJaNHFvUkhXRg?oc=5>)
 
-_Prime Video’s 24-Part Dystopian Sci-Fi Thriller Delivers A Masterclass In Artificial Intelligence ScreenRant_
+_理解国内首部人工智能法的四个“时间” 21财经_
 
-**5. FEATURE -EARLY BIRD TICKET DEADLINE closing soon for Savannah’s Artificial Intelligence Event - Savannah Business Journal**
+**5. 猜词游戏能让人工智能乖乖听话吗？**
 
-Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMirAJBVV95cUxPWXFmcWswekxQVGZEODlkdkVUT2t1MWlFZXNHU0VRcHltM2lXbVVPckRmRHk5X0FLdTd4anRuYVp2RUJKbFQxU0wtM2E2TkxuU1NBZ19wTTZ5NC0wNTEyanBXVTJBZTk4Z2hUa01NWU10U19nRGxzM2paSmVSU25VY2JKLUpjT0EzUkhvOUNLcW1zU2dqSU9xOWlKMHpkelB1aTgtTGl4UTdYVm1MNS1VVm8tWUEyYWVzNkduZVhON1dFQ3NuLXVwUWVLdXA1NHVVOW5ocHhDUkVUdDZsaUhURmpqU2xOZ1pwVXM1eHk1UmpqRjZjVkpCRE5qbWVYd0Jfbm1QWVo1MWdHUWNfX0VDYThndE5YV2dEYVBzT3dGUXpLWTFQTUpHQ3VzdWQ?oc=5>)
+Can a word-guessing game keep AI under control? · TechCrunch AI · 10 小时前 · [原文](<https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>)
 
-_FEATURE -EARLY BIRD TICKET DEADLINE closing soon for Savannah’s Artificial Intelligence Event Savannah Business Journal_
+_困惑度提供了一种准确衡量尖端人工智能模型能力的方法，但这并不像听起来那么简单。_
 
-**6. 保定校区举办“人工智能赋能工作效率提升”组织员专题培训 - 华北电力大学**
+**6. 大模型进入芯片设计，国产EDA机会来了？ - 财新**
 
-Google 新闻中文 · 4 小时前 · [原文](<https://news.google.com/rss/articles/CBMidkFVX3lxTFBmVUhCcW5WVzRvVGVTcTBxYzNkcDZQRHcxb0RRa0lBYXpYTkREQTIxWHl5UHBWSkxseTIwc0hOWEE3RVNtdnk0eHpyelRrQTJPNVgzNjZXSUtCOHlHQnNuNjVQR2xWUFhKRlVCb1UzcnBFT1BKVWc?oc=5>)
+Google 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OZjZweEc1SHlva1EybU9UVjEtcmxRZ1hJeFgwZktiNXJvMVhfQ3hEbGRLZVFHYlgzZjFBWmdOblBzZndJYnVGVmxOVnl3dWZNZkRaRVgtcFlqenRqR2xOakZR?oc=5>)
 
-_保定校区举办“人工智能赋能工作效率提升”组织员专题培训 华北电力大学_
+_大模型进入芯片设计，国产EDA机会来了？ 财新_
 
 ## 🛠 工程与开源工具
 
-**1. ‘The elite who are in control do not need to be human,’ says Anthropic engineer**
+**1. 欺诈-Anthropic耻辱墙**
 
-Hacker News · 4 小时前 · ▲46 · [原文](<https://twitter.com/mgrczyk/status/2136614860826067238>)
+Fraude - Anthropic Wall of Shame · Hacker News · 11 小时前 · ▲484 · [原文](<https://edison-land.github.io/fraude/?lang=en>)
 
-_https://xxcancel.com/mgrczyk/status/2136614860826067238_
+**2. 每起“失控人工智能”事件都被诱导失控**
 
-**2. AI in 2050: Three obsessions and a utopia**
+Every "rogue AI" incident was prompted to go rogue · Hacker News · 4 小时前 · ▲269 · [原文](<https://emeraldbook.org/news/dec-2526-2/>)
 
-Hacker News · 7 小时前 · ▲113 · [原文](<https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/>)
+**3. 人工智能让一切听起来都一样**
 
-**3. Running neural nets in Super Mario Bros. via arbitrary code execution**
+AI Is Making Everything Sound the Same · Hacker News · 2 小时前 · ▲100 · [原文](<https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/>)
 
-Hacker News · 7 小时前 · ▲72 · [原文](<https://echo.ls/smb1-ace/>)
+**4. Show HN：Stem Fission，一种新型音乐源分离模型**
 
-**4. Publishing Git repos with a static site generator**
+Show HN: Stem Fission, a new music source separation model · Hacker News · 10 小时前 · ▲104 · [原文](<https://github.com/facebookresearch/stem-fission>)
 
-Simon Willison · 19 小时前 · [原文](<https://simonwillison.net/2026/Dec/27/git-repos-static/>)
+_大家好！我是Reuben，我带领的团队打造了Stem Fission，这是一种全新的音乐源分离模型。它会将一首歌曲中的人声/鼓/贝斯/其他乐器分离出来。你们当中有些人可能还记得…_
 
-_Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's " dumb protocol ", which…_
+**5. 推理合作**
 
-**5. Endings and Beginnings**
+Inference Cooperative · Hacker News · 7 小时前 · ▲75 · [原文](<https://inference.coop/>)
 
-Simon Willison · 20 小时前 · [原文](<https://simonwillison.net/2026/Dec/27/endings-and-beginnings/>)
+**6. 美国公司必须保护“开放权重”人工智能免受监管俘获**
 
-_Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who…_
-
-**6. You Can't Force People to Fix Things: An Interview with Colin Percival**
-
-Simon Willison · 21 小时前 · [原文](<https://simonwillison.net/2026/Dec/27/hn-51072289/>)
-
-_My comment on You Can't Force People to Fix Things: An Interview with Colin Percival - Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.…_
+American companies must protect 'open-weight' AI from regulatory capture · Hacker News · 8 小时前 · ▲71 · [原文](<https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/>)
