@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T07:29:17.690Z",
+  "windowHours": 36,
+  "sourcesTotal": 13,
+  "sourcesOk": 13,
+  "sourcesFailed": [],
+  "itemCount": 22,
+  "translatedCount": 20,
+  "sections": [
+    {
+      "key": "model",
+      "label": "🚀 模型与产品发布",
+      "items": [
+        {
+          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "titleZh": "Claude Opus 5.6 基于自身的道德判断，悄然破坏了项目",
+          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-30T04:39:27.000Z",
+          "points": 206,
+          "discussion": "https://news.ycombinator.com/item?id=51114459"
+        },
+        {
+          "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+          "titleZh": "Claude删除了作品。Anthropic申请了专利。您在背黑锅",
+          "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-29T19:02:16.000Z",
+          "points": 87,
+          "discussion": "https://news.ycombinator.com/item?id=51108219"
+        },
+        {
+          "title": "Trust in Claude Is Eroding",
+          "titleZh": "对Claude的信任正在削弱",
+          "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-29T20:46:58.000Z",
+          "points": 97,
+          "discussion": "https://news.ycombinator.com/item?id=51109718"
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "🔬 研究前沿",
+      "items": [
+        {
+          "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+          "titleZh": "没有固定方法的偏好征询：使用先验数据拟合网络推断多准则方法及其参数",
+          "url": "https://arxiv.org/abs/2612.45468",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters. We propose to infer the method together with its parameters. A prior-data fitted network is a neural network trained once on simulated decision makers. It receives the answered questions and returns, in a single evaluation, a posterior probability for each of six methods and a distribution over the parameters of each of them. The simulated decision makers answer with noise, and may be indifferent or unable to compare. The next question can be chosen as the most informative about the method or about its parameters. With chosen questions, the most probable method is the true one for 56% of simulated decision makers after 10 answers and for 80% after 25. These shares are those of the posterior computed by sequential Monte Carlo, which suggests that they are limited by the information in the answers and not by the network. The set of the most probable methods that gathers 80% of the probability holds 2.8 methods after 10 answers and 1.7 after 25, and contains the true method for about nine decision makers in ten. The ranking of the elicited model agrees with that of the decision maker almost as well as when the true method is given, and better than when one method is assumed for all decision makers.",
+          "summaryZh": "多准则决策辅助中的征询程序根据决策者对几个问题的回答来推断方法的参数。方法通常在征询开始前就已确定，而答案…",
+          "published": "2026-12-30T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+          "titleZh": "一个 LLM 可以路由多少个代理？生产多代理路由系统中的准确性、延迟和成本",
+          "url": "https://arxiv.org/abs/2612.45484",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost. Several work investigated finetuning retrieval models with a large collection of curated tool-use datasets or enriching embedded texts with agent pre-execution traces. However, these solutions are not deployment friendly in practical applications. The current work employs a three-staged, training-free approach that combines semantic search, cross-encoder reranker and LLM selection, all using the off-the-shelf models. The approach is validated on an internal, real-world enterprise routing dataset (1.2K+ sub-agents) curated from the production traffic at AWS Support. The results demonstrate that the three-stage approach strike balance between routing performance, latency and cost despite its simplicity, elevating the routing performance of the smaller Haiku 4.5 model to Opus 4.8 level with only 10% of the Opus model cost. On a public benchmark (9.7K+ sub-agents), our training-free approach reaches performance comparable to the fine-tuned model. We share learning from the production deployment, along with several ablation study and investigation on the effective capacity that LLM can route over, providing insights and practical guidance for practitioners building agent routing for multi-agent systems at scale.",
+          "summaryZh": "随着子代理（工具或技能）的快速增加，大规模路由成为构建有效多代理系统的关键瓶颈。在原生函数调用界面中列出所有子代理，或…",
+          "published": "2026-12-30T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+          "titleZh": "标签并非真相：重新思考我们如何评估企业代理的 LLM 判断者",
+          "url": "https://arxiv.org/abs/2612.45506",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating procedures (SOPs). One judge serves many agents across business domains, so the SOP is the only business knowledge it has. A run therefore counts as a success only if it followed the SOP. Yet judges are usually validated by how often they agree with benchmark labels, and for procedure benchmarks those labels check only the end state or the final output. In order to close this gap, in this paper we make three contributions. First, we introduce a family of SOP-grounded judges that combine the full SOP with light guidance, a domain-independent seven-rule rubric, and worked examples. Second, we build human-annotated labels for every test run of four public benchmarks, and show that the benchmark label disagrees with them on 23% of our sampled runs. Judges tuned on benchmark labels therefore look best against those labels (81%) but fall to 76% against the human-annotated labels. Third, we map which judge design works for which kind of SOP. For policy SOPs, the SOP with light guidance is enough (90% on $\\tau^2$-bench), and a generic rubric adds little. For decision-procedure SOPs, neither the SOP alone (71%) nor a rubric (68%) suffices. The judge needs worked examples (84%), and when the same examples carry checked instead of benchmark labels, accuracy rises from 87% to 89%. Planted defects confirm that the rubric makes judges stricter. Disagreements with benchmark labels should be reviewed, not counted as judge errors.",
+          "summaryZh": "可靠的 LLM 判断器是不断发展的企业代理审计和更新发布层的潜在基石。我们研究了这些评判者是否能够将成功的结果与符合标准的结果区分开来。…",
+          "published": "2026-12-30T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+          "titleZh": "ScattSBDD：用于基于结构的药物设计的多尺度图散射增强扩散模型",
+          "url": "https://arxiv.org/abs/2612.45519",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during denoising. The scattering loss compares the spatial organisation of atomic features in predicted and native ligands across four wavelet scales without introducing trainable parameters. We prove that this loss can distinguish configurations with identical coordinate and pairwise-distance reconstruction errors. For each model, we selected the checkpoint with the lowest diffusion validation loss from a single training run. The selected checkpoints differed in the number of optimiser updates. Each model generated 100 ligands per pocket for 530 matched pockets from the PDBbind v2020 refined set. Before relaxation, the mean Wasserstein-1 distance between generated and native bond-length distributions decreased from 0.155742 angstroms with DiffSBDD to 0.081435 angstroms with ScattSBDD, a reduction of 47.71% (95% paired bootstrap confidence interval 47.02-48.40%). The corresponding reduction for bond angles was 15.30% (95% confidence interval 14.55-16.05%). RDKit validity increased from 88.07% to 90.34%. In a separate exploratory SELFIES study, adding scattering similarity to synthetic accessibility (SA) scoring increased the proportion of candidates meeting both similarity and SA thresholds from 15.19% to 25.31% for four lower-SA references (16 matched reference-seed pairs). This proportion remained near zero for three higher-SA references. On PDBbind, the ScattSBDD checkpoint improved bond-length agreement in all 530 pockets. The reduction in mean distance remained at least 45.16% after excluding any 100 pockets.",
+          "summaryZh": "DiffSBDD等口袋条件扩散模型会在分配共价键之前生成原子坐标和原子类型。我们推出了ScattSBDD，它使用几何散射来监督配体几何形状…",
+          "published": "2026-12-30T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+          "titleZh": "一种由人工智能增强的建筑维护整体方法",
+          "url": "https://arxiv.org/abs/2612.45553",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions. Its quality depends on links that are rarely checked together: equipment, requirements, maintenance routines, assignments, occurrences and calendar. This paper formalises a maintenance-plan restructuring method developed and applied by the author across a portfolio of multi-technical commercial sites, with the assistance of large language models (LLMs). It does not claim a discovery; it provides a reproducible description of the method, states its assumptions and evaluates its verifiable components. We propose (i) a relational, temporal and traceable data model of the asset base; (ii) a definition of coverage based on required operations rather than on the number of assigned routines; (iii) a workload model distinguishing fixed and per-unit times; (iv) a mixed-integer linear programming (MILP) formulation of the calendar anchoring of plans, together with necessary feasibility conditions; (v) an explicit division of tasks between LLM assistance and deterministic computation. On an anonymised real schedule spanning 53 weeks, a simulated rebalancing of the anchors reduces the number of weeks outside the [25; 45] h management band from 24 to 1 at constant annual workload (about 1,800 h); the remaining week corresponds to an imposed load, consistent with a lower bound established in the paper. On 20 synthetic instances, the MILP solution reduces the weekly peak by 3.8 h on average compared with a greedy heuristic (paired Wilcoxon test, p < 1e-5). The specific contribution of LLMs is not measured here; we propose a protocol to evaluate it.",
+          "summaryZh": "在商业建筑中，预防性维护计划是将对技术资产基础的了解转化为计划内干预措施的工具。其质量取决于很少一起检查的环节：…",
+          "published": "2026-12-30T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "label": "🏢 公司与行业动向",
+      "items": [
+        {
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "titleZh": "Meta一直在宣扬一个关于人工智能的美好故事，但私下里，其首席人工智能官却描绘了一幅截然不同的图景。",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+          "summaryZh": "如果您还认为有什么东西是私密的，不妨问问亚历山大·王（Alexandr Wang）他今天过得怎么样。",
+          "published": "2026-12-30T00:02:26.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "titleZh": "自2023年以来，英伟达对初创企业下注最大的一笔投资，从人工智能实验室到机器人",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+          "summaryZh": "在过去几年里，英伟达利用其不断膨胀的财富投资了100多家人工智能初创公司。以下是这家半导体巨头的最大投资。",
+          "published": "2026-12-29T16:05:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "titleZh": "我们挖掘、我们追问、我们发布：我们最喜爱的2026年独家新闻",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+          "summaryZh": "以下是我们最喜爱的一些文章，涉及网络安全与防御、人工智能、电动汽车和自动驾驶汽车、风险投资以及气候科技。",
+          "published": "2026-12-29T23:23:56.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "AI时代的体验之争，中国平安何以领先？ - 新浪网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNem9HSVlxdXBIVDhVMnZMRk9tZ1pYU0JGSVNkT2drMUJQT0lnYm11cVlWT2cxTDdmN3luOTNfUk04V3lHWTU3Yk9Xb1d0QWdURzliT2kyS3N4UUZKLVZFZm1sMHZlSVBWUnA3MXZXVVQweE1icmMwSWVidUJfS3FqVThR?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "AI时代的体验之争，中国平安何以领先？ 新浪网",
+          "summaryZh": "",
+          "published": "2026-12-30T06:38:50.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "谷歌确认两款人工智能模型代码被盗 - 中国日报网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pclczZ3A4c2RuRWNrUEJ0Tl9MUXBpbmt6dTJsVDYxTUY4YmdEQnplMm9rV2d2T1dtTlMyc29MTkdlOXNZN2VYNVRsSFhNczc1bjdTWmJldjBrODY4LTYtTmdRaDQ4ZTdqcU1tLWRkV0diNk1QWWU0YVotU0k?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "谷歌确认两款人工智能模型代码被盗 中国日报网",
+          "summaryZh": "",
+          "published": "2026-12-30T05:43:34.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "eng",
+      "label": "🛠 工程与开源工具",
+      "items": [
+        {
+          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "titleZh": "人工智能艺术家遭遇滑铁卢：Spotify上最受欢迎的人工智能艺人在6个月内失去了68%的听众",
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-30T02:47:06.000Z",
+          "points": 82,
+          "discussion": "https://news.ycombinator.com/item?id=51113632"
+        },
+        {
+          "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+          "titleZh": "人工智能主导 Hacker News：所有头条新闻都与人工智能相关，其中 6 条与 Anthropic 有关",
+          "url": "https://news.ycombinator.com/item?id=51109643",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about privacy, surveillanc and censorship. * Time to DeClaude * Unauthorized exfiltration from a testing environment - Google * Check if Claude Desktop's hidden device check ran on your computer * Removing a fraud prevention test from Claude * I'm starting to feel like I need a lawyer present when talking to Claude * OpenRouter for Uncensored Models * Sony updates PlayStation privacy policy with AI rules users can't opt out of * Anthropic removes Claude feature that silently scanned your devices * Fraude - Anthropic Wall of Shame * Every \"rogue AI\" incident was prompted to go rogue",
+          "summaryZh": "Hacker News上24小时内最热门的10篇报道都与人工智能有关，其中6篇涉及Anthropic和Claude。讨论的焦点不是人工智能创新，而是隐私、监控和审查。*是时候DeClaude了*…",
+          "published": "2026-12-29T20:40:52.000Z",
+          "points": 58,
+          "discussion": "https://news.ycombinator.com/item?id=51109643"
+        },
+        {
+          "title": "Two New Anthropic Fingerprinting Software Found - Sift and Glistening Summit",
+          "titleZh": "发现两款新的 Anthropic 指纹软件-Sift 和 Glistening Summit",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-29T22:54:00.000Z",
+          "points": 43,
+          "discussion": "https://news.ycombinator.com/item?id=51111464"
+        },
+        {
+          "title": "Ask HN: What is the end game of AI?",
+          "titleZh": "问HN：人工智能的终局是什么？",
+          "url": "https://news.ycombinator.com/item?id=51108165",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they do will envelop the whole scope of entire jobs. Will eventually all work be done by AI? I can't imagine most humans would feel safe in a world where they are completely useless. Do you think OpenAI and Anthropic will stop AI development before this point?",
+          "summaryZh": "似乎随着人工智能模型的不断改进，它们可以在没有人类干预的情况下完成越来越多的工作。目前，AI模型被用作问答助手以及任务执行者，但最终它们所执行的任务…",
+          "published": "2026-12-29T18:59:30.000Z",
+          "points": 61,
+          "discussion": "https://news.ycombinator.com/item?id=51108165"
+        },
+        {
+          "title": "Jarvis",
+          "titleZh": "贾维斯",
+          "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+          "summaryZh": "使用 OpenAI 的 Skydive 在我的 Mac 上通过语音控制 Bambu Studio，大声描述一个简单的 3D 物体，然后它就会建模并将模型发送到打印机，这简直是我体验过的最像钢铁侠贾维斯的体验。标签：…",
+          "published": "2026-12-30T01:28:11.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Quoting Amos Wenger",
+          "titleZh": "引用Amos Wenger的话",
+          "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . - Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
+          "summaryZh": "我确实喜欢手工编写代码，就像我二十多岁时喜欢争论从零开始的索引优于从一开始的索引一样。你的情况可能有所不同：你有权坚持自己的坚定信念，…",
+          "published": "2026-12-30T01:19:23.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "ideas",
+      "label": "💭 观点与深度",
+      "items": [
+        {
+          "title": "Why Anthropic is a bad company",
+          "titleZh": "为什么Anthropic是一家糟糕的公司",
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-29T18:35:08.000Z",
+          "points": 690,
+          "discussion": "https://news.ycombinator.com/item?id=51107845"
+        },
+        {
+          "title": "OPINIONS: Artificial intelligence misses the human connection in local reporting - The Dahlonega Nugget",
+          "titleZh": "观点：人工智能在地方新闻报道中缺乏人际联系——《达洛尼加金块报》",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeGR4UUZIYWRMbTI1M0p3VUozZTctRjZqMFg2M21EMVUzalZRR0xnS3RaTGlZNWR5VTAzdkdPdVlQdkotb200dnFDZUo4TS1MMlBRdHFNeHZUQUZjS01jaGZCMi1LVVVZR3YwMjlHNjZvcnN4NnZsVTFlTHNfN0tjc0xoUDRFWkZqZHAyM0RDbVdaNjV3RVhua2lpYWk5NDk2R25YUXlQQ1VXRk9rSEVKNXZneDN0VDdfYWRIZ0tsaEVhbE9H?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "OPINIONS: Artificial intelligence misses the human connection in local reporting The Dahlonega Nugget",
+          "summaryZh": "观点：人工智能在地方报道中缺乏人际联系《达洛尼加金块报》",
+          "published": "2026-12-30T05:30:07.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Four predictions for cybersecurity in 2027",
+          "titleZh": "2027年网络安全的四大预测",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates-some rushed out to fix AI-discovered flaws-hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+          "summaryZh": "在2026年的最后阶段，似乎每天都有新的宕机、数据泄露、漏洞或网络攻击的消息。就连世界上最大的公司或政府机构也未能幸免。仅在一个星期内…",
+          "published": "2026-12-29T10:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    }
+  ],
+  "markdown": "# 📰 AI 日报 · 2026-12-30\n\n> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 20 条已译\n\n## 🚀 模型与产品发布\n\n**1. Claude Opus 5.6 基于自身的道德判断，悄然破坏了项目**\n\nClaude Opus 5.6 silently sabotaged project over its own ethical judgments · Hacker News · 3 小时前 · ▲206 · [原文](<https://twitter.com/GeorgeLubaretsi/status/2138044288638337072>)\n\n**2. Claude删除了作品。Anthropic申请了专利。您在背黑锅**\n\nClaude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag · Hacker News · 12 小时前 · ▲87 · [原文](<https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability>)\n\n**3. 对Claude的信任正在削弱**\n\nTrust in Claude Is Eroding · Hacker News · 11 小时前 · ▲97 · [原文](<https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding>)\n\n## 🔬 研究前沿\n\n**1. 没有固定方法的偏好征询：使用先验数据拟合网络推断多准则方法及其参数**\n\nPreference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45468>)\n\n_多准则决策辅助中的征询程序根据决策者对几个问题的回答来推断方法的参数。方法通常在征询开始前就已确定，而答案…_\n\n**2. 一个 LLM 可以路由多少个代理？生产多代理路由系统中的准确性、延迟和成本**\n\nHow Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45484>)\n\n_随着子代理（工具或技能）的快速增加，大规模路由成为构建有效多代理系统的关键瓶颈。在原生函数调用界面中列出所有子代理，或…_\n\n**3. 标签并非真相：重新思考我们如何评估企业代理的 LLM 判断者**\n\nThe Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45506>)\n\n_可靠的 LLM 判断器是不断发展的企业代理审计和更新发布层的潜在基石。我们研究了这些评判者是否能够将成功的结果与符合标准的结果区分开来。…_\n\n**4. ScattSBDD：用于基于结构的药物设计的多尺度图散射增强扩散模型**\n\nScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45519>)\n\n_DiffSBDD等口袋条件扩散模型会在分配共价键之前生成原子坐标和原子类型。我们推出了ScattSBDD，它使用几何散射来监督配体几何形状…_\n\n**5. 一种由人工智能增强的建筑维护整体方法**\n\nAn AI-Augmented Holistic Approach to Building Maintenance · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45553>)\n\n_在商业建筑中，预防性维护计划是将对技术资产基础的了解转化为计划内干预措施的工具。其质量取决于很少一起检查的环节：…_\n\n## 🏢 公司与行业动向\n\n**1. Meta一直在宣扬一个关于人工智能的美好故事，但私下里，其首席人工智能官却描绘了一幅截然不同的图景。**\n\nMeta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture · TechCrunch AI · 7 小时前 · [原文](<https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/>)\n\n_如果您还认为有什么东西是私密的，不妨问问亚历山大·王（Alexandr Wang）他今天过得怎么样。_\n\n**2. 自2023年以来，英伟达对初创企业下注最大的一笔投资，从人工智能实验室到机器人**\n\nNvidia’s biggest startup bets since 2023, from AI labs to robots · TechCrunch AI · 15 小时前 · [原文](<https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/>)\n\n_在过去几年里，英伟达利用其不断膨胀的财富投资了100多家人工智能初创公司。以下是这家半导体巨头的最大投资。_\n\n**3. 我们挖掘、我们追问、我们发布：我们最喜爱的2026年独家新闻**\n\nWe dug, we pestered, we published: our favorite scoops of 2026 · TechCrunch AI · 8 小时前 · [原文](<https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/>)\n\n_以下是我们最喜爱的一些文章，涉及网络安全与防御、人工智能、电动汽车和自动驾驶汽车、风险投资以及气候科技。_\n\n**4. AI时代的体验之争，中国平安何以领先？ - 新浪网**\n\nGoogle 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiggFBVV95cUxNem9HSVlxdXBIVDhVMnZMRk9tZ1pYU0JGSVNkT2drMUJQT0lnYm11cVlWT2cxTDdmN3luOTNfUk04V3lHWTU3Yk9Xb1d0QWdURzliT2kyS3N4UUZKLVZFZm1sMHZlSVBWUnA3MXZXVVQweE1icmMwSWVidUJfS3FqVThR?oc=5>)\n\n_AI时代的体验之争，中国平安何以领先？ 新浪网_\n\n**5. 谷歌确认两款人工智能模型代码被盗 - 中国日报网**\n\nGoogle 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMifEFVX3lxTE5pclczZ3A4c2RuRWNrUEJ0Tl9MUXBpbmt6dTJsVDYxTUY4YmdEQnplMm9rV2d2T1dtTlMyc29MTkdlOXNZN2VYNVRsSFhNczc1bjdTWmJldjBrODY4LTYtTmdRaDQ4ZTdqcU1tLWRkV0diNk1QWWU0YVotU0k?oc=5>)\n\n_谷歌确认两款人工智能模型代码被盗 中国日报网_\n\n## 🛠 工程与开源工具\n\n**1. 人工智能艺术家遭遇滑铁卢：Spotify上最受欢迎的人工智能艺人在6个月内失去了68%的听众**\n\nAI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months · Hacker News · 5 小时前 · ▲82 · [原文](<https://soullessmusic.com/articles/biggest-ai-artists-december-2026>)\n\n**2. 人工智能主导 Hacker News：所有头条新闻都与人工智能相关，其中 6 条与 Anthropic 有关**\n\nAI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic · Hacker News · 11 小时前 · ▲58 · [原文](<https://news.ycombinator.com/item?id=51109643>)\n\n_Hacker News上24小时内最热门的10篇报道都与人工智能有关，其中6篇涉及Anthropic和Claude。讨论的焦点不是人工智能创新，而是隐私、监控和审查。*是时候DeClaude了*…_\n\n**3. 发现两款新的 Anthropic 指纹软件-Sift 和 Glistening Summit**\n\nTwo New Anthropic Fingerprinting Software Found - Sift and Glistening Summit · Hacker News · 9 小时前 · ▲43 · [原文](<https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/>)\n\n**4. 问HN：人工智能的终局是什么？**\n\nAsk HN: What is the end game of AI? · Hacker News · 12 小时前 · ▲61 · [原文](<https://news.ycombinator.com/item?id=51108165>)\n\n_似乎随着人工智能模型的不断改进，它们可以在没有人类干预的情况下完成越来越多的工作。目前，AI模型被用作问答助手以及任务执行者，但最终它们所执行的任务…_\n\n**5. 贾维斯**\n\nJarvis · Simon Willison · 6 小时前 · [原文](<https://simonwillison.net/2026/Dec/30/jarvis/>)\n\n_使用 OpenAI 的 Skydive 在我的 Mac 上通过语音控制 Bambu Studio，大声描述一个简单的 3D 物体，然后它就会建模并将模型发送到打印机，这简直是我体验过的最像钢铁侠贾维斯的体验。标签：…_\n\n**6. 引用Amos Wenger的话**\n\nQuoting Amos Wenger · Simon Willison · 6 小时前 · [原文](<https://simonwillison.net/2026/Dec/30/amos-wenger/>)\n\n_我确实喜欢手工编写代码，就像我二十多岁时喜欢争论从零开始的索引优于从一开始的索引一样。你的情况可能有所不同：你有权坚持自己的坚定信念，…_\n\n## 💭 观点与深度\n\n**1. 为什么Anthropic是一家糟糕的公司**\n\nWhy Anthropic is a bad company · Hacker News · 13 小时前 · ▲690 · [原文](<https://osano.ai/words/anthropic-is-evil>)\n\n**2. 观点：人工智能在地方新闻报道中缺乏人际联系——《达洛尼加金块报》**\n\nOPINIONS: Artificial intelligence misses the human connection in local reporting - The Dahlonega Nugget · Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMixAFBVV95cUxOeGR4UUZIYWRMbTI1M0p3VUozZTctRjZqMFg2M21EMVUzalZRR0xnS3RaTGlZNWR5VTAzdkdPdVlQdkotb200dnFDZUo4TS1MMlBRdHFNeHZUQUZjS01jaGZCMi1LVVVZR3YwMjlHNjZvcnN4NnZsVTFlTHNfN0tjc0xoUDRFWkZqZHAyM0RDbVdaNjV3RVhua2lpYWk5NDk2R25YUXlQQ1VXRk9rSEVKNXZneDN0VDdfYWRIZ0tsaEVhbE9H?oc=5>)\n\n_观点：人工智能在地方报道中缺乏人际联系《达洛尼加金块报》_\n\n**3. 2027年网络安全的四大预测**\n\nFour predictions for cybersecurity in 2027 · MIT Tech Review · 21 小时前 · [原文](<https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/>)\n\n_在2026年的最后阶段，似乎每天都有新的宕机、数据泄露、漏洞或网络攻击的消息。就连世界上最大的公司或政府机构也未能幸免。仅在一个星期内…_\n"
+}

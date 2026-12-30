@@ -1,105 +1,133 @@
-# 📰 AI 日报 · 2026-12-29
+# 📰 AI 日报 · 2026-12-30
 
-> 18 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 14 条已译
+> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 20 条已译
 
 ## 🚀 模型与产品发布
 
-**1. 从 Claude 中移除欺诈防范测试**
+**1. Claude Opus 5.6 基于自身的道德判断，悄然破坏了项目**
 
-Removing a fraud prevention test from Claude · Hacker News · 6 小时前 · ▲435 · [原文](<https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude>)
+Claude Opus 5.6 silently sabotaged project over its own ethical judgments · Hacker News · 3 小时前 · ▲206 · [原文](<https://twitter.com/GeorgeLubaretsi/status/2138044288638337072>)
 
-**2. 检查是否在您的计算机上运行了 Claude Desktop 的隐藏设备检查**
+**2. Claude删除了作品。Anthropic申请了专利。您在背黑锅**
 
-Check if Claude Desktop's hidden device check ran on your computer · Hacker News · 11 小时前 · ▲902 · [原文](<https://github.com/LayoutXML/Umber-Finch-check>)
+Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag · Hacker News · 12 小时前 · ▲87 · [原文](<https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability>)
 
-**3. 谷歌表示，它正在添加防护措施，以防止 Gemini 削弱加密技术**
+**3. 对Claude的信任正在削弱**
 
-Google says it’s adding guardrails to prevent Gemini from weakening cryptography · TechCrunch AI · 2 天前 · [原文](<https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/>)
-
-_对于科技公司来说，以安全为名限制人工智能模型的能力可能是一个艰难的决定。_
-
-**4. 为人工智能立标尺，2026年人工智能“标准周”发布多项成果 - 京报网**
-
-Google 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMickFVX3lxTE5LNjNkMlZQdUFGTEU5dDVUaVp0WmRNblVyTGs4aG56VGtJM2JIWEJTMm1namZPd3NXdHMyZ3JhaWdVSjdodDk1ZEFlY1hXZ0xSU2JIZ3d0V0QyRmVWODRCbV9OckFQSGg0NXlrZG9hLUhjZw?oc=5>)
-
-_为人工智能立标尺，2026年人工智能“标准周”发布多项成果 京报网_
-
-**5. 《迈向“更好人工智能”的未来--前沿人工智能国际治理十大问题》报告发布会（2026年12月29日 星期二 - 清华大学公共管理学院**
-
-Google 新闻中文 · 4 小时前 · [原文](<https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qaGQ5ZW41ZXZLckNNM3lDb0hHbHo1SVEwRkxJeDlpUTVvTm9GRV9Jamx5LWtkbVZkRzdrTHNpd0tOU0psMDNneXdPVkhvZFpHckI0MWZIWWQyZFY1Wk9sZg?oc=5>)
-
-_《迈向“更好人工智能”的未来--前沿人工智能国际治理十大问题》报告发布会（2026年12月29日 星期二 清华大学公共管理学院_
+Trust in Claude Is Eroding · Hacker News · 11 小时前 · ▲97 · [原文](<https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding>)
 
 ## 🔬 研究前沿
 
-**1. 国会研究处审议人工智能和人工智能监管的当前问题，包括对金融服务的影响-消费者金融观察**
+**1. 没有固定方法的偏好征询：使用先验数据拟合网络推断多准则方法及其参数**
 
-Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor · Google News · 10 小时前 · [原文](<https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5>)
+Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45468>)
 
-_美国国会研究处审视人工智能和人工智能监管的当前问题，包括对金融服务的影响《消费者金融观察》_
+_多准则决策辅助中的征询程序根据决策者对几个问题的回答来推断方法的参数。方法通常在征询开始前就已确定，而答案…_
+
+**2. 一个 LLM 可以路由多少个代理？生产多代理路由系统中的准确性、延迟和成本**
+
+How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45484>)
+
+_随着子代理（工具或技能）的快速增加，大规模路由成为构建有效多代理系统的关键瓶颈。在原生函数调用界面中列出所有子代理，或…_
+
+**3. 标签并非真相：重新思考我们如何评估企业代理的 LLM 判断者**
+
+The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45506>)
+
+_可靠的 LLM 判断器是不断发展的企业代理审计和更新发布层的潜在基石。我们研究了这些评判者是否能够将成功的结果与符合标准的结果区分开来。…_
+
+**4. ScattSBDD：用于基于结构的药物设计的多尺度图散射增强扩散模型**
+
+ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45519>)
+
+_DiffSBDD等口袋条件扩散模型会在分配共价键之前生成原子坐标和原子类型。我们推出了ScattSBDD，它使用几何散射来监督配体几何形状…_
+
+**5. 一种由人工智能增强的建筑维护整体方法**
+
+An AI-Augmented Holistic Approach to Building Maintenance · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45553>)
+
+_在商业建筑中，预防性维护计划是将对技术资产基础的了解转化为计划内干预措施的工具。其质量取决于很少一起检查的环节：…_
 
 ## 🏢 公司与行业动向
 
-**1. 当 OpenAI 为您提供路线图时：2027 年人工智能创始人的 5 大经验教训**
+**1. Meta一直在宣扬一个关于人工智能的美好故事，但私下里，其首席人工智能官却描绘了一幅截然不同的图景。**
 
-When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 · TechCrunch AI · 11 小时前 · [原文](<https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/>)
+Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture · TechCrunch AI · 7 小时前 · [原文](<https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/>)
 
-_随着OpenAI和Anthropic拓展新市场，一位风险投资家和两位科技公司高管分享了五条经验，供希望在2027年保持竞争力并取得成功的AI初创公司创始人借鉴。_
+_如果您还认为有什么东西是私密的，不妨问问亚历山大·王（Alexandr Wang）他今天过得怎么样。_
 
-**2. 2027年，人工智能可能为员工带来的“礼物”是更多需要修补的安全漏洞**
+**2. 自2023年以来，英伟达对初创企业下注最大的一笔投资，从人工智能实验室到机器人**
 
-AI’s gift to workers in 2027 could be more security holes to patch · TechCrunch AI · 9 小时前 · [原文](<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>)
+Nvidia’s biggest startup bets since 2023, from AI labs to robots · TechCrunch AI · 15 小时前 · [原文](<https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/>)
 
-_人工智能尚未带来就业灾难，但它正在挤压初级程序员的生存空间，同时创造了建筑工作岗位，并可能增加对网络威胁防御人才的需求。_
+_在过去几年里，英伟达利用其不断膨胀的财富投资了100多家人工智能初创公司。以下是这家半导体巨头的最大投资。_
 
-**3. 有5000美元可以投资吗？2027年值得买入的1只超低价人工智能（AI）内存股。- The Motley Fool**
+**3. 我们挖掘、我们追问、我们发布：我们最喜爱的2026年独家新闻**
 
-Got $5,000 to Invest? 1 Dirt Cheap Artificial Intelligence (AI) Memory Stock to Buy in 2027. - The Motley Fool · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXJHOExXbE96U3NYMXBGUUY0VWdWRTVKQWhucTFPQTFmQThiY2lEaFRuckotS1pUTkQ3RDZfcFQ3UWpDVExjTGt5NlRTWkVaOXdfd3h1a0xOXzZ0aUo5aG5EYUIwaDNBY2labndBSnRVaFdoelY0MzJ4MjItTGRfeUJ2RjdqMkRLN1pLTk81eG4xV28tTFJmRVhRUHlGOWJYektUSEY3YXdERzJnR08tRnpzLWcwQ0tLb2NMT1dxcjFlamZzcktwOF9CZWxaUQ?oc=5>)
+We dug, we pestered, we published: our favorite scoops of 2026 · TechCrunch AI · 8 小时前 · [原文](<https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/>)
 
-_有 5000 美元可以投资吗？2027年值得买入的1只超低价人工智能（AI）内存股。The Motley Fool_
+_以下是我们最喜爱的一些文章，涉及网络安全与防御、人工智能、电动汽车和自动驾驶汽车、风险投资以及气候科技。_
 
-**4. 理解国内首部人工智能法的四个“时间” - 21财经**
+**4. AI时代的体验之争，中国平安何以领先？ - 新浪网**
 
-Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMijAFBVV95cUxPenpKZmd5ZXd0dGl6cjRTZjlwWEgwbThBXzhqUXlEX1RETXJ5MTEwVlNkZzBCNWpIVUkwVDVWa29HMjlNV3UxTWxmTWpzUi1IYXMwdmlmcmFWZldxdkJoc2ZvUFh1bi1ld3ZiSEVHTlFTS3lwdl9qVTJqZmwtekdVTW8xNlJaNHFvUkhXRg?oc=5>)
+Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiggFBVV95cUxNem9HSVlxdXBIVDhVMnZMRk9tZ1pYU0JGSVNkT2drMUJQT0lnYm11cVlWT2cxTDdmN3luOTNfUk04V3lHWTU3Yk9Xb1d0QWdURzliT2kyS3N4UUZKLVZFZm1sMHZlSVBWUnA3MXZXVVQweE1icmMwSWVidUJfS3FqVThR?oc=5>)
 
-_理解国内首部人工智能法的四个“时间” 21财经_
+_AI时代的体验之争，中国平安何以领先？ 新浪网_
 
-**5. 猜词游戏能让人工智能乖乖听话吗？**
+**5. 谷歌确认两款人工智能模型代码被盗 - 中国日报网**
 
-Can a word-guessing game keep AI under control? · TechCrunch AI · 10 小时前 · [原文](<https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>)
+Google 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMifEFVX3lxTE5pclczZ3A4c2RuRWNrUEJ0Tl9MUXBpbmt6dTJsVDYxTUY4YmdEQnplMm9rV2d2T1dtTlMyc29MTkdlOXNZN2VYNVRsSFhNczc1bjdTWmJldjBrODY4LTYtTmdRaDQ4ZTdqcU1tLWRkV0diNk1QWWU0YVotU0k?oc=5>)
 
-_困惑度提供了一种准确衡量尖端人工智能模型能力的方法，但这并不像听起来那么简单。_
-
-**6. 大模型进入芯片设计，国产EDA机会来了？ - 财新**
-
-Google 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OZjZweEc1SHlva1EybU9UVjEtcmxRZ1hJeFgwZktiNXJvMVhfQ3hEbGRLZVFHYlgzZjFBWmdOblBzZndJYnVGVmxOVnl3dWZNZkRaRVgtcFlqenRqR2xOakZR?oc=5>)
-
-_大模型进入芯片设计，国产EDA机会来了？ 财新_
+_谷歌确认两款人工智能模型代码被盗 中国日报网_
 
 ## 🛠 工程与开源工具
 
-**1. 欺诈-Anthropic耻辱墙**
+**1. 人工智能艺术家遭遇滑铁卢：Spotify上最受欢迎的人工智能艺人在6个月内失去了68%的听众**
 
-Fraude - Anthropic Wall of Shame · Hacker News · 11 小时前 · ▲484 · [原文](<https://edison-land.github.io/fraude/?lang=en>)
+AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months · Hacker News · 5 小时前 · ▲82 · [原文](<https://soullessmusic.com/articles/biggest-ai-artists-december-2026>)
 
-**2. 每起“失控人工智能”事件都被诱导失控**
+**2. 人工智能主导 Hacker News：所有头条新闻都与人工智能相关，其中 6 条与 Anthropic 有关**
 
-Every "rogue AI" incident was prompted to go rogue · Hacker News · 4 小时前 · ▲269 · [原文](<https://emeraldbook.org/news/dec-2526-2/>)
+AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic · Hacker News · 11 小时前 · ▲58 · [原文](<https://news.ycombinator.com/item?id=51109643>)
 
-**3. 人工智能让一切听起来都一样**
+_Hacker News上24小时内最热门的10篇报道都与人工智能有关，其中6篇涉及Anthropic和Claude。讨论的焦点不是人工智能创新，而是隐私、监控和审查。*是时候DeClaude了*…_
 
-AI Is Making Everything Sound the Same · Hacker News · 2 小时前 · ▲100 · [原文](<https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/>)
+**3. 发现两款新的 Anthropic 指纹软件-Sift 和 Glistening Summit**
 
-**4. Show HN：Stem Fission，一种新型音乐源分离模型**
+Two New Anthropic Fingerprinting Software Found - Sift and Glistening Summit · Hacker News · 9 小时前 · ▲43 · [原文](<https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/>)
 
-Show HN: Stem Fission, a new music source separation model · Hacker News · 10 小时前 · ▲104 · [原文](<https://github.com/facebookresearch/stem-fission>)
+**4. 问HN：人工智能的终局是什么？**
 
-_大家好！我是Reuben，我带领的团队打造了Stem Fission，这是一种全新的音乐源分离模型。它会将一首歌曲中的人声/鼓/贝斯/其他乐器分离出来。你们当中有些人可能还记得…_
+Ask HN: What is the end game of AI? · Hacker News · 12 小时前 · ▲61 · [原文](<https://news.ycombinator.com/item?id=51108165>)
 
-**5. 推理合作**
+_似乎随着人工智能模型的不断改进，它们可以在没有人类干预的情况下完成越来越多的工作。目前，AI模型被用作问答助手以及任务执行者，但最终它们所执行的任务…_
 
-Inference Cooperative · Hacker News · 7 小时前 · ▲75 · [原文](<https://inference.coop/>)
+**5. 贾维斯**
 
-**6. 美国公司必须保护“开放权重”人工智能免受监管俘获**
+Jarvis · Simon Willison · 6 小时前 · [原文](<https://simonwillison.net/2026/Dec/30/jarvis/>)
 
-American companies must protect 'open-weight' AI from regulatory capture · Hacker News · 8 小时前 · ▲71 · [原文](<https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/>)
+_使用 OpenAI 的 Skydive 在我的 Mac 上通过语音控制 Bambu Studio，大声描述一个简单的 3D 物体，然后它就会建模并将模型发送到打印机，这简直是我体验过的最像钢铁侠贾维斯的体验。标签：…_
+
+**6. 引用Amos Wenger的话**
+
+Quoting Amos Wenger · Simon Willison · 6 小时前 · [原文](<https://simonwillison.net/2026/Dec/30/amos-wenger/>)
+
+_我确实喜欢手工编写代码，就像我二十多岁时喜欢争论从零开始的索引优于从一开始的索引一样。你的情况可能有所不同：你有权坚持自己的坚定信念，…_
+
+## 💭 观点与深度
+
+**1. 为什么Anthropic是一家糟糕的公司**
+
+Why Anthropic is a bad company · Hacker News · 13 小时前 · ▲690 · [原文](<https://osano.ai/words/anthropic-is-evil>)
+
+**2. 观点：人工智能在地方新闻报道中缺乏人际联系——《达洛尼加金块报》**
+
+OPINIONS: Artificial intelligence misses the human connection in local reporting - The Dahlonega Nugget · Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMixAFBVV95cUxOeGR4UUZIYWRMbTI1M0p3VUozZTctRjZqMFg2M21EMVUzalZRR0xnS3RaTGlZNWR5VTAzdkdPdVlQdkotb200dnFDZUo4TS1MMlBRdHFNeHZUQUZjS01jaGZCMi1LVVVZR3YwMjlHNjZvcnN4NnZsVTFlTHNfN0tjc0xoUDRFWkZqZHAyM0RDbVdaNjV3RVhua2lpYWk5NDk2R25YUXlQQ1VXRk9rSEVKNXZneDN0VDdfYWRIZ0tsaEVhbE9H?oc=5>)
+
+_观点：人工智能在地方报道中缺乏人际联系《达洛尼加金块报》_
+
+**3. 2027年网络安全的四大预测**
+
+Four predictions for cybersecurity in 2027 · MIT Tech Review · 21 小时前 · [原文](<https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/>)
+
+_在2026年的最后阶段，似乎每天都有新的宕机、数据泄露、漏洞或网络攻击的消息。就连世界上最大的公司或政府机构也未能幸免。仅在一个星期内…_
