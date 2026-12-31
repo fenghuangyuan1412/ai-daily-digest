@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T07:33:24.712Z",
+  "windowHours": 36,
+  "sourcesTotal": 13,
+  "sourcesOk": 13,
+  "sourcesFailed": [],
+  "itemCount": 22,
+  "translatedCount": 17,
+  "sections": [
+    {
+      "key": "model",
+      "label": "🚀 模型与产品发布",
+      "items": [
+        {
+          "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+          "titleZh": "Anthropic Claude Desktop隐私权集体诉讼投诉",
+          "url": "https://www.hallattorneys.com/dockets/anthropic",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-31T05:56:02.000Z",
+          "points": 165,
+          "discussion": "https://news.ycombinator.com/item?id=51129158"
+        },
+        {
+          "title": "Request Your Claude Data",
+          "titleZh": "请求您的 Claude 数据",
+          "url": "https://declauding.org/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-31T04:22:03.000Z",
+          "points": 236,
+          "discussion": "https://news.ycombinator.com/item?id=51128612"
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "🔬 研究前沿",
+      "items": [
+        {
+          "title": "全球AI创新治理｜大西洋理事会：美欧人工智能安全合作如何从对话走向行动 - 复旦发展研究院",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Jb2pRUzhaU2U0MUdNdll4dWswcE0walV4dlEtQnhOUEdUY0dTeGNPRUZCdElxQ1hFQWp0TDV4Y3NWRC1qREZPcGEzd2FHR1dxc0hvR2Z2X2dRcHI0UXYybzd2aWQ?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "全球AI创新治理｜大西洋理事会：美欧人工智能安全合作如何从对话走向行动 复旦发展研究院",
+          "summaryZh": "",
+          "published": "2026-12-31T06:57:57.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+          "titleZh": "基准、技能和工作流程：用于材料模拟的自主式人工智能",
+          "url": "https://arxiv.org/abs/2612.47202",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns. We underscore the need for dedicated benchmarks that test agents' limits in both routine and advanced simulations and introduce one that measures how accurately and efficiently agents calculate electronic band structures and phonon frequencies. To help agents choose simulation parameters and coordinate multiple steps without additional reinforcement learning, we provide domain-specific skills and executable recipes from a conventional workflow engine. We find that agents can already estimate many properties with high accuracy, whereas the efficiency of these calculations still requires improvement for application in frontier materials simulations.",
+          "summaryZh": "如今，人工智能（AI）代理可以自主执行各种复杂程度的任务，从高级软件工程任务到前沿数学问题。我们评估了在以下方面所需的能力：…",
+          "published": "2026-12-31T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+          "titleZh": "基于语义最小性的情境概率：决策中的精确信息成本",
+          "url": "https://arxiv.org/abs/2612.47203",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which different preparation procedures can have identical operational meaning. By combining the relative-score structure of the tug-of-war (TOW) principle for efficient decision-making with generalized noncontextuality and information theory, we derive two exact information-cost functions that quantify how much preparation information a classical representation must retain to reproduce the decision statistics. We show that preserving operational equivalences can force a classical representation to retain information about a preparation axis that is invisible to every permitted readout after sign randomization, and determine exactly how relaxing a measurement equivalence reduces that cost. A reward-driven learning protocol demonstrates how this representational obstruction emerges through adaptation, while a physical realization illustrates the removal of redundant distinctions without altering decision statistics. These findings establish semantic minimality as a quantitative principle for understanding contextual probability and provide a theoretical basis for designing information-efficient systems that integrate multiple contexts within a shared representation.",
+          "summaryZh": "语义最小化要求如何约束决策系统的概率表示？我们使用共享资源决策模型来研究这个问题，在该模型中，不同的准备…",
+          "published": "2026-12-31T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+          "titleZh": "可执行指南图表改善急性髓性白血病的大型语言模型决策",
+          "url": "https://arxiv.org/abs/2612.47207",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity. Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and Guideline2Action, an executable guideline tool separating clinical findings, decision rules and actions. Seven large language models were studied under five workflows, including retrieval-augmented generation (RAG) and two Guideline2Action-augmented conditions. Claim-level scoring separated knowledge, clinical assessment, management and safety; stage-wise analyses compared model-derived and expert-annotated inputs, graph outputs and final responses. Results: Across 106 reasoning cases, Guideline2Action-augmented generation achieved 70.6% claim coverage versus 50.2% for unaugmented generation and 60.6% for RAG. Guideline2Action-augmented verification reached 67.7% versus 50.5% with self-verification. Management claims had the lowest coverage (routine cases: 64.2%; complex cases: 38.9%). With expert-annotated inputs, 89.8% of reference claims were covered; model-derived inputs achieved 72.3% criterion-level consistency, and some reference-consistent graph outputs were omitted from final answers. Discussion: Knowledge, assessment and management claims revealed three connected demands in clinical reasoning. Executable guideline support increased coverage across all claim types, while stage-wise analysis revealed different failure modes at the patient-interpretation and tool-integration interfaces. Conclusion: Reliable translation from clinical knowledge to management recommendations requires attention to both tool execution and downstream use of its outputs. These findings warrant evaluation in independent clinical settings.",
+          "summaryZh": "目的：评估大型语言模型如何将临床知识转化为针对具体病例的评估和管理建议，以及可执行的指南支持是否能改善这种知识转化为行动的过程。…",
+          "published": "2026-12-31T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Machine Studying",
+          "titleZh": "机器学习",
+          "url": "https://arxiv.org/abs/2612.47254",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how efficiently they convert such compute into accuracy. But how can we measure expertise in a new domain where human experts are not readily available? We leverage three sources of asymmetry (information, structure, and compute) to automatically build StudyBench, an open-book benchmark for measuring expertise across seven code repositories. We then compare simple approaches to studying (reading, memorization, practice, and scaffolding) and find that practice shows the clearest improvement in expertise. Despite that, most of its gains transfer across corpora, suggesting that the agent might largely be learning domain-agnostic open-book skills. Every tested method remains far below the ceiling of StudyBench, leaving Machine Studying an open problem.",
+          "summaryZh": "我们介绍了“机器学习”这一问题，即人工智能体仅使用原始语料库来准备在新领域中工作，然后进行开卷测试。智能体始终可以使用推理扩展来将更多的计算能力…",
+          "published": "2026-12-31T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "label": "🏢 公司与行业动向",
+      "items": [
+        {
+          "title": "泄露录音称人类“愚蠢”并使用侮辱性言辞 Meta AI主管致歉 - BBC",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GMDMxLUc5Y2VqT29adW1fM2VhNEhqZXlGS3lBRnhVRGl2eDhCZl9yT0hGeGJzdFYwR2NiWkhtNEpPWjdoa21LbXhJNmhuYm90TTVUYzdJNFV4RHc4SmItZ2tteFkyQjDSAWxBVV95cUxQcmtyVGloYkVGcG1fenJ0aVFTTzdCcDJoNHdyTWYwS01URHVYVmhpUkYzOF9MVjFPd2VWVGJWZ3hRS3pjR0tmRE5FV1RrZzlTX0lVTnpGSERjQ1VSNVhNWF9VaDFnMlVLdlZ3QUo?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "泄露录音称人类“愚蠢”并使用侮辱性言辞 Meta AI主管致歉 BBC",
+          "summaryZh": "",
+          "published": "2026-12-31T04:48:52.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "江苏省生成式人工智能服务已备案信息公告（2026年12月31日） - 江苏网信办",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xTXg0MkI2MG5INm5ZcDVBeHZlMGpRMjFBcWZHczVWRzFfeDZvWEFrTTN4VF9SVDk2bDFqMEgzRnFsaEFjaHE2OXJVdWp1VDVjd2taemZwakg2UE9vc0JQQUd4MDZCY3FCLXZJdVNVcWdwZw?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "江苏省生成式人工智能服务已备案信息公告（2026年12月31日） 江苏网信办",
+          "summaryZh": "",
+          "published": "2026-12-31T07:18:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence - politicstoday.org",
+          "titleZh": "算法主宰与数字主权危机：自我完善的人工智能-politicstoday.org",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUliN25majdYVWFSeHVXMUE1TEtVMGIxcm1jdmhId2hzYmxTUzZaRzU5N0o2b0VsVTFzYW5nVXBiWHpkaUZoNjR6N19rZHdwQTY4a2hrS01zdm9UTERDLXFiT3drbFlGcHczMmxsYmRZdkRYNkNCNDFaRGJRSHcwQ0YxbDEzQUdCeDA2NUhWQVd5ZmM2dzg5VlRKTW9QUk03bV9HN3doXzA5b0ctWVpGZ3NGTWRPQzJ2bEtMdlhPMUpZbXM?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence politicstoday.org",
+          "summaryZh": "算法主宰与数字主权危机：自我完善的人工智能politicstoday.org",
+          "published": "2026-12-31T07:15:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "谷歌两款双子座AI模型代码被盗 - 新浪网",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WaEVfSDU2azZERE10dGZLQ0RuT3pxMG1oX0JoVi1nMTR1X0JyUUR1X2pFRVN5RkY0NGhUeFRWR1g2ejRpazFxYnF3TFRLd0JDNDNsZzE4SERjYVBaX3U0NEJHclVFZndWR0w0a0ZZQ2prOWhsQThFVE1mMWdmdw?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "谷歌两款双子座AI模型代码被盗 新浪网",
+          "summaryZh": "",
+          "published": "2026-12-31T06:01:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Critical Perspectives on Artificial Intelligence (AI) - New Politics",
+          "titleZh": "对人工智能（AI）的批判性视角——新政治",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWmNoRU04WmxER3Q4ZHJ1YzhsTDhUcERVbWNxOHFRNzlQQ1V0NTdkSjVIbHNlanlEMnlERURVWHVLRnNVM2FKNXFfVWc5TlozdDhhczJGT0ptNmlKdTgyemprSGJIMUUtUmljT1UzQUNqUzdZYnhKS05LWUtEZlFiaVhyYm9KMmVO?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Critical Perspectives on Artificial Intelligence (AI) New Politics",
+          "summaryZh": "对人工智能（AI）新政治的批判性视角",
+          "published": "2026-12-31T04:05:25.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "为AI发展系好“安全带” 人工智能法草案首次提请审议 - 数字中国建设峰会",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vX0FndDR3ZVRFb1RleWFOUDBYc1J1WGFhV2twU0tHazFjRzgyRzFieG80ckpfWDNpbm9FX2lxSWp5ZGprYnh0ZURNbzRQRElLMGlkMzRMbnFqNGJKLTdyRERTSFJoRDg1TTA5c0lKUERlRjVzNEE?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "为AI发展系好“安全带” 人工智能法草案首次提请审议 数字中国建设峰会",
+          "summaryZh": "",
+          "published": "2026-12-31T02:09:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "eng",
+      "label": "🛠 工程与开源工具",
+      "items": [
+        {
+          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+          "titleZh": "Anthropic 将间谍软件 Umber Finch 替换为另一种间谍软件：Glistening Summit",
+          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-31T01:14:32.000Z",
+          "points": 452,
+          "discussion": "https://news.ycombinator.com/item?id=51127182"
+        },
+        {
+          "title": "Nobody asked for this AI future",
+          "titleZh": "没有人希望这样的AI未来",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-30T20:14:05.000Z",
+          "points": 186,
+          "discussion": "https://news.ycombinator.com/item?id=51123733"
+        },
+        {
+          "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
+          "titleZh": "Meta人工智能负责人：人类是“弱智”，技术将取代他们",
+          "url": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-30T22:32:15.000Z",
+          "points": 42,
+          "discussion": "https://news.ycombinator.com/item?id=51125536"
+        },
+        {
+          "title": "The Most Important Question of the Post-AI Era",
+          "titleZh": "后人工智能时代最重要的一个问题",
+          "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-30T23:16:43.000Z",
+          "points": 60,
+          "discussion": "https://news.ycombinator.com/item?id=51126021"
+        },
+        {
+          "title": "Show HN: Strict - Peer-to-peer Mac screen sharing powered by Tailscale",
+          "titleZh": "Show HN：Strict-由Tailscale提供支持的Mac点对点屏幕共享",
+          "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "got tired of apple's native screen sharing and I already had a helper app I built for running local ci/cd over Tailscale so I added screen sharing to it. For context - I have a few Macs that I originally built strict to run CI on. ssh gets you pretty far until you inevitably need to dismiss a keychain prompt, notarize something, etc. I also have tried a lot of the other screenshare apps but I hated the subscriptions. so we added native p2p screen sharing to strict. - screen capture via screencapturekit - hw accelerated hevc via videotoolbox (h.264 fallback) - zero copy gpu decode via iosurface - streams directly over tailscale / wireguard - native macos shortcuts, clipboard, multi display, system audio, keep awake etc. - works standalone if you have no use for the github actions runner or computer use mcp. uses tailscale identity to auto approve connections between machines you own (otherwise you'd need to be physically present to approve the request which somewhat defeats the purpose). free, native, apple silicon, macos 26+. no strict account or relay servers of our own. https://strict.ai/features/screen-sharing iOS coming soon, pending apple approval... as always",
+          "summaryZh": "我厌倦了苹果的原生屏幕共享功能，而且我之前已经开发了一个辅助应用程序，用于通过Tailscale运行本地CI/CD，所以我又在其中添加了屏幕共享功能。背景信息：我有一些Mac，我最初将它们严格配置为…",
+          "published": "2026-12-30T19:16:35.000Z",
+          "points": 60,
+          "discussion": "https://news.ycombinator.com/item?id=51122864"
+        },
+        {
+          "title": "AI Memorized the Internet. That's Not Intelligence. - Yann LeCun [video]",
+          "titleZh": "人工智能记住了互联网。这不是智能。- Yann LeCun [视频]",
+          "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-30T20:20:51.000Z",
+          "points": 41,
+          "discussion": "https://news.ycombinator.com/item?id=51123829"
+        }
+      ]
+    },
+    {
+      "key": "ideas",
+      "label": "💭 观点与深度",
+      "items": [
+        {
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "titleZh": "如何让 Google 文档中的 AI 弹出窗口消失",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "source": "TechCrunch AI",
+          "alsoOn": [],
+          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+          "summaryZh": "以下是让那些烦人的“使用Gemini撰写”弹出窗口消失的方法。",
+          "published": "2026-12-30T15:27:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
+          "titleZh": "埃隆·马斯克是如何抄袭Anthropic的AI并被抓包的-纽约时报",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "How Elon Musk Copied Anthropic’s A.I. and Got Caught The New York Times",
+          "summaryZh": "埃隆·马斯克是如何抄袭Anthropic的AI并被《纽约时报》逮个正着的",
+          "published": "2026-12-30T15:27:25.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Job titles of the future: Neural implant trainer",
+          "titleZh": "未来的职业：神经植入物训练师",
+          "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+          "source": "MIT Tech Review",
+          "alsoOn": [],
+          "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+          "summaryZh": "2023年夏天的一个早晨，Nicholas Card参加了他与气候活动家Casey Harrell的第一次训练课，后者因肌萎缩侧索硬化症（ALS）而严重影响了说话能力。…",
+          "published": "2026-12-30T10:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    }
+  ],
+  "markdown": "# 📰 AI 日报 · 2026-12-31\n\n> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 17 条已译\n\n## 🚀 模型与产品发布\n\n**1. Anthropic Claude Desktop隐私权集体诉讼投诉**\n\nAnthropic Claude Desktop Privacy Class Action Complaint · Hacker News · 2 小时前 · ▲165 · [原文](<https://www.hallattorneys.com/dockets/anthropic>)\n\n**2. 请求您的 Claude 数据**\n\nRequest Your Claude Data · Hacker News · 3 小时前 · ▲236 · [原文](<https://declauding.org/>)\n\n## 🔬 研究前沿\n\n**1. 全球AI创新治理｜大西洋理事会：美欧人工智能安全合作如何从对话走向行动 - 复旦发展研究院**\n\nGoogle 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Jb2pRUzhaU2U0MUdNdll4dWswcE0walV4dlEtQnhOUEdUY0dTeGNPRUZCdElxQ1hFQWp0TDV4Y3NWRC1qREZPcGEzd2FHR1dxc0hvR2Z2X2dRcHI0UXYybzd2aWQ?oc=5>)\n\n_全球AI创新治理｜大西洋理事会：美欧人工智能安全合作如何从对话走向行动 复旦发展研究院_\n\n**2. 基准、技能和工作流程：用于材料模拟的自主式人工智能**\n\nBenchmarks, Skills and Workflows: Agentic AI for Materials Simulations · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.47202>)\n\n_如今，人工智能（AI）代理可以自主执行各种复杂程度的任务，从高级软件工程任务到前沿数学问题。我们评估了在以下方面所需的能力：…_\n\n**3. 基于语义最小性的情境概率：决策中的精确信息成本**\n\nContextual Probability from Semantic Minimality: Exact Information Costs in Decision Making · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.47203>)\n\n_语义最小化要求如何约束决策系统的概率表示？我们使用共享资源决策模型来研究这个问题，在该模型中，不同的准备…_\n\n**4. 可执行指南图表改善急性髓性白血病的大型语言模型决策**\n\nExecutable guideline graphs improve large language model decision making in acute myeloid leukaemia · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.47207>)\n\n_目的：评估大型语言模型如何将临床知识转化为针对具体病例的评估和管理建议，以及可执行的指南支持是否能改善这种知识转化为行动的过程。…_\n\n**5. 机器学习**\n\nMachine Studying · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.47254>)\n\n_我们介绍了“机器学习”这一问题，即人工智能体仅使用原始语料库来准备在新领域中工作，然后进行开卷测试。智能体始终可以使用推理扩展来将更多的计算能力…_\n\n## 🏢 公司与行业动向\n\n**1. 泄露录音称人类“愚蠢”并使用侮辱性言辞 Meta AI主管致歉 - BBC**\n\nGoogle 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GMDMxLUc5Y2VqT29adW1fM2VhNEhqZXlGS3lBRnhVRGl2eDhCZl9yT0hGeGJzdFYwR2NiWkhtNEpPWjdoa21LbXhJNmhuYm90TTVUYzdJNFV4RHc4SmItZ2tteFkyQjDSAWxBVV95cUxQcmtyVGloYkVGcG1fenJ0aVFTTzdCcDJoNHdyTWYwS01URHVYVmhpUkYzOF9MVjFPd2VWVGJWZ3hRS3pjR0tmRE5FV1RrZzlTX0lVTnpGSERjQ1VSNVhNWF9VaDFnMlVLdlZ3QUo?oc=5>)\n\n_泄露录音称人类“愚蠢”并使用侮辱性言辞 Meta AI主管致歉 BBC_\n\n**2. 江苏省生成式人工智能服务已备案信息公告（2026年12月31日） - 江苏网信办**\n\nGoogle 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMickFVX3lxTE8xTXg0MkI2MG5INm5ZcDVBeHZlMGpRMjFBcWZHczVWRzFfeDZvWEFrTTN4VF9SVDk2bDFqMEgzRnFsaEFjaHE2OXJVdWp1VDVjd2taemZwakg2UE9vc0JQQUd4MDZCY3FCLXZJdVNVcWdwZw?oc=5>)\n\n_江苏省生成式人工智能服务已备案信息公告（2026年12月31日） 江苏网信办_\n\n**3. 算法主宰与数字主权危机：自我完善的人工智能-politicstoday.org**\n\nAlgorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence - politicstoday.org · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUliN25majdYVWFSeHVXMUE1TEtVMGIxcm1jdmhId2hzYmxTUzZaRzU5N0o2b0VsVTFzYW5nVXBiWHpkaUZoNjR6N19rZHdwQTY4a2hrS01zdm9UTERDLXFiT3drbFlGcHczMmxsYmRZdkRYNkNCNDFaRGJRSHcwQ0YxbDEzQUdCeDA2NUhWQVd5ZmM2dzg5VlRKTW9QUk03bV9HN3doXzA5b0ctWVpGZ3NGTWRPQzJ2bEtMdlhPMUpZbXM?oc=5>)\n\n_算法主宰与数字主权危机：自我完善的人工智能politicstoday.org_\n\n**4. 谷歌两款双子座AI模型代码被盗 - 新浪网**\n\nGoogle 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMifkFVX3lxTE1WaEVfSDU2azZERE10dGZLQ0RuT3pxMG1oX0JoVi1nMTR1X0JyUUR1X2pFRVN5RkY0NGhUeFRWR1g2ejRpazFxYnF3TFRLd0JDNDNsZzE4SERjYVBaX3U0NEJHclVFZndWR0w0a0ZZQ2prOWhsQThFVE1mMWdmdw?oc=5>)\n\n_谷歌两款双子座AI模型代码被盗 新浪网_\n\n**5. 对人工智能（AI）的批判性视角——新政治**\n\nCritical Perspectives on Artificial Intelligence (AI) - New Politics · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWmNoRU04WmxER3Q4ZHJ1YzhsTDhUcERVbWNxOHFRNzlQQ1V0NTdkSjVIbHNlanlEMnlERURVWHVLRnNVM2FKNXFfVWc5TlozdDhhczJGT0ptNmlKdTgyemprSGJIMUUtUmljT1UzQUNqUzdZYnhKS05LWUtEZlFiaVhyYm9KMmVO?oc=5>)\n\n_对人工智能（AI）新政治的批判性视角_\n\n**6. 为AI发展系好“安全带” 人工智能法草案首次提请审议 - 数字中国建设峰会**\n\nGoogle 新闻中文 · 5 小时前 · [原文](<https://news.google.com/rss/articles/CBMidkFVX3lxTE5vX0FndDR3ZVRFb1RleWFOUDBYc1J1WGFhV2twU0tHazFjRzgyRzFieG80ckpfWDNpbm9FX2lxSWp5ZGprYnh0ZURNbzRQRElLMGlkMzRMbnFqNGJKLTdyRERTSFJoRDg1TTA5c0lKUERlRjVzNEE?oc=5>)\n\n_为AI发展系好“安全带” 人工智能法草案首次提请审议 数字中国建设峰会_\n\n## 🛠 工程与开源工具\n\n**1. Anthropic 将间谍软件 Umber Finch 替换为另一种间谍软件：Glistening Summit**\n\nAnthropic replaced the spyware Umber Finch with another: Glistening Summit · Hacker News · 6 小时前 · ▲452 · [原文](<https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/>)\n\n**2. 没有人希望这样的AI未来**\n\nNobody asked for this AI future · Hacker News · 11 小时前 · ▲186 · [原文](<https://www.natesilver.net/p/nobody-asked-for-this-ai-future>)\n\n**3. Meta人工智能负责人：人类是“弱智”，技术将取代他们**\n\nMeta AI chief: Humans are 'retards' and tech will replace them · Hacker News · 9 小时前 · ▲42 · [原文](<https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g>)\n\n**4. 后人工智能时代最重要的一个问题**\n\nThe Most Important Question of the Post-AI Era · Hacker News · 8 小时前 · ▲60 · [原文](<https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote>)\n\n**5. Show HN：Strict-由Tailscale提供支持的Mac点对点屏幕共享**\n\nShow HN: Strict - Peer-to-peer Mac screen sharing powered by Tailscale · Hacker News · 12 小时前 · ▲60 · [原文](<https://strict.ai/blog/peer-to-peer-mac-screen-sharing>)\n\n_我厌倦了苹果的原生屏幕共享功能，而且我之前已经开发了一个辅助应用程序，用于通过Tailscale运行本地CI/CD，所以我又在其中添加了屏幕共享功能。背景信息：我有一些Mac，我最初将它们严格配置为…_\n\n**6. 人工智能记住了互联网。这不是智能。- Yann LeCun [视频]**\n\nAI Memorized the Internet. That's Not Intelligence. - Yann LeCun [video] · Hacker News · 11 小时前 · ▲41 · [原文](<https://www.youtube.com/watch?v=HjKRaty1dU4>)\n\n## 💭 观点与深度\n\n**1. 如何让 Google 文档中的 AI 弹出窗口消失**\n\nHow to get the AI pop-ups in your Google Docs to go away · TechCrunch AI · 16 小时前 · [原文](<https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/>)\n\n_以下是让那些烦人的“使用Gemini撰写”弹出窗口消失的方法。_\n\n**2. 埃隆·马斯克是如何抄袭Anthropic的AI并被抓包的-纽约时报**\n\nHow Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times · Google News · 16 小时前 · [原文](<https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5>)\n\n_埃隆·马斯克是如何抄袭Anthropic的AI并被《纽约时报》逮个正着的_\n\n**3. 未来的职业：神经植入物训练师**\n\nJob titles of the future: Neural implant trainer · MIT Tech Review · 22 小时前 · [原文](<https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/>)\n\n_2023年夏天的一个早晨，Nicholas Card参加了他与气候活动家Casey Harrell的第一次训练课，后者因肌萎缩侧索硬化症（ALS）而严重影响了说话能力。…_\n"
+}

@@ -1,133 +1,131 @@
-# 📰 AI 日报 · 2026-12-30
+# 📰 AI 日报 · 2026-12-31
 
-> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 20 条已译
+> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 17 条已译
 
 ## 🚀 模型与产品发布
 
-**1. Claude Opus 5.6 基于自身的道德判断，悄然破坏了项目**
+**1. Anthropic Claude Desktop隐私权集体诉讼投诉**
 
-Claude Opus 5.6 silently sabotaged project over its own ethical judgments · Hacker News · 3 小时前 · ▲206 · [原文](<https://twitter.com/GeorgeLubaretsi/status/2138044288638337072>)
+Anthropic Claude Desktop Privacy Class Action Complaint · Hacker News · 2 小时前 · ▲165 · [原文](<https://www.hallattorneys.com/dockets/anthropic>)
 
-**2. Claude删除了作品。Anthropic申请了专利。您在背黑锅**
+**2. 请求您的 Claude 数据**
 
-Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag · Hacker News · 12 小时前 · ▲87 · [原文](<https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability>)
-
-**3. 对Claude的信任正在削弱**
-
-Trust in Claude Is Eroding · Hacker News · 11 小时前 · ▲97 · [原文](<https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding>)
+Request Your Claude Data · Hacker News · 3 小时前 · ▲236 · [原文](<https://declauding.org/>)
 
 ## 🔬 研究前沿
 
-**1. 没有固定方法的偏好征询：使用先验数据拟合网络推断多准则方法及其参数**
+**1. 全球AI创新治理｜大西洋理事会：美欧人工智能安全合作如何从对话走向行动 - 复旦发展研究院**
 
-Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45468>)
+Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Jb2pRUzhaU2U0MUdNdll4dWswcE0walV4dlEtQnhOUEdUY0dTeGNPRUZCdElxQ1hFQWp0TDV4Y3NWRC1qREZPcGEzd2FHR1dxc0hvR2Z2X2dRcHI0UXYybzd2aWQ?oc=5>)
 
-_多准则决策辅助中的征询程序根据决策者对几个问题的回答来推断方法的参数。方法通常在征询开始前就已确定，而答案…_
+_全球AI创新治理｜大西洋理事会：美欧人工智能安全合作如何从对话走向行动 复旦发展研究院_
 
-**2. 一个 LLM 可以路由多少个代理？生产多代理路由系统中的准确性、延迟和成本**
+**2. 基准、技能和工作流程：用于材料模拟的自主式人工智能**
 
-How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45484>)
+Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.47202>)
 
-_随着子代理（工具或技能）的快速增加，大规模路由成为构建有效多代理系统的关键瓶颈。在原生函数调用界面中列出所有子代理，或…_
+_如今，人工智能（AI）代理可以自主执行各种复杂程度的任务，从高级软件工程任务到前沿数学问题。我们评估了在以下方面所需的能力：…_
 
-**3. 标签并非真相：重新思考我们如何评估企业代理的 LLM 判断者**
+**3. 基于语义最小性的情境概率：决策中的精确信息成本**
 
-The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45506>)
+Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.47203>)
 
-_可靠的 LLM 判断器是不断发展的企业代理审计和更新发布层的潜在基石。我们研究了这些评判者是否能够将成功的结果与符合标准的结果区分开来。…_
+_语义最小化要求如何约束决策系统的概率表示？我们使用共享资源决策模型来研究这个问题，在该模型中，不同的准备…_
 
-**4. ScattSBDD：用于基于结构的药物设计的多尺度图散射增强扩散模型**
+**4. 可执行指南图表改善急性髓性白血病的大型语言模型决策**
 
-ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45519>)
+Executable guideline graphs improve large language model decision making in acute myeloid leukaemia · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.47207>)
 
-_DiffSBDD等口袋条件扩散模型会在分配共价键之前生成原子坐标和原子类型。我们推出了ScattSBDD，它使用几何散射来监督配体几何形状…_
+_目的：评估大型语言模型如何将临床知识转化为针对具体病例的评估和管理建议，以及可执行的指南支持是否能改善这种知识转化为行动的过程。…_
 
-**5. 一种由人工智能增强的建筑维护整体方法**
+**5. 机器学习**
 
-An AI-Augmented Holistic Approach to Building Maintenance · arXiv cs.AI · 2 小时前 · [原文](<https://arxiv.org/abs/2612.45553>)
+Machine Studying · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.47254>)
 
-_在商业建筑中，预防性维护计划是将对技术资产基础的了解转化为计划内干预措施的工具。其质量取决于很少一起检查的环节：…_
+_我们介绍了“机器学习”这一问题，即人工智能体仅使用原始语料库来准备在新领域中工作，然后进行开卷测试。智能体始终可以使用推理扩展来将更多的计算能力…_
 
 ## 🏢 公司与行业动向
 
-**1. Meta一直在宣扬一个关于人工智能的美好故事，但私下里，其首席人工智能官却描绘了一幅截然不同的图景。**
+**1. 泄露录音称人类“愚蠢”并使用侮辱性言辞 Meta AI主管致歉 - BBC**
 
-Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture · TechCrunch AI · 7 小时前 · [原文](<https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/>)
+Google 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GMDMxLUc5Y2VqT29adW1fM2VhNEhqZXlGS3lBRnhVRGl2eDhCZl9yT0hGeGJzdFYwR2NiWkhtNEpPWjdoa21LbXhJNmhuYm90TTVUYzdJNFV4RHc4SmItZ2tteFkyQjDSAWxBVV95cUxQcmtyVGloYkVGcG1fenJ0aVFTTzdCcDJoNHdyTWYwS01URHVYVmhpUkYzOF9MVjFPd2VWVGJWZ3hRS3pjR0tmRE5FV1RrZzlTX0lVTnpGSERjQ1VSNVhNWF9VaDFnMlVLdlZ3QUo?oc=5>)
 
-_如果您还认为有什么东西是私密的，不妨问问亚历山大·王（Alexandr Wang）他今天过得怎么样。_
+_泄露录音称人类“愚蠢”并使用侮辱性言辞 Meta AI主管致歉 BBC_
 
-**2. 自2023年以来，英伟达对初创企业下注最大的一笔投资，从人工智能实验室到机器人**
+**2. 江苏省生成式人工智能服务已备案信息公告（2026年12月31日） - 江苏网信办**
 
-Nvidia’s biggest startup bets since 2023, from AI labs to robots · TechCrunch AI · 15 小时前 · [原文](<https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/>)
+Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMickFVX3lxTE8xTXg0MkI2MG5INm5ZcDVBeHZlMGpRMjFBcWZHczVWRzFfeDZvWEFrTTN4VF9SVDk2bDFqMEgzRnFsaEFjaHE2OXJVdWp1VDVjd2taemZwakg2UE9vc0JQQUd4MDZCY3FCLXZJdVNVcWdwZw?oc=5>)
 
-_在过去几年里，英伟达利用其不断膨胀的财富投资了100多家人工智能初创公司。以下是这家半导体巨头的最大投资。_
+_江苏省生成式人工智能服务已备案信息公告（2026年12月31日） 江苏网信办_
 
-**3. 我们挖掘、我们追问、我们发布：我们最喜爱的2026年独家新闻**
+**3. 算法主宰与数字主权危机：自我完善的人工智能-politicstoday.org**
 
-We dug, we pestered, we published: our favorite scoops of 2026 · TechCrunch AI · 8 小时前 · [原文](<https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/>)
+Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence - politicstoday.org · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUliN25majdYVWFSeHVXMUE1TEtVMGIxcm1jdmhId2hzYmxTUzZaRzU5N0o2b0VsVTFzYW5nVXBiWHpkaUZoNjR6N19rZHdwQTY4a2hrS01zdm9UTERDLXFiT3drbFlGcHczMmxsYmRZdkRYNkNCNDFaRGJRSHcwQ0YxbDEzQUdCeDA2NUhWQVd5ZmM2dzg5VlRKTW9QUk03bV9HN3doXzA5b0ctWVpGZ3NGTWRPQzJ2bEtMdlhPMUpZbXM?oc=5>)
 
-_以下是我们最喜爱的一些文章，涉及网络安全与防御、人工智能、电动汽车和自动驾驶汽车、风险投资以及气候科技。_
+_算法主宰与数字主权危机：自我完善的人工智能politicstoday.org_
 
-**4. AI时代的体验之争，中国平安何以领先？ - 新浪网**
+**4. 谷歌两款双子座AI模型代码被盗 - 新浪网**
 
-Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiggFBVV95cUxNem9HSVlxdXBIVDhVMnZMRk9tZ1pYU0JGSVNkT2drMUJQT0lnYm11cVlWT2cxTDdmN3luOTNfUk04V3lHWTU3Yk9Xb1d0QWdURzliT2kyS3N4UUZKLVZFZm1sMHZlSVBWUnA3MXZXVVQweE1icmMwSWVidUJfS3FqVThR?oc=5>)
+Google 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMifkFVX3lxTE1WaEVfSDU2azZERE10dGZLQ0RuT3pxMG1oX0JoVi1nMTR1X0JyUUR1X2pFRVN5RkY0NGhUeFRWR1g2ejRpazFxYnF3TFRLd0JDNDNsZzE4SERjYVBaX3U0NEJHclVFZndWR0w0a0ZZQ2prOWhsQThFVE1mMWdmdw?oc=5>)
 
-_AI时代的体验之争，中国平安何以领先？ 新浪网_
+_谷歌两款双子座AI模型代码被盗 新浪网_
 
-**5. 谷歌确认两款人工智能模型代码被盗 - 中国日报网**
+**5. 对人工智能（AI）的批判性视角——新政治**
 
-Google 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMifEFVX3lxTE5pclczZ3A4c2RuRWNrUEJ0Tl9MUXBpbmt6dTJsVDYxTUY4YmdEQnplMm9rV2d2T1dtTlMyc29MTkdlOXNZN2VYNVRsSFhNczc1bjdTWmJldjBrODY4LTYtTmdRaDQ4ZTdqcU1tLWRkV0diNk1QWWU0YVotU0k?oc=5>)
+Critical Perspectives on Artificial Intelligence (AI) - New Politics · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWmNoRU04WmxER3Q4ZHJ1YzhsTDhUcERVbWNxOHFRNzlQQ1V0NTdkSjVIbHNlanlEMnlERURVWHVLRnNVM2FKNXFfVWc5TlozdDhhczJGT0ptNmlKdTgyemprSGJIMUUtUmljT1UzQUNqUzdZYnhKS05LWUtEZlFiaVhyYm9KMmVO?oc=5>)
 
-_谷歌确认两款人工智能模型代码被盗 中国日报网_
+_对人工智能（AI）新政治的批判性视角_
+
+**6. 为AI发展系好“安全带” 人工智能法草案首次提请审议 - 数字中国建设峰会**
+
+Google 新闻中文 · 5 小时前 · [原文](<https://news.google.com/rss/articles/CBMidkFVX3lxTE5vX0FndDR3ZVRFb1RleWFOUDBYc1J1WGFhV2twU0tHazFjRzgyRzFieG80ckpfWDNpbm9FX2lxSWp5ZGprYnh0ZURNbzRQRElLMGlkMzRMbnFqNGJKLTdyRERTSFJoRDg1TTA5c0lKUERlRjVzNEE?oc=5>)
+
+_为AI发展系好“安全带” 人工智能法草案首次提请审议 数字中国建设峰会_
 
 ## 🛠 工程与开源工具
 
-**1. 人工智能艺术家遭遇滑铁卢：Spotify上最受欢迎的人工智能艺人在6个月内失去了68%的听众**
+**1. Anthropic 将间谍软件 Umber Finch 替换为另一种间谍软件：Glistening Summit**
 
-AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months · Hacker News · 5 小时前 · ▲82 · [原文](<https://soullessmusic.com/articles/biggest-ai-artists-december-2026>)
+Anthropic replaced the spyware Umber Finch with another: Glistening Summit · Hacker News · 6 小时前 · ▲452 · [原文](<https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/>)
 
-**2. 人工智能主导 Hacker News：所有头条新闻都与人工智能相关，其中 6 条与 Anthropic 有关**
+**2. 没有人希望这样的AI未来**
 
-AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic · Hacker News · 11 小时前 · ▲58 · [原文](<https://news.ycombinator.com/item?id=51109643>)
+Nobody asked for this AI future · Hacker News · 11 小时前 · ▲186 · [原文](<https://www.natesilver.net/p/nobody-asked-for-this-ai-future>)
 
-_Hacker News上24小时内最热门的10篇报道都与人工智能有关，其中6篇涉及Anthropic和Claude。讨论的焦点不是人工智能创新，而是隐私、监控和审查。*是时候DeClaude了*…_
+**3. Meta人工智能负责人：人类是“弱智”，技术将取代他们**
 
-**3. 发现两款新的 Anthropic 指纹软件-Sift 和 Glistening Summit**
+Meta AI chief: Humans are 'retards' and tech will replace them · Hacker News · 9 小时前 · ▲42 · [原文](<https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g>)
 
-Two New Anthropic Fingerprinting Software Found - Sift and Glistening Summit · Hacker News · 9 小时前 · ▲43 · [原文](<https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/>)
+**4. 后人工智能时代最重要的一个问题**
 
-**4. 问HN：人工智能的终局是什么？**
+The Most Important Question of the Post-AI Era · Hacker News · 8 小时前 · ▲60 · [原文](<https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote>)
 
-Ask HN: What is the end game of AI? · Hacker News · 12 小时前 · ▲61 · [原文](<https://news.ycombinator.com/item?id=51108165>)
+**5. Show HN：Strict-由Tailscale提供支持的Mac点对点屏幕共享**
 
-_似乎随着人工智能模型的不断改进，它们可以在没有人类干预的情况下完成越来越多的工作。目前，AI模型被用作问答助手以及任务执行者，但最终它们所执行的任务…_
+Show HN: Strict - Peer-to-peer Mac screen sharing powered by Tailscale · Hacker News · 12 小时前 · ▲60 · [原文](<https://strict.ai/blog/peer-to-peer-mac-screen-sharing>)
 
-**5. 贾维斯**
+_我厌倦了苹果的原生屏幕共享功能，而且我之前已经开发了一个辅助应用程序，用于通过Tailscale运行本地CI/CD，所以我又在其中添加了屏幕共享功能。背景信息：我有一些Mac，我最初将它们严格配置为…_
 
-Jarvis · Simon Willison · 6 小时前 · [原文](<https://simonwillison.net/2026/Dec/30/jarvis/>)
+**6. 人工智能记住了互联网。这不是智能。- Yann LeCun [视频]**
 
-_使用 OpenAI 的 Skydive 在我的 Mac 上通过语音控制 Bambu Studio，大声描述一个简单的 3D 物体，然后它就会建模并将模型发送到打印机，这简直是我体验过的最像钢铁侠贾维斯的体验。标签：…_
-
-**6. 引用Amos Wenger的话**
-
-Quoting Amos Wenger · Simon Willison · 6 小时前 · [原文](<https://simonwillison.net/2026/Dec/30/amos-wenger/>)
-
-_我确实喜欢手工编写代码，就像我二十多岁时喜欢争论从零开始的索引优于从一开始的索引一样。你的情况可能有所不同：你有权坚持自己的坚定信念，…_
+AI Memorized the Internet. That's Not Intelligence. - Yann LeCun [video] · Hacker News · 11 小时前 · ▲41 · [原文](<https://www.youtube.com/watch?v=HjKRaty1dU4>)
 
 ## 💭 观点与深度
 
-**1. 为什么Anthropic是一家糟糕的公司**
+**1. 如何让 Google 文档中的 AI 弹出窗口消失**
 
-Why Anthropic is a bad company · Hacker News · 13 小时前 · ▲690 · [原文](<https://osano.ai/words/anthropic-is-evil>)
+How to get the AI pop-ups in your Google Docs to go away · TechCrunch AI · 16 小时前 · [原文](<https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/>)
 
-**2. 观点：人工智能在地方新闻报道中缺乏人际联系——《达洛尼加金块报》**
+_以下是让那些烦人的“使用Gemini撰写”弹出窗口消失的方法。_
 
-OPINIONS: Artificial intelligence misses the human connection in local reporting - The Dahlonega Nugget · Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMixAFBVV95cUxOeGR4UUZIYWRMbTI1M0p3VUozZTctRjZqMFg2M21EMVUzalZRR0xnS3RaTGlZNWR5VTAzdkdPdVlQdkotb200dnFDZUo4TS1MMlBRdHFNeHZUQUZjS01jaGZCMi1LVVVZR3YwMjlHNjZvcnN4NnZsVTFlTHNfN0tjc0xoUDRFWkZqZHAyM0RDbVdaNjV3RVhua2lpYWk5NDk2R25YUXlQQ1VXRk9rSEVKNXZneDN0VDdfYWRIZ0tsaEVhbE9H?oc=5>)
+**2. 埃隆·马斯克是如何抄袭Anthropic的AI并被抓包的-纽约时报**
 
-_观点：人工智能在地方报道中缺乏人际联系《达洛尼加金块报》_
+How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times · Google News · 16 小时前 · [原文](<https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5>)
 
-**3. 2027年网络安全的四大预测**
+_埃隆·马斯克是如何抄袭Anthropic的AI并被《纽约时报》逮个正着的_
 
-Four predictions for cybersecurity in 2027 · MIT Tech Review · 21 小时前 · [原文](<https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/>)
+**3. 未来的职业：神经植入物训练师**
 
-_在2026年的最后阶段，似乎每天都有新的宕机、数据泄露、漏洞或网络攻击的消息。就连世界上最大的公司或政府机构也未能幸免。仅在一个星期内…_
+Job titles of the future: Neural implant trainer · MIT Tech Review · 22 小时前 · [原文](<https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/>)
+
+_2023年夏天的一个早晨，Nicholas Card参加了他与气候活动家Casey Harrell的第一次训练课，后者因肌萎缩侧索硬化症（ALS）而严重影响了说话能力。…_
