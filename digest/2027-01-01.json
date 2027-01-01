@@ -1,0 +1,301 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T07:46:27.884Z",
+  "windowHours": 36,
+  "sourcesTotal": 13,
+  "sourcesOk": 13,
+  "sourcesFailed": [],
+  "itemCount": 22,
+  "translatedCount": 20,
+  "sections": [
+    {
+      "key": "model",
+      "label": "🚀 模型与产品发布",
+      "items": [
+        {
+          "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+          "titleZh": "告诉HN：Opus 5.5正在积极检查许可证",
+          "url": "https://news.ycombinator.com/item?id=51139671",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6 Pretty much untrustable now... Maybe I'll switch to codex.",
+          "summaryZh": "突然间，Opus 5.5 开始积极检查许可证，并拒绝违反任何许可证。例如，它拒绝使用minimax h3，因为其许可证规定该模型在美国不允许使用。我移除了所有潜在的引导。…",
+          "published": "2026-12-31T22:33:02.000Z",
+          "points": 501,
+          "discussion": "https://news.ycombinator.com/item?id=51139671"
+        },
+        {
+          "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+          "titleZh": "三款低成本模型在 28 项编码任务中得分均高于 Claude Opus 5.5",
+          "url": "https://pathguided.com/reports/workhorses",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2027-01-01T02:27:19.000Z",
+          "points": 61,
+          "discussion": "https://news.ycombinator.com/item?id=51141956"
+        },
+        {
+          "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+          "titleZh": "克劳德·香农：《杂耍的科学方面》（1993年）[pdf]",
+          "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-31T22:05:00.000Z",
+          "points": 51,
+          "discussion": "https://news.ycombinator.com/item?id=51139410"
+        },
+        {
+          "title": "Grok 5 and River-1-Base",
+          "titleZh": "Grok 5 和 River-1-Base",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%. I got access to the Grok-5 beta in Grok Build. Here's a transcript for Generate an SVG of a pelican riding a bicycle . And River-1-Base from a former-xAI co-founder In related news, also releasing today is River-1-Base from newcomer River. River's CEO and co-founder is Igor Babuschkin , who previously co-founded xAI. River-1-Base is a \"2.66T-parameter open-weight model (52.8B active, 1M context)\": Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...] the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed) 2.66T parameters works out as 5.32 TB on Hugging Face, where it's released under an open weight license that requires that any downstream model clearly carry “River” in its name. I haven't tried River-1 yet either - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant. It's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab. Tags: ai , generative-ai , llms , training-data , grok , llm-release , xai",
+          "summaryZh": "今天是2026年的最后一天，两个不同的实验室正在赶制最后一个模型。SpaceX 超级智能（他们今年早些时候通过将名称从 SpaceXSI 改为 SpaceX Super Intelligence 来化解了“SI”的尴尬——名称更改后，他们…",
+          "published": "2026-12-31T23:33:36.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "重磅国家标准发布！2026年人工智能“标准周”活动在北京亦庄举办 - 国际科技创新中心",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0JhQXZyYXdhNEpqRnAwaTZtZ0dJeEpieEVXVTNLZ01yWUJ1azA0M1Y1clA5YmZIWDRYeXFWdTVtY3N1MzFJODdROEJSdUNrTUxlRzNfdmdaaFowZDc3bkRnOUM0UzlRWGNBZmRSUFpqYng4QXVHeF91aUdWd2JGRWtIdTk?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "重磅国家标准发布！2026年人工智能“标准周”活动在北京亦庄举办 国际科技创新中心",
+          "summaryZh": "",
+          "published": "2027-01-01T01:34:56.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "label": "🔬 研究前沿",
+      "items": [
+        {
+          "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+          "titleZh": "SLMCoach：采用跨回合重用的情境自适应LM-Head缓存，实现高效的小型语言模型推理",
+          "url": "https://arxiv.org/abs/2612.49216",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we formulate the cross-turn LM-head caching problem and introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference. By exploiting contextual continuity across dialogue turns, SLMCoach selectively retains LM-head rows with high reuse potential and incrementally updates a budget-constrained cache, reducing redundant parameter movement across consecutive queries. Empirical evaluations on a multi-turn dialogue benchmark demonstrate that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while maintaining response fidelity relative to full-head inference. At matched response fidelity, SLMCoach further reduces LM-head data movement by 7.5x compared with query-isolated loading. These results highlight the benefit of exploiting cross-turn reuse for resource-constrained SLM inference.",
+          "summaryZh": "小规模语言模型（SLM）已成为在边缘设备上实现保护隐私、低延迟人工智能的一个有前景的解决方案。然而，SLM 推理仍然受到内存占用和…",
+          "published": "2027-01-01T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+          "titleZh": "代理原生合规数据库：根据《欧盟人工智能法案》、《数字运营韧性法案》（DORA）和《通用数据保护条例》（GDPR）对人工智能代理进行可验证的记录、删除和监督",
+          "url": "https://arxiv.org/abs/2612.49247",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline verifier given an export the auditor kept 15; we state the two attacks no check can catch and why. An erasure removed a person from rows, indexes, vectors, caches, logs and later exports, while their bytes stayed in the database files until VACUUM FULL, in the write-ahead log and in earlier backups; we quantify each. Causal chains and past states were rebuilt exactly in all sampled cases. A suspended agent started no further action in 50 trials and stopped within 5 ms at the median; access ended within 8 ms of an identity provider's deprovisioning call. One agent's record of ten million events was verified offline in 189 s with 58 MB of memory. The experiments found five defects, all fixed before publication, including an incident clock that was late for DORA final reports in 8.2% of cases and a verifier that could not see an event hidden as erased. Arize Phoenix and Langfuse, two widely used observability platforms, reported neither edited nor deleted traces and offer no way to check their records independently. All scripts and raw results are published.",
+          "summaryZh": "在受监管的工作中运行AI代理的组织必须自动记录代理所做的事情（《欧盟人工智能法案》第12条），保护这些记录免遭篡改和删除（DORA），并应要求删除个人数据（《通用数据保护条例》第…",
+          "published": "2027-01-01T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+          "titleZh": "Akili：在有界语言模型记忆下对先前接触的识别",
+          "url": "https://arxiv.org/abs/2612.49257",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished supplied from absent facts after exact recall failed. With attention restricted in Qwen3.5-0.8B-Base, probe $\\mathrm{AUROC}$ fell from $0.944$ at $500$ filler tokens to $0.802$ at $2{,}000$. In Mamba-370M, it reached $0.956$ at $8{,}000$ tokens, where the true answer's likelihood alone scored $0.952$. These results support a behavioral distinction between exposure and exact recall. They leave open whether a probe can recognize the association independently of residual information about its value.",
+          "summaryZh": "当语言模型无法重现某个事实时，它应该搜索其历史记录，还是报告用户从未提供过该事实？我们将先前接触正式化为地址在上下文中的成员资格，并将其与确切…",
+          "published": "2027-01-01T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+          "titleZh": "科学研究方案对评估真菌电模式的大型语言模型代理的影响（因模型而异）",
+          "url": "https://arxiv.org/abs/2612.49295",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and decide when to stop. The Scientific protocol also required explicit hypotheses, predictions, and updates. We measured both agreement with a predefined evidence rubric and whether the evidence acquired by the agent uniquely determined the reference level. Under the Scientific protocol, agreement rose by 14.0 percentage points for Qwen3.5-9B and 16.9 points for Qwen3.5-27B. Both models stopped prematurely less often and acquired sufficient evidence more often. For Qwen3.5-2B, observed agreement rose by 6.8 points (95% bootstrap interval, -1.0 to +14.5), while evidence sufficiency fell by 29.5 points. Some models also failed more often to return a valid decision. These differences show why agreement, evidence sufficiency, and execution reliability should be evaluated separately. The rubric measures support for a claim within the benchmark and does not establish the biological origin of a waveform.",
+          "summaryZh": "真菌菌丝体中的重复性电波形可能类似于控制信号或记录伪影。我们利用这种模糊性来测试语言模型智能体在得出结论之前是如何收集证据的。我们确定了…",
+          "published": "2027-01-01T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "On the reliability of introspective self-reports in language models",
+          "titleZh": "关于语言模型中内省性自我报告的可靠性",
+          "url": "https://arxiv.org/abs/2612.49305",
+          "source": "arXiv cs.AI",
+          "alsoOn": [],
+          "summary": "Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 evaluation trials and 24 replay trials, in six factorial blocks and a longer comparison of three model checkpoints over 50 additional topics. For the original Qwen engagement experiment, the expectation cue resulted in a probability contrast of 0.620 in the absence of an activation intervention, compared to a neutral target-minus-sham contrast of 0.0067 (95% confidence interval, -0.00002 to 0.0126). For the 50 additional topics, Qwen 0.5B produced steering and ordinal expectation contrasts of 0.0028 and 0.0137 respectively. This latter contrast was boosted to 0.173 by replacing the ordinal cue with a direct statement of expectation, without changing the tasks or reporting questions. The differences of the quantised Qwen 3B checkpoint in steering and expectation were -0.0087 and 0.0992, respectively. Only 2 of the 6 factorial blocks fulfilled both the calibration and response format criteria. Further lexical-transfer and first-order behavioural experiments provided limited evidence of intervention sensitivity but did not establish a reliable introspective reporting mechanism. Our results demonstrate the importance of prompt design, intervention tuning, and response assessment when interpreting language model self-reports as evidence for introspection.",
+          "summaryZh": "语言模型可以报告其内部状态，但尚不清楚这些报告是反映内部表征，还是反映通过提示传达的预期。本研究评估了这些……的有效性。…",
+          "published": "2027-01-01T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "label": "🏢 公司与行业动向",
+      "items": [
+        {
+          "title": "What should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands. - The Fulcrum",
+          "titleZh": "在人工智能时代，民主应该是什么样子？Austin Sarat谈如何将自治权掌握在人类手中。- The Fulcrum",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGRHZUdyd1RscWE0MThCOUcxbWNybVQxYXZ2RXhacTF1TE5MN1VYRlJIM2dPcE51QU01eUVWM3c2VGpjQkVTRzZ3VUoySTNQVzN2UFlQek81QXlWYUhZZURkbTlfbDFadGVlRVdIeG94TEYyZTF6ZDRBMG9tQ1oyNGtKaE85U1h2djRwYlVnZHF5akU?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "What should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands. The Fulcrum",
+          "summaryZh": "在人工智能时代，民主应该是什么样子？Austin Sarat谈论如何将自治权掌握在人类手中。《支点》",
+          "published": "2027-01-01T07:30:00.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Caste in the age of Artificial Intelligence: Can technology escape social hierarchies? - The South First",
+          "titleZh": "人工智能时代的种姓制度：技术能否摆脱社会等级制度？- The South First",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR256OXB5dEhhMDFRazkzR3k1T20zS09fTnBMVlN0OE9UX29xalljOV90dWFoT2hnYmtWTzNJMEZEVkhablp4MXJZSVZzY09DR3VlOGE3R1F1X1JmZE5EbUtJUzdQanpXS05DcHlIYkdpUHhYeEMyZzctZXZuVEtTQS1xX24xeXpQQVd3RnFUQ29GNGlQQ3VNWTNfbVZoVTBEX0ZRTDMzTGJseUtDaWlWU1oxTklkUURfMFFj?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Caste in the age of Artificial Intelligence: Can technology escape social hierarchies? The South First",
+          "summaryZh": "人工智能时代的种姓制度：技术能否摆脱社会等级？南方优先",
+          "published": "2027-01-01T07:06:54.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "重磅！人工智能法（草案）公开征求意见，权威专家解读→ - 东方财富",
+          "titleZh": "",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUSEdmTnJuQkw3UVNVVXkzT1lVVDlpai1heGsxajNFNGF1aGFaNFhvWm5SelYySTJXdnRTVWRzRVg4Rjl6T0tKZ0dzd2djUFFoVEtWeGJmTVZYYXJ3RDBpR2h0dy1rQQ?oc=5",
+          "source": "Google 新闻中文",
+          "alsoOn": [],
+          "summary": "重磅！人工智能法（草案）公开征求意见，权威专家解读→ 东方财富",
+          "summaryZh": "",
+          "published": "2027-01-01T07:00:33.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Data Science, Analytics, and Artificial Intelligence - JPT Homepage",
+          "titleZh": "数据科学、分析和人工智能-JPT 主页",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Data Science, Analytics, and Artificial Intelligence JPT Homepage",
+          "summaryZh": "数据科学、分析和人工智能 JPT 主页",
+          "published": "2027-01-01T06:05:06.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - The Tennessean",
+          "titleZh": "ZeroTrain.ai 推出人工智能新方法：编译模型而非训练模型-《田纳西人报》",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1JvNnpkUEdMOUc3UHhNTG8wV200UFlQM1lrTmJoV0NScy1xUndLX2d4UDl0QW9LZXR2dXVpU1FyYWtVVldSYlhoYjJUblZWSjNQaXBrSzZhYWVPQ294QkxXV1BXNUg4WVhjckZiU2lvVThVT2VldmRXd080TmVoRVJVOEJKbm5TWG5ZcWNXMTBmTHhGSWFhMERiZG42MXhMZU1IUy15cEFEdDVyWDBodjVSeklTWnFTbFMyNk1YNE1XOG1FTmh0b2hsbXNpTDdtMTJzWm05N1l0cm41X1ViZ3ZROHQwMjhISllSck90cW1mUQ?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them The Tennessean",
+          "summaryZh": "ZeroTrain.ai 推出人工智能新方法：编译模型而非训练模型《田纳西人报》",
+          "published": "2027-01-01T05:43:03.000Z",
+          "points": 0,
+          "discussion": ""
+        },
+        {
+          "title": "Coogan's Bluff: Artificial Intelligence And The Writer - CapeNews.net",
+          "titleZh": "库根的悬崖：人工智能与作家-CapeNews.net",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR3RaT2lRbHdtakd1dVpaTzVYam5VRE5FakdhcXFZSHA4SlloMTlCMml3WUJXZkRYQUwxNVdoeWtib2N5SkJaUVl2cXV1dlNhX01oZ0Mxak9xOWRCN0lPd2VKWVIxMHVyeThkZVZwR1pha21QMjJGLW10Y3RxNGw1V3lodzBZTjdkVkc1REloSGNTM0E5TDNiVXNEb3BmbDhPRDliYW5LUm1acjhtZjhKSi1ibzhmdnAzcEVxMWFwdGZhdDJrNHRBZ29jdlIwblRmQVNicWJXVXBidG1V?oc=5",
+          "source": "Google News",
+          "alsoOn": [],
+          "summary": "Coogan's Bluff: Artificial Intelligence And The Writer CapeNews.net",
+          "summaryZh": "《库根的虚张声势》：人工智能与作家 CapeNews.net",
+          "published": "2027-01-01T05:00:00.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    },
+    {
+      "key": "eng",
+      "label": "🛠 工程与开源工具",
+      "items": [
+        {
+          "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "titleZh": "提问HN：如何解释Anthropic最近一系列不受欢迎的决定？",
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" ( https://x.com/mgrczyk/status/2136614860826067238 ). Anthropic's communications head said the first post was not OK ( https://x.com/edwinarbus/status/2137292865768436062 ). - Anthropic ran an undisclosed test in Claude Desktop ( https://support.claude.com/en/articles/19289096-removing-a-f... ) that collected device and system information from some personal accounts. It almost appears like spyware. After users found it ( https://x.com/WildVariable01/status/2137028909870858703 ), Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary. - Anthropic expanded its safeguards ( https://www.anthropic.com/news/claude-opus-5-6 ). This blocks legitimate work ( https://news.ycombinator.com/item?id=50968353 ), and a preprint ( https://arxiv.org/abs/2612.42575 ) found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5. - Since Opus 5.6, outside users can't use the newest Opus for LLM pretraining research ( https://www.anthropic.com/news/expanding-safeguards-ai-resea... ), but Anthropic's internal research models have no such limit. Anthropic's team is intelligent and capable, and they surely expected pushback on at least some of these. They went ahead anyway, which does suggest, at least to me, that these were deliberate tradeoffs. What do you think is driving this? Is it a change in direction?",
+          "summaryZh": "在过去的一个月里，Anthropic的许多决定彻底改变了我对这家公司的看法：-一名Anthropic强化学习研究员在一篇已被删除的个人帖子中写道：“在某些情况下，应该允许Claude杀人…",
+          "published": "2026-12-31T23:58:38.000Z",
+          "points": 124,
+          "discussion": "https://news.ycombinator.com/item?id=51140488"
+        },
+        {
+          "title": "Tell HN: Today I have some hope about programming",
+          "titleZh": "告诉HN：今天我对编程抱有一些希望",
+          "url": "https://news.ycombinator.com/item?id=51142125",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision. i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written in a way that makes me retch. the astras and the fables and stuff can like get really impressive things sooort of working, but the writing is vomitous. and i started cleaning up a bit of it myself with my human fingers and it felt really good. so i have some hope about it. i think not coding for so long has really numbed me out, and i don't want to feel that way anymore. i guess it was always an option not to. i think next year is going to be a good one.",
+          "summaryZh": "前段时间我甩掉了克劳德，今天我又甩掉了chatgpt。我受不了那些鬼鬼祟祟的谎言和阴险狡诈。这个决定并不难下。我查看了一些自己的代码，发现了一大堆…",
+          "published": "2027-01-01T02:45:08.000Z",
+          "points": 108,
+          "discussion": "https://news.ycombinator.com/item?id=51142125"
+        },
+        {
+          "title": "AI isn't out of control. Its CEOs are",
+          "titleZh": "人工智能并没有失控，失控的是其首席执行官。",
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2027-01-01T01:20:18.000Z",
+          "points": 160,
+          "discussion": "https://news.ycombinator.com/item?id=51141318"
+        },
+        {
+          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "titleZh": "是无心之失还是欺诈？对科学论文进行人工智能审核引发诸多问题",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "",
+          "summaryZh": "",
+          "published": "2026-12-31T22:05:10.000Z",
+          "points": 183,
+          "discussion": "https://news.ycombinator.com/item?id=51139415"
+        },
+        {
+          "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+          "titleZh": "聊天标题和位置数据被错误地分享给了欺诈防范服务提供商",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source": "Hacker News",
+          "alsoOn": [],
+          "summary": "Related ongoing thread: Claude Sift Beacon Evidence - https://news.ycombinator.com/item?id=51134890",
+          "summaryZh": "相关正在进行的讨论帖：Claude Sift Beacon 证据-https://news.ycombinator.com/item?id=51134890",
+          "published": "2027-01-01T02:25:31.000Z",
+          "points": 94,
+          "discussion": "https://news.ycombinator.com/item?id=51141937"
+        },
+        {
+          "title": "Quoting Ben Collins",
+          "titleZh": "引用Ben Collins的话",
+          "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+          "source": "Simon Willison",
+          "alsoOn": [],
+          "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. - Ben Collins Tags: ben-collins",
+          "summaryZh": "我做过的最好的新年愿望是，那一年我发誓，如果有一篇文章、一首歌、一个笑话、一幅画、一个电视节目、一部电影或任何东西以某种新颖或真实的方式打动了我，我就会真正努力去联系创作它的人。…",
+          "published": "2027-01-01T01:39:12.000Z",
+          "points": 0,
+          "discussion": ""
+        }
+      ]
+    }
+  ],
+  "markdown": "# 📰 AI 日报 · 2027-01-01\n\n> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 20 条已译\n\n## 🚀 模型与产品发布\n\n**1. 告诉HN：Opus 5.5正在积极检查许可证**\n\nTell HN: Opus 5.5 is aggressively checking licenses · Hacker News · 9 小时前 · ▲501 · [原文](<https://news.ycombinator.com/item?id=51139671>)\n\n_突然间，Opus 5.5 开始积极检查许可证，并拒绝违反任何许可证。例如，它拒绝使用minimax h3，因为其许可证规定该模型在美国不允许使用。我移除了所有潜在的引导。…_\n\n**2. 三款低成本模型在 28 项编码任务中得分均高于 Claude Opus 5.5**\n\nThree low-cost models scored above Claude Opus 5.5 on 28 coding tasks · Hacker News · 5 小时前 · ▲61 · [原文](<https://pathguided.com/reports/workhorses>)\n\n**3. 克劳德·香农：《杂耍的科学方面》（1993年）[pdf]**\n\nClaude Shannon: Scientific Aspects of Juggling (1993) [pdf] · Hacker News · 10 小时前 · ▲51 · [原文](<https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf>)\n\n**4. Grok 5 和 River-1-Base**\n\nGrok 5 and River-1-Base · Simon Willison · 8 小时前 · [原文](<https://simonwillison.net/2026/Dec/31/grok-5-river-1/>)\n\n_今天是2026年的最后一天，两个不同的实验室正在赶制最后一个模型。SpaceX 超级智能（他们今年早些时候通过将名称从 SpaceXSI 改为 SpaceX Super Intelligence 来化解了“SI”的尴尬——名称更改后，他们…_\n\n**5. 重磅国家标准发布！2026年人工智能“标准周”活动在北京亦庄举办 - 国际科技创新中心**\n\nGoogle 新闻中文 · 6 小时前 · [原文](<https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0JhQXZyYXdhNEpqRnAwaTZtZ0dJeEpieEVXVTNLZ01yWUJ1azA0M1Y1clA5YmZIWDRYeXFWdTVtY3N1MzFJODdROEJSdUNrTUxlRzNfdmdaaFowZDc3bkRnOUM0UzlRWGNBZmRSUFpqYng4QXVHeF91aUdWd2JGRWtIdTk?oc=5>)\n\n_重磅国家标准发布！2026年人工智能“标准周”活动在北京亦庄举办 国际科技创新中心_\n\n## 🔬 研究前沿\n\n**1. SLMCoach：采用跨回合重用的情境自适应LM-Head缓存，实现高效的小型语言模型推理**\n\nSLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.49216>)\n\n_小规模语言模型（SLM）已成为在边缘设备上实现保护隐私、低延迟人工智能的一个有前景的解决方案。然而，SLM 推理仍然受到内存占用和…_\n\n**2. 代理原生合规数据库：根据《欧盟人工智能法案》、《数字运营韧性法案》（DORA）和《通用数据保护条例》（GDPR）对人工智能代理进行可验证的记录、删除和监督**\n\nAn Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.49247>)\n\n_在受监管的工作中运行AI代理的组织必须自动记录代理所做的事情（《欧盟人工智能法案》第12条），保护这些记录免遭篡改和删除（DORA），并应要求删除个人数据（《通用数据保护条例》第…_\n\n**3. Akili：在有界语言模型记忆下对先前接触的识别**\n\nAkili: Recognition of Prior Exposure Under Bounded Language Model Memory · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.49257>)\n\n_当语言模型无法重现某个事实时，它应该搜索其历史记录，还是报告用户从未提供过该事实？我们将先前接触正式化为地址在上下文中的成员资格，并将其与确切…_\n\n**4. 科学研究方案对评估真菌电模式的大型语言模型代理的影响（因模型而异）**\n\nModel-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.49295>)\n\n_真菌菌丝体中的重复性电波形可能类似于控制信号或记录伪影。我们利用这种模糊性来测试语言模型智能体在得出结论之前是如何收集证据的。我们确定了…_\n\n**5. 关于语言模型中内省性自我报告的可靠性**\n\nOn the reliability of introspective self-reports in language models · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.49305>)\n\n_语言模型可以报告其内部状态，但尚不清楚这些报告是反映内部表征，还是反映通过提示传达的预期。本研究评估了这些……的有效性。…_\n\n## 🏢 公司与行业动向\n\n**1. 在人工智能时代，民主应该是什么样子？Austin Sarat谈如何将自治权掌握在人类手中。- The Fulcrum**\n\nWhat should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands. - The Fulcrum · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGRHZUdyd1RscWE0MThCOUcxbWNybVQxYXZ2RXhacTF1TE5MN1VYRlJIM2dPcE51QU01eUVWM3c2VGpjQkVTRzZ3VUoySTNQVzN2UFlQek81QXlWYUhZZURkbTlfbDFadGVlRVdIeG94TEYyZTF6ZDRBMG9tQ1oyNGtKaE85U1h2djRwYlVnZHF5akU?oc=5>)\n\n_在人工智能时代，民主应该是什么样子？Austin Sarat谈论如何将自治权掌握在人类手中。《支点》_\n\n**2. 人工智能时代的种姓制度：技术能否摆脱社会等级制度？- The South First**\n\nCaste in the age of Artificial Intelligence: Can technology escape social hierarchies? - The South First · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR256OXB5dEhhMDFRazkzR3k1T20zS09fTnBMVlN0OE9UX29xalljOV90dWFoT2hnYmtWTzNJMEZEVkhablp4MXJZSVZzY09DR3VlOGE3R1F1X1JmZE5EbUtJUzdQanpXS05DcHlIYkdpUHhYeEMyZzctZXZuVEtTQS1xX24xeXpQQVd3RnFUQ29GNGlQQ3VNWTNfbVZoVTBEX0ZRTDMzTGJseUtDaWlWU1oxTklkUURfMFFj?oc=5>)\n\n_人工智能时代的种姓制度：技术能否摆脱社会等级？南方优先_\n\n**3. 重磅！人工智能法（草案）公开征求意见，权威专家解读→ - 东方财富**\n\nGoogle 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUSEdmTnJuQkw3UVNVVXkzT1lVVDlpai1heGsxajNFNGF1aGFaNFhvWm5SelYySTJXdnRTVWRzRVg4Rjl6T0tKZ0dzd2djUFFoVEtWeGJmTVZYYXJ3RDBpR2h0dy1rQQ?oc=5>)\n\n_重磅！人工智能法（草案）公开征求意见，权威专家解读→ 东方财富_\n\n**4. 数据科学、分析和人工智能-JPT 主页**\n\nData Science, Analytics, and Artificial Intelligence - JPT Homepage · Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5>)\n\n_数据科学、分析和人工智能 JPT 主页_\n\n**5. ZeroTrain.ai 推出人工智能新方法：编译模型而非训练模型-《田纳西人报》**\n\nZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - The Tennessean · Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1JvNnpkUEdMOUc3UHhNTG8wV200UFlQM1lrTmJoV0NScy1xUndLX2d4UDl0QW9LZXR2dXVpU1FyYWtVVldSYlhoYjJUblZWSjNQaXBrSzZhYWVPQ294QkxXV1BXNUg4WVhjckZiU2lvVThVT2VldmRXd080TmVoRVJVOEJKbm5TWG5ZcWNXMTBmTHhGSWFhMERiZG42MXhMZU1IUy15cEFEdDVyWDBodjVSeklTWnFTbFMyNk1YNE1XOG1FTmh0b2hsbXNpTDdtMTJzWm05N1l0cm41X1ViZ3ZROHQwMjhISllSck90cW1mUQ?oc=5>)\n\n_ZeroTrain.ai 推出人工智能新方法：编译模型而非训练模型《田纳西人报》_\n\n**6. 库根的悬崖：人工智能与作家-CapeNews.net**\n\nCoogan's Bluff: Artificial Intelligence And The Writer - CapeNews.net · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR3RaT2lRbHdtakd1dVpaTzVYam5VRE5FakdhcXFZSHA4SlloMTlCMml3WUJXZkRYQUwxNVdoeWtib2N5SkJaUVl2cXV1dlNhX01oZ0Mxak9xOWRCN0lPd2VKWVIxMHVyeThkZVZwR1pha21QMjJGLW10Y3RxNGw1V3lodzBZTjdkVkc1REloSGNTM0E5TDNiVXNEb3BmbDhPRDliYW5LUm1acjhtZjhKSi1ibzhmdnAzcEVxMWFwdGZhdDJrNHRBZ29jdlIwblRmQVNicWJXVXBidG1V?oc=5>)\n\n_《库根的虚张声势》：人工智能与作家 CapeNews.net_\n\n## 🛠 工程与开源工具\n\n**1. 提问HN：如何解释Anthropic最近一系列不受欢迎的决定？**\n\nAsk HN: What explains Anthropic's recent string of unpopular decisions? · Hacker News · 8 小时前 · ▲124 · [原文](<https://news.ycombinator.com/item?id=51140488>)\n\n_在过去的一个月里，Anthropic的许多决定彻底改变了我对这家公司的看法：-一名Anthropic强化学习研究员在一篇已被删除的个人帖子中写道：“在某些情况下，应该允许Claude杀人…_\n\n**2. 告诉HN：今天我对编程抱有一些希望**\n\nTell HN: Today I have some hope about programming · Hacker News · 5 小时前 · ▲108 · [原文](<https://news.ycombinator.com/item?id=51142125>)\n\n_前段时间我甩掉了克劳德，今天我又甩掉了chatgpt。我受不了那些鬼鬼祟祟的谎言和阴险狡诈。这个决定并不难下。我查看了一些自己的代码，发现了一大堆…_\n\n**3. 人工智能并没有失控，失控的是其首席执行官。**\n\nAI isn't out of control. Its CEOs are · Hacker News · 6 小时前 · ▲160 · [原文](<https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are>)\n\n**4. 是无心之失还是欺诈？对科学论文进行人工智能审核引发诸多问题**\n\nHonest errors or fraud? AI audits of scientific papers raise host of questions · Hacker News · 10 小时前 · ▲183 · [原文](<https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions>)\n\n**5. 聊天标题和位置数据被错误地分享给了欺诈防范服务提供商**\n\nChat titles and location data erroneously shared with fraud prevention provider · Hacker News · 5 小时前 · ▲94 · [原文](<https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider>)\n\n_相关正在进行的讨论帖：Claude Sift Beacon 证据-https://news.ycombinator.com/item?id=51134890_\n\n**6. 引用Ben Collins的话**\n\nQuoting Ben Collins · Simon Willison · 6 小时前 · [原文](<https://simonwillison.net/2027/Jan/1/ben-collins/>)\n\n_我做过的最好的新年愿望是，那一年我发誓，如果有一篇文章、一首歌、一个笑话、一幅画、一个电视节目、一部电影或任何东西以某种新颖或真实的方式打动了我，我就会真正努力去联系创作它的人。…_\n"
+}

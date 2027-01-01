@@ -1,131 +1,135 @@
-# 📰 AI 日报 · 2026-12-31
+# 📰 AI 日报 · 2027-01-01
 
-> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 17 条已译
+> 22 条 · 13/13 个源正常 · 覆盖最近 36 小时 · 20 条已译
 
 ## 🚀 模型与产品发布
 
-**1. Anthropic Claude Desktop隐私权集体诉讼投诉**
+**1. 告诉HN：Opus 5.5正在积极检查许可证**
 
-Anthropic Claude Desktop Privacy Class Action Complaint · Hacker News · 2 小时前 · ▲165 · [原文](<https://www.hallattorneys.com/dockets/anthropic>)
+Tell HN: Opus 5.5 is aggressively checking licenses · Hacker News · 9 小时前 · ▲501 · [原文](<https://news.ycombinator.com/item?id=51139671>)
 
-**2. 请求您的 Claude 数据**
+_突然间，Opus 5.5 开始积极检查许可证，并拒绝违反任何许可证。例如，它拒绝使用minimax h3，因为其许可证规定该模型在美国不允许使用。我移除了所有潜在的引导。…_
 
-Request Your Claude Data · Hacker News · 3 小时前 · ▲236 · [原文](<https://declauding.org/>)
+**2. 三款低成本模型在 28 项编码任务中得分均高于 Claude Opus 5.5**
+
+Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks · Hacker News · 5 小时前 · ▲61 · [原文](<https://pathguided.com/reports/workhorses>)
+
+**3. 克劳德·香农：《杂耍的科学方面》（1993年）[pdf]**
+
+Claude Shannon: Scientific Aspects of Juggling (1993) [pdf] · Hacker News · 10 小时前 · ▲51 · [原文](<https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf>)
+
+**4. Grok 5 和 River-1-Base**
+
+Grok 5 and River-1-Base · Simon Willison · 8 小时前 · [原文](<https://simonwillison.net/2026/Dec/31/grok-5-river-1/>)
+
+_今天是2026年的最后一天，两个不同的实验室正在赶制最后一个模型。SpaceX 超级智能（他们今年早些时候通过将名称从 SpaceXSI 改为 SpaceX Super Intelligence 来化解了“SI”的尴尬——名称更改后，他们…_
+
+**5. 重磅国家标准发布！2026年人工智能“标准周”活动在北京亦庄举办 - 国际科技创新中心**
+
+Google 新闻中文 · 6 小时前 · [原文](<https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0JhQXZyYXdhNEpqRnAwaTZtZ0dJeEpieEVXVTNLZ01yWUJ1azA0M1Y1clA5YmZIWDRYeXFWdTVtY3N1MzFJODdROEJSdUNrTUxlRzNfdmdaaFowZDc3bkRnOUM0UzlRWGNBZmRSUFpqYng4QXVHeF91aUdWd2JGRWtIdTk?oc=5>)
+
+_重磅国家标准发布！2026年人工智能“标准周”活动在北京亦庄举办 国际科技创新中心_
 
 ## 🔬 研究前沿
 
-**1. 全球AI创新治理｜大西洋理事会：美欧人工智能安全合作如何从对话走向行动 - 复旦发展研究院**
+**1. SLMCoach：采用跨回合重用的情境自适应LM-Head缓存，实现高效的小型语言模型推理**
 
-Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Jb2pRUzhaU2U0MUdNdll4dWswcE0walV4dlEtQnhOUEdUY0dTeGNPRUZCdElxQ1hFQWp0TDV4Y3NWRC1qREZPcGEzd2FHR1dxc0hvR2Z2X2dRcHI0UXYybzd2aWQ?oc=5>)
+SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.49216>)
 
-_全球AI创新治理｜大西洋理事会：美欧人工智能安全合作如何从对话走向行动 复旦发展研究院_
+_小规模语言模型（SLM）已成为在边缘设备上实现保护隐私、低延迟人工智能的一个有前景的解决方案。然而，SLM 推理仍然受到内存占用和…_
 
-**2. 基准、技能和工作流程：用于材料模拟的自主式人工智能**
+**2. 代理原生合规数据库：根据《欧盟人工智能法案》、《数字运营韧性法案》（DORA）和《通用数据保护条例》（GDPR）对人工智能代理进行可验证的记录、删除和监督**
 
-Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.47202>)
+An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.49247>)
 
-_如今，人工智能（AI）代理可以自主执行各种复杂程度的任务，从高级软件工程任务到前沿数学问题。我们评估了在以下方面所需的能力：…_
+_在受监管的工作中运行AI代理的组织必须自动记录代理所做的事情（《欧盟人工智能法案》第12条），保护这些记录免遭篡改和删除（DORA），并应要求删除个人数据（《通用数据保护条例》第…_
 
-**3. 基于语义最小性的情境概率：决策中的精确信息成本**
+**3. Akili：在有界语言模型记忆下对先前接触的识别**
 
-Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.47203>)
+Akili: Recognition of Prior Exposure Under Bounded Language Model Memory · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.49257>)
 
-_语义最小化要求如何约束决策系统的概率表示？我们使用共享资源决策模型来研究这个问题，在该模型中，不同的准备…_
+_当语言模型无法重现某个事实时，它应该搜索其历史记录，还是报告用户从未提供过该事实？我们将先前接触正式化为地址在上下文中的成员资格，并将其与确切…_
 
-**4. 可执行指南图表改善急性髓性白血病的大型语言模型决策**
+**4. 科学研究方案对评估真菌电模式的大型语言模型代理的影响（因模型而异）**
 
-Executable guideline graphs improve large language model decision making in acute myeloid leukaemia · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.47207>)
+Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.49295>)
 
-_目的：评估大型语言模型如何将临床知识转化为针对具体病例的评估和管理建议，以及可执行的指南支持是否能改善这种知识转化为行动的过程。…_
+_真菌菌丝体中的重复性电波形可能类似于控制信号或记录伪影。我们利用这种模糊性来测试语言模型智能体在得出结论之前是如何收集证据的。我们确定了…_
 
-**5. 机器学习**
+**5. 关于语言模型中内省性自我报告的可靠性**
 
-Machine Studying · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.47254>)
+On the reliability of introspective self-reports in language models · arXiv cs.AI · 3 小时前 · [原文](<https://arxiv.org/abs/2612.49305>)
 
-_我们介绍了“机器学习”这一问题，即人工智能体仅使用原始语料库来准备在新领域中工作，然后进行开卷测试。智能体始终可以使用推理扩展来将更多的计算能力…_
+_语言模型可以报告其内部状态，但尚不清楚这些报告是反映内部表征，还是反映通过提示传达的预期。本研究评估了这些……的有效性。…_
 
 ## 🏢 公司与行业动向
 
-**1. 泄露录音称人类“愚蠢”并使用侮辱性言辞 Meta AI主管致歉 - BBC**
+**1. 在人工智能时代，民主应该是什么样子？Austin Sarat谈如何将自治权掌握在人类手中。- The Fulcrum**
 
-Google 新闻中文 · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GMDMxLUc5Y2VqT29adW1fM2VhNEhqZXlGS3lBRnhVRGl2eDhCZl9yT0hGeGJzdFYwR2NiWkhtNEpPWjdoa21LbXhJNmhuYm90TTVUYzdJNFV4RHc4SmItZ2tteFkyQjDSAWxBVV95cUxQcmtyVGloYkVGcG1fenJ0aVFTTzdCcDJoNHdyTWYwS01URHVYVmhpUkYzOF9MVjFPd2VWVGJWZ3hRS3pjR0tmRE5FV1RrZzlTX0lVTnpGSERjQ1VSNVhNWF9VaDFnMlVLdlZ3QUo?oc=5>)
+What should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands. - The Fulcrum · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGRHZUdyd1RscWE0MThCOUcxbWNybVQxYXZ2RXhacTF1TE5MN1VYRlJIM2dPcE51QU01eUVWM3c2VGpjQkVTRzZ3VUoySTNQVzN2UFlQek81QXlWYUhZZURkbTlfbDFadGVlRVdIeG94TEYyZTF6ZDRBMG9tQ1oyNGtKaE85U1h2djRwYlVnZHF5akU?oc=5>)
 
-_泄露录音称人类“愚蠢”并使用侮辱性言辞 Meta AI主管致歉 BBC_
+_在人工智能时代，民主应该是什么样子？Austin Sarat谈论如何将自治权掌握在人类手中。《支点》_
 
-**2. 江苏省生成式人工智能服务已备案信息公告（2026年12月31日） - 江苏网信办**
+**2. 人工智能时代的种姓制度：技术能否摆脱社会等级制度？- The South First**
 
-Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMickFVX3lxTE8xTXg0MkI2MG5INm5ZcDVBeHZlMGpRMjFBcWZHczVWRzFfeDZvWEFrTTN4VF9SVDk2bDFqMEgzRnFsaEFjaHE2OXJVdWp1VDVjd2taemZwakg2UE9vc0JQQUd4MDZCY3FCLXZJdVNVcWdwZw?oc=5>)
+Caste in the age of Artificial Intelligence: Can technology escape social hierarchies? - The South First · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR256OXB5dEhhMDFRazkzR3k1T20zS09fTnBMVlN0OE9UX29xalljOV90dWFoT2hnYmtWTzNJMEZEVkhablp4MXJZSVZzY09DR3VlOGE3R1F1X1JmZE5EbUtJUzdQanpXS05DcHlIYkdpUHhYeEMyZzctZXZuVEtTQS1xX24xeXpQQVd3RnFUQ29GNGlQQ3VNWTNfbVZoVTBEX0ZRTDMzTGJseUtDaWlWU1oxTklkUURfMFFj?oc=5>)
 
-_江苏省生成式人工智能服务已备案信息公告（2026年12月31日） 江苏网信办_
+_人工智能时代的种姓制度：技术能否摆脱社会等级？南方优先_
 
-**3. 算法主宰与数字主权危机：自我完善的人工智能-politicstoday.org**
+**3. 重磅！人工智能法（草案）公开征求意见，权威专家解读→ - 东方财富**
 
-Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence - politicstoday.org · Google News · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUliN25majdYVWFSeHVXMUE1TEtVMGIxcm1jdmhId2hzYmxTUzZaRzU5N0o2b0VsVTFzYW5nVXBiWHpkaUZoNjR6N19rZHdwQTY4a2hrS01zdm9UTERDLXFiT3drbFlGcHczMmxsYmRZdkRYNkNCNDFaRGJRSHcwQ0YxbDEzQUdCeDA2NUhWQVd5ZmM2dzg5VlRKTW9QUk03bV9HN3doXzA5b0ctWVpGZ3NGTWRPQzJ2bEtMdlhPMUpZbXM?oc=5>)
+Google 新闻中文 · 刚刚 · [原文](<https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUSEdmTnJuQkw3UVNVVXkzT1lVVDlpai1heGsxajNFNGF1aGFaNFhvWm5SelYySTJXdnRTVWRzRVg4Rjl6T0tKZ0dzd2djUFFoVEtWeGJmTVZYYXJ3RDBpR2h0dy1rQQ?oc=5>)
 
-_算法主宰与数字主权危机：自我完善的人工智能politicstoday.org_
+_重磅！人工智能法（草案）公开征求意见，权威专家解读→ 东方财富_
 
-**4. 谷歌两款双子座AI模型代码被盗 - 新浪网**
+**4. 数据科学、分析和人工智能-JPT 主页**
 
-Google 新闻中文 · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMifkFVX3lxTE1WaEVfSDU2azZERE10dGZLQ0RuT3pxMG1oX0JoVi1nMTR1X0JyUUR1X2pFRVN5RkY0NGhUeFRWR1g2ejRpazFxYnF3TFRLd0JDNDNsZzE4SERjYVBaX3U0NEJHclVFZndWR0w0a0ZZQ2prOWhsQThFVE1mMWdmdw?oc=5>)
+Data Science, Analytics, and Artificial Intelligence - JPT Homepage · Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5>)
 
-_谷歌两款双子座AI模型代码被盗 新浪网_
+_数据科学、分析和人工智能 JPT 主页_
 
-**5. 对人工智能（AI）的批判性视角——新政治**
+**5. ZeroTrain.ai 推出人工智能新方法：编译模型而非训练模型-《田纳西人报》**
 
-Critical Perspectives on Artificial Intelligence (AI) - New Politics · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWmNoRU04WmxER3Q4ZHJ1YzhsTDhUcERVbWNxOHFRNzlQQ1V0NTdkSjVIbHNlanlEMnlERURVWHVLRnNVM2FKNXFfVWc5TlozdDhhczJGT0ptNmlKdTgyemprSGJIMUUtUmljT1UzQUNqUzdZYnhKS05LWUtEZlFiaVhyYm9KMmVO?oc=5>)
+ZeroTrain.ai Introduces a New Approach to Artificial Intelligence: Compile Models Instead of Training Them - The Tennessean · Google News · 2 小时前 · [原文](<https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1JvNnpkUEdMOUc3UHhNTG8wV200UFlQM1lrTmJoV0NScy1xUndLX2d4UDl0QW9LZXR2dXVpU1FyYWtVVldSYlhoYjJUblZWSjNQaXBrSzZhYWVPQ294QkxXV1BXNUg4WVhjckZiU2lvVThVT2VldmRXd080TmVoRVJVOEJKbm5TWG5ZcWNXMTBmTHhGSWFhMERiZG42MXhMZU1IUy15cEFEdDVyWDBodjVSeklTWnFTbFMyNk1YNE1XOG1FTmh0b2hsbXNpTDdtMTJzWm05N1l0cm41X1ViZ3ZROHQwMjhISllSck90cW1mUQ?oc=5>)
 
-_对人工智能（AI）新政治的批判性视角_
+_ZeroTrain.ai 推出人工智能新方法：编译模型而非训练模型《田纳西人报》_
 
-**6. 为AI发展系好“安全带” 人工智能法草案首次提请审议 - 数字中国建设峰会**
+**6. 库根的悬崖：人工智能与作家-CapeNews.net**
 
-Google 新闻中文 · 5 小时前 · [原文](<https://news.google.com/rss/articles/CBMidkFVX3lxTE5vX0FndDR3ZVRFb1RleWFOUDBYc1J1WGFhV2twU0tHazFjRzgyRzFieG80ckpfWDNpbm9FX2lxSWp5ZGprYnh0ZURNbzRQRElLMGlkMzRMbnFqNGJKLTdyRERTSFJoRDg1TTA5c0lKUERlRjVzNEE?oc=5>)
+Coogan's Bluff: Artificial Intelligence And The Writer - CapeNews.net · Google News · 3 小时前 · [原文](<https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR3RaT2lRbHdtakd1dVpaTzVYam5VRE5FakdhcXFZSHA4SlloMTlCMml3WUJXZkRYQUwxNVdoeWtib2N5SkJaUVl2cXV1dlNhX01oZ0Mxak9xOWRCN0lPd2VKWVIxMHVyeThkZVZwR1pha21QMjJGLW10Y3RxNGw1V3lodzBZTjdkVkc1REloSGNTM0E5TDNiVXNEb3BmbDhPRDliYW5LUm1acjhtZjhKSi1ibzhmdnAzcEVxMWFwdGZhdDJrNHRBZ29jdlIwblRmQVNicWJXVXBidG1V?oc=5>)
 
-_为AI发展系好“安全带” 人工智能法草案首次提请审议 数字中国建设峰会_
+_《库根的虚张声势》：人工智能与作家 CapeNews.net_
 
 ## 🛠 工程与开源工具
 
-**1. Anthropic 将间谍软件 Umber Finch 替换为另一种间谍软件：Glistening Summit**
+**1. 提问HN：如何解释Anthropic最近一系列不受欢迎的决定？**
 
-Anthropic replaced the spyware Umber Finch with another: Glistening Summit · Hacker News · 6 小时前 · ▲452 · [原文](<https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/>)
+Ask HN: What explains Anthropic's recent string of unpopular decisions? · Hacker News · 8 小时前 · ▲124 · [原文](<https://news.ycombinator.com/item?id=51140488>)
 
-**2. 没有人希望这样的AI未来**
+_在过去的一个月里，Anthropic的许多决定彻底改变了我对这家公司的看法：-一名Anthropic强化学习研究员在一篇已被删除的个人帖子中写道：“在某些情况下，应该允许Claude杀人…_
 
-Nobody asked for this AI future · Hacker News · 11 小时前 · ▲186 · [原文](<https://www.natesilver.net/p/nobody-asked-for-this-ai-future>)
+**2. 告诉HN：今天我对编程抱有一些希望**
 
-**3. Meta人工智能负责人：人类是“弱智”，技术将取代他们**
+Tell HN: Today I have some hope about programming · Hacker News · 5 小时前 · ▲108 · [原文](<https://news.ycombinator.com/item?id=51142125>)
 
-Meta AI chief: Humans are 'retards' and tech will replace them · Hacker News · 9 小时前 · ▲42 · [原文](<https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g>)
+_前段时间我甩掉了克劳德，今天我又甩掉了chatgpt。我受不了那些鬼鬼祟祟的谎言和阴险狡诈。这个决定并不难下。我查看了一些自己的代码，发现了一大堆…_
 
-**4. 后人工智能时代最重要的一个问题**
+**3. 人工智能并没有失控，失控的是其首席执行官。**
 
-The Most Important Question of the Post-AI Era · Hacker News · 8 小时前 · ▲60 · [原文](<https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote>)
+AI isn't out of control. Its CEOs are · Hacker News · 6 小时前 · ▲160 · [原文](<https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are>)
 
-**5. Show HN：Strict-由Tailscale提供支持的Mac点对点屏幕共享**
+**4. 是无心之失还是欺诈？对科学论文进行人工智能审核引发诸多问题**
 
-Show HN: Strict - Peer-to-peer Mac screen sharing powered by Tailscale · Hacker News · 12 小时前 · ▲60 · [原文](<https://strict.ai/blog/peer-to-peer-mac-screen-sharing>)
+Honest errors or fraud? AI audits of scientific papers raise host of questions · Hacker News · 10 小时前 · ▲183 · [原文](<https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions>)
 
-_我厌倦了苹果的原生屏幕共享功能，而且我之前已经开发了一个辅助应用程序，用于通过Tailscale运行本地CI/CD，所以我又在其中添加了屏幕共享功能。背景信息：我有一些Mac，我最初将它们严格配置为…_
+**5. 聊天标题和位置数据被错误地分享给了欺诈防范服务提供商**
 
-**6. 人工智能记住了互联网。这不是智能。- Yann LeCun [视频]**
+Chat titles and location data erroneously shared with fraud prevention provider · Hacker News · 5 小时前 · ▲94 · [原文](<https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider>)
 
-AI Memorized the Internet. That's Not Intelligence. - Yann LeCun [video] · Hacker News · 11 小时前 · ▲41 · [原文](<https://www.youtube.com/watch?v=HjKRaty1dU4>)
+_相关正在进行的讨论帖：Claude Sift Beacon 证据-https://news.ycombinator.com/item?id=51134890_
 
-## 💭 观点与深度
+**6. 引用Ben Collins的话**
 
-**1. 如何让 Google 文档中的 AI 弹出窗口消失**
+Quoting Ben Collins · Simon Willison · 6 小时前 · [原文](<https://simonwillison.net/2027/Jan/1/ben-collins/>)
 
-How to get the AI pop-ups in your Google Docs to go away · TechCrunch AI · 16 小时前 · [原文](<https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/>)
-
-_以下是让那些烦人的“使用Gemini撰写”弹出窗口消失的方法。_
-
-**2. 埃隆·马斯克是如何抄袭Anthropic的AI并被抓包的-纽约时报**
-
-How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times · Google News · 16 小时前 · [原文](<https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5>)
-
-_埃隆·马斯克是如何抄袭Anthropic的AI并被《纽约时报》逮个正着的_
-
-**3. 未来的职业：神经植入物训练师**
-
-Job titles of the future: Neural implant trainer · MIT Tech Review · 22 小时前 · [原文](<https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/>)
-
-_2023年夏天的一个早晨，Nicholas Card参加了他与气候活动家Casey Harrell的第一次训练课，后者因肌萎缩侧索硬化症（ALS）而严重影响了说话能力。…_
+_我做过的最好的新年愿望是，那一年我发誓，如果有一篇文章、一首歌、一个笑话、一幅画、一个电视节目、一部电影或任何东西以某种新颖或真实的方式打动了我，我就会真正努力去联系创作它的人。…_
